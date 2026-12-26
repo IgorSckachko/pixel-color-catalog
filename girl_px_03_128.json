@@ -1,0 +1,41 @@
+{
+  "format": 2,
+  "id": "girl_px_03_128",
+  "title": "Прямой взгляд",
+  "titles": {
+    "en": "Direct Gaze",
+    "es": "Mirada directa",
+    "pt_BR": "Olhar direto",
+    "de": "Direkter Blick",
+    "fr": "Regard direct",
+    "tr": "Doğrudan bakış",
+    "id": "Tatapan lurus",
+    "ja": "まっすぐな視線",
+    "ko": "곧은 시선"
+  },
+  "theme": "portraits",
+  "tags": [
+    "girl",
+    "portrait",
+    "face",
+    "девушка",
+    "портрет",
+    "лицо",
+    "пикселарт"
+  ],
+  "added": "2027-02-04",
+  "width": 128,
+  "height": 128,
+  "palette": [
+    "#e4e4e4",
+    "#d5d5d5",
+    "#bbbbbb",
+    "#c9c9c9",
+    "#171717",
+    "#989898",
+    "#080808",
+    "#f1f1f1",
+    "#555555"
+  ],
+  "pixels_gz": "H4sIAAAAAAAC/72bi5KkOgiGKxc1vv8LH82F/BCI0e05Vu327E7rBwQIIdG59WvfT/3CX+z73u/w/YohXF/bynXQ9Ya+7/e954as66ofexFjNwRA/vGBn4HldsQ3eJFgxr8FeMv3/n7CWan9r7MIcROJjIIoAlz48Nb+5c6q9tmEOJsQp6AOAmTx3aj/Gr9JfhK58fsQhHzt95+Rn+92jH/q/PJFBu/an23Mu/ocX67ru0yKJj7yRwOQoTIPVb+fWTFdXxZnpPt1xWqJfoWqvpsGYNa0ewnYfYrfCX/rGWKs/NDDIASmPzog+L8XF/IJv83xt3Gv+8ACZXD4kzN/EGDENz7lNJseyMbgsD0VnIMAT/zymBgv7c1kG4TTyYjBbBSCNMAjP1uziKpmeoH2MmTRCc6AAizwyQChPeG8MiymmutX8bbPGLH5giBotsIEPGZgDV9Gah9nmEv5+ymRfd0QojyBCbCoP/H55NICndSfCNA9YBf8IkDnw8Ok/gO64keLaQbot5L9tQCIgz5Z0qixqwDX7/2TBSAWVAdgfP6oK2Fd/CC5YAAmwnTyCgr/FPxRlfpVYEp+9I8+4Bb52ljmsYpwDfwI4zYZgoACGPprmvjy3wpe4ftJDZHvVRywwK8fDH63GeMLs6DtdDHyzUz/Cd9rVaMUIBoC6HbwjC/1P26+n/C1ARjEmAnAJ8AegG34t+jn/BBDVIJwlEUXQCkBeAIANx5mUh+jngNEsTvh1+rKwQAA//rooSzljrrxIS9ef2S96bxT6timENTAxNdHjgZf1TzIKsBBwTvLRwN/02/q3jfSe9F7/+2D7+tD5WE4rUEJdnC+7jcCD7PRXlcc98+4Pt1rthFrODAp49/xZ8eNUB/mw/KZJ3fiZ3ATwJyR2gCI+DfGauLzrb6j1VZNM0NRPOUfNl8bemJvuSrf+nJ8Ozt/h1pC4+9LfB8NfF0RbfxqtXb5amgLHy0AmAFUvpd8SYcAOrb8Ufg1OqDo88/8YqWURM6MOp5lz+ufRYo2DvtYJir2hynAx/LbdF9W8BG+Yg7OP/b6tFyvn7xMlhWZ5NdvJBBA5n5QPvdcNly8Z/79uxZRJ1SJ45zWDVC+X6M1Mf3rvM3xdSGO+aPwbyQJUDyhT4qAd70LofMdq0CjxG8Fv9d+SBUg/6N8iwSomRH5raEy4Rvx17Uv/oX8g/ihrljREeM4qWr8UX3yFdZQaLMuL6DuqxSazUWpPaPySwY8FX7SqpauWZ9+NilAK3QhM58z/i75bsSjDXa+9Kcl9EbqXwJAnNSiaOipafyouh9fTdZHUl4RuZcm4GoCin/3kc+rqLDT3F+DWsW3r0H2WeMbFRMJtDN+ySrIL7JjovLRLAGW+fmhqdU1vf3RHJPhU4+UexIyVyPv+GVURK0t1wuEZ21XswSta7DPfGjsUul78aHtrFXhE/2Naqnxy/gbXfadWm2FngXw05b6qH80zAUR0cwbZAUI9Z8eOwt8G59EQy1QJJIEZQCWN3F0/3sKQFe7mrgMyMYvfPeJfzzF/9BXpQRcEh2uPZbxfQJc5bOJaNJ7XuS/1t+XnBf6guv/5udmlNoH8C9FYNtALf7nAihNKOy/PHfA9PmH6oew4ACx9QJy83ssLV+536h/9Nqsr/ZC6o9vlB7W9K0FofC9yffxsfHNK4gX/N559vYIrPTd01wEaIEBP67wi90Xuu6Lwy/4rUMzFdz/AK/wy26OW8yC3wUwWrDPu0lSBPfRAHoLGks6t3AYgbXU3tAln/IPGOD5sX2H9ov5cQviGPVfeWo9UfBt+HX+K7/yk0Q1SwPyEMKh6m8/cjTClJ9059X4gRK7X9XIqtipaJd8fggH2l9H71bF+DGx8PXCjB8Nfh6EP+fHvgFzSD41rP6OH+NQfAD/XwVIC3wy/2HoH/2vBDCSf5TmPwa8/732DrzP4If4va5S+Mmo4Qr/MPj+j/it9dkmH42PLesf89lmljD/VsB0suGTAAM86blHMf/GN3O/8FNKi7mvuj/naxvJf+D84P6MjwcNnk91LAhg1m2a+seG++z+U4mdJD/pleuM35ZVdi2U1h0/6YWzxafsQIYQ7b3J2krxveS0Vr41/JvvSzxcavepwB5YXQA1+LH053zlwAVkIw5YnHct/ph9kE+BgBMCe/xDxWXKyCe/Q+dHyc9pcT4AxdsfBVjiDydtQj26A51gTfNnvj38efMg3yFOe8Rq/6DvzpV6/NH1+tRXOjjj5FP4ifHZ1fhyAaDobeVeXnvVbSPYuprzqcmXnsNuOfnj7pUreEjB9Fm3ICfN+RX7D3y+e5Y1gxnItyRM/Kj3mlboovjox783sgOEH28xNX7U1yWf+Pfwc/zG8BEP7NecZawKFvGSf0i+l3gvXprQliW6+7t1ft867rkZy2+u/7AsWR59vvK5+XLvFnIuHStl7QJrXZYWEh/kXuF+dLGsK12gJADdA1dcD3q3+PYLXkGeMfP88GXozakZ3XB9h917nT8eL6PF8nDGdHW5qVVedfKx+HBiP5hnXF/Yn5/7hJWXyS9nN9QdDqf1Bteq7u7fNPlM9M+BWU46MNdvxyH0HWK3Yn6cfNTxz+/bbPUUE67J8RUlv4qXU0/jy/Hf+47i/ZETdDvGFfEQhQyC9MRnsW8N/wYn1u4UUQ+S9VMUcWh/jwLMMq/v0ae5/0Z7uTUL42suiB/bnmuZnyp63f02eEsiW7tt57cwEA9kYTDXnxW+1vBvdLCjb/DgWxdRceh5p9fqezzxe67BfV62+JQhOPU/L/su6vBv/VhV5/dUzLvfrxbm4vh+GX6F39/ki/3QYRVAdt9fbT14nPus4d/gdbbo+Zk/1covDTBP/p3fPACSoTP4S8M/TD7G8IP+pfgR8Iet3eTWk/+D/afdv/Rpt6mOf+hNd41P6v/T7qoV+rzrupnx/1P+8PJOa/pb/P2XfOXlobbwNvlwYvtneMj9re8w8v8D5WMXkABAAAA="
+}
