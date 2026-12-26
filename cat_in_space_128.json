@@ -1,10 +1,32 @@
 {
   "format": 2,
   "id": "cat_in_space_128",
-  "title": "cat_in_space",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-28",
+  "title": "Кошки и НЛО",
+  "titles": {
+    "en": "Cats and a UFO",
+    "es": "Gatos y un OVNI",
+    "pt_BR": "Gatos e um OVNI",
+    "de": "Katzen und ein UFO",
+    "fr": "Chats et un OVNI",
+    "tr": "Kediler ve bir UFO",
+    "id": "Kucing dan UFO",
+    "ja": "猫とUFO",
+    "ko": "고양이와 UFO"
+  },
+  "theme": "fantasy",
+  "tags": [
+    "cats",
+    "ufo",
+    "space",
+    "moon",
+    "fantasy",
+    "кошки",
+    "нло",
+    "космос",
+    "луна",
+    "фэнтези"
+  ],
+  "added": "2027-01-28",
   "width": 128,
   "height": 128,
   "palette": [

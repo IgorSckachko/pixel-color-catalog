@@ -1,10 +1,30 @@
 {
   "format": 2,
   "id": "cat_45_104",
-  "title": "cat_45",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-22",
+  "title": "Кошка 32",
+  "titles": {
+    "en": "Cat 32",
+    "es": "Gato 32",
+    "pt_BR": "Gato 32",
+    "de": "Katze 32",
+    "fr": "Chat 32",
+    "tr": "Kedi 32",
+    "id": "Kucing 32",
+    "ja": "猫 32",
+    "ko": "고양이 32"
+  },
+  "theme": "cats",
+  "tags": [
+    "cat",
+    "kitten",
+    "pet",
+    "animals",
+    "кошка",
+    "кот",
+    "питомец",
+    "животные"
+  ],
+  "added": "2027-03-02",
   "width": 104,
   "height": 104,
   "palette": [

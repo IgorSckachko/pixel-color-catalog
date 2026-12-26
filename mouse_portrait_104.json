@@ -1,10 +1,30 @@
 {
   "format": 2,
   "id": "mouse_portrait_104",
-  "title": "mouse_portrait",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-28",
+  "title": "Портрет мыши",
+  "titles": {
+    "en": "Mouse portrait",
+    "es": "Retrato de ratón",
+    "pt_BR": "Retrato de rato",
+    "de": "Mausporträt",
+    "fr": "Portrait de souris",
+    "tr": "Fare portresi",
+    "id": "Potret tikus",
+    "ja": "ネズミの肖像",
+    "ko": "쥐 초상"
+  },
+  "theme": "animals",
+  "tags": [
+    "mouse",
+    "portrait",
+    "animals",
+    "rodent",
+    "мышь",
+    "портрет",
+    "животные",
+    "грызун"
+  ],
+  "added": "2027-02-25",
   "width": 104,
   "height": 104,
   "palette": [

@@ -1,10 +1,32 @@
 {
   "format": 2,
   "id": "cowboy_21_104",
-  "title": "cowboy_21",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-21",
+  "title": "Ковбой в каньоне",
+  "titles": {
+    "en": "Cowboy in the canyon",
+    "es": "Vaquero en el cañón",
+    "pt_BR": "Cowboy no cânion",
+    "de": "Cowboy im Canyon",
+    "fr": "Cow-boy dans le canyon",
+    "tr": "Kanyonda kovboy",
+    "id": "Koboi di ngarai",
+    "ja": "峡谷のカウボーイ",
+    "ko": "협곡의 카우보이"
+  },
+  "theme": "landscape",
+  "tags": [
+    "cowboy",
+    "canyon",
+    "horse",
+    "sunset",
+    "desert",
+    "ковбой",
+    "каньон",
+    "лошадь",
+    "закат",
+    "пустыня"
+  ],
+  "added": "2026-12-28",
   "width": 104,
   "height": 104,
   "palette": [

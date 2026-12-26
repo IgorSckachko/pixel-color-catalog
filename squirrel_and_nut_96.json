@@ -1,21 +1,41 @@
 {
   "format": 2,
   "id": "squirrel_and_nut_96",
-  "title": "squirrel_and_nut",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-12-01",
+  "title": "Белка с орехом",
+  "titles": {
+    "en": "Squirrel with a nut",
+    "es": "Ardilla con una nuez",
+    "pt_BR": "Esquilo com uma noz",
+    "de": "Eichhörnchen mit Nuss",
+    "fr": "Écureuil avec une noix",
+    "tr": "Cevizli sincap",
+    "id": "Tupai dengan kacang",
+    "ja": "ナッツを持つリス",
+    "ko": "견과를 든 다람쥐"
+  },
+  "theme": "animals",
+  "tags": [
+    "squirrel",
+    "nut",
+    "animals",
+    "forest",
+    "белка",
+    "орех",
+    "животные",
+    "лес"
+  ],
+  "added": "2027-03-07",
   "width": 96,
   "height": 96,
   "palette": [
     "#fcfcfb",
     "#fe9142",
-    "#010102",
     "#d25b08",
+    "#010102",
     "#fee4b3",
     "#f8b971",
-    "#f58838",
     "#b24108",
+    "#f58838",
     "#4d1207",
     "#8c2a09",
     "#4f4237",
@@ -25,10 +45,9 @@
     "#cba471",
     "#bc814d",
     "#fcd393",
-    "#d45f0f",
     "#240504",
-    "#993d0f",
-    "#b35c1f"
+    "#b35c1f",
+    "#993d0f"
   ],
-  "pixels_gz": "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"
+  "pixels_gz": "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"
 }

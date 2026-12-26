@@ -1,10 +1,30 @@
 {
   "format": 2,
   "id": "sheep_23_80",
-  "title": "sheep_23",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-30",
+  "title": "Овечка",
+  "titles": {
+    "en": "Sheep",
+    "es": "Oveja",
+    "pt_BR": "Ovelha",
+    "de": "Schaf",
+    "fr": "Mouton",
+    "tr": "Koyun",
+    "id": "Domba",
+    "ja": "ヒツジ",
+    "ko": "양"
+  },
+  "theme": "animals",
+  "tags": [
+    "sheep",
+    "lamb",
+    "farm",
+    "animals",
+    "овца",
+    "овечка",
+    "ферма",
+    "животные"
+  ],
+  "added": "2027-01-01",
   "width": 80,
   "height": 80,
   "palette": [

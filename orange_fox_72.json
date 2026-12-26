@@ -1,10 +1,30 @@
 {
   "format": 2,
   "id": "orange_fox_72",
-  "title": "orange_fox",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-23",
+  "title": "Рыжая лиса",
+  "titles": {
+    "en": "Orange fox",
+    "es": "Zorro naranja",
+    "pt_BR": "Raposa laranja",
+    "de": "Oranger Fuchs",
+    "fr": "Renard roux",
+    "tr": "Turuncu tilki",
+    "id": "Rubah oranye",
+    "ja": "オレンジのキツネ",
+    "ko": "주황 여우"
+  },
+  "theme": "animals",
+  "tags": [
+    "fox",
+    "orange",
+    "animals",
+    "forest",
+    "лиса",
+    "рыжая",
+    "животные",
+    "лес"
+  ],
+  "added": "2027-03-05",
   "width": 72,
   "height": 72,
   "palette": [

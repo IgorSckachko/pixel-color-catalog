@@ -1,10 +1,30 @@
 {
   "format": 2,
   "id": "girl_0987_104",
-  "title": "girl_0987",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-12-04",
+  "title": "Девушка 8",
+  "titles": {
+    "en": "Girl 8",
+    "es": "Chica 8",
+    "pt_BR": "Garota 8",
+    "de": "Mädchen 8",
+    "fr": "Fille 8",
+    "tr": "Kız 8",
+    "id": "Gadis 8",
+    "ja": "少女 8",
+    "ko": "소녀 8"
+  },
+  "theme": "portraits",
+  "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+  ],
+  "added": "2027-01-15",
   "width": 104,
   "height": 104,
   "palette": [

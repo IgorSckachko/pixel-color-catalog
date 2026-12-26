@@ -30,7 +30,7 @@
    "width": 112,
    "height": 112,
    "colors": 13,
-   "added": "2026-12-21",
+   "added": "2027-02-20",
    "titles": {
     "en": "Mask of Tutankhamun",
     "es": "Máscara de Tutankamón",
@@ -42,7 +42,7 @@
     "ja": "ツタンカーメンの黄金のマスク",
     "ko": "투탕카멘의 황금 마스크"
    },
-   "rev": "0f11e5255f"
+   "rev": "3905a4f55f"
   },
   {
    "id": "002_the_last_supper_centr_104",
@@ -73,7 +73,7 @@
    "width": 104,
    "height": 104,
    "colors": 16,
-   "added": "2026-12-17",
+   "added": "2026-12-28",
    "titles": {
     "en": "The Last Supper",
     "es": "La Última Cena",
@@ -85,7 +85,7 @@
     "ja": "最後の晩餐",
     "ko": "최후의 만찬"
    },
-   "rev": "9555011c10"
+   "rev": "d4403e34a8"
   },
   {
    "id": "002_winged_victory_of_samothrace_128",
@@ -118,7 +118,7 @@
    "width": 120,
    "height": 120,
    "colors": 10,
-   "added": "2026-11-25",
+   "added": "2027-02-28",
    "titles": {
     "en": "Winged Victory of Samothrace",
     "es": "Victoria de Samotracia",
@@ -130,7 +130,7 @@
     "ja": "サモトラケのニケ",
     "ko": "사모트라케의 니케"
    },
-   "rev": "037adbf295"
+   "rev": "71f41932df"
   },
   {
    "id": "003_eiffel_tower_96",
@@ -162,7 +162,7 @@
    "width": 96,
    "height": 96,
    "colors": 15,
-   "added": "2027-01-11",
+   "added": "2027-01-25",
    "titles": {
     "en": "Eiffel Tower",
     "es": "Torre Eiffel",
@@ -174,7 +174,7 @@
     "ja": "エッフェル塔",
     "ko": "에펠탑"
    },
-   "rev": "45d1113d6a"
+   "rev": "a0ad604835"
   },
   {
    "id": "004_notre_dame_de_paris_128",
@@ -205,7 +205,7 @@
    "width": 128,
    "height": 128,
    "colors": 17,
-   "added": "2026-11-27",
+   "added": "2027-01-01",
    "titles": {
     "en": "Notre-Dame de Paris",
     "es": "Catedral de Notre Dame de París",
@@ -217,7 +217,7 @@
     "ja": "ノートルダム大聖堂",
     "ko": "노트르담 대성당"
    },
-   "rev": "7ecaf5f16e"
+   "rev": "7dd2704e31"
   },
   {
    "id": "004_the_birth_of_venus_centr_128",
@@ -248,7 +248,7 @@
    "width": 128,
    "height": 128,
    "colors": 24,
-   "added": "2027-01-14",
+   "added": "2026-12-29",
    "titles": {
     "en": "The Birth of Venus — center",
     "es": "El nacimiento de Venus — centro",
@@ -260,7 +260,7 @@
     "ja": "ヴィーナスの誕生 — 中央",
     "ko": "비너스의 탄생 — 가운데"
    },
-   "rev": "78a93375a2"
+   "rev": "d32bd96150"
   },
   {
    "id": "004_the_birth_of_venus_left_128",
@@ -291,7 +291,7 @@
    "width": 128,
    "height": 128,
    "colors": 22,
-   "added": "2027-01-02",
+   "added": "2026-12-30",
    "titles": {
     "en": "The Birth of Venus — left",
     "es": "El nacimiento de Venus — izquierda",
@@ -303,7 +303,7 @@
     "ja": "ヴィーナスの誕生 — 左",
     "ko": "비너스의 탄생 — 왼쪽"
    },
-   "rev": "3a66ead5cc"
+   "rev": "8093feea31"
   },
   {
    "id": "004_the_birth_of_venus_right_128",
@@ -334,7 +334,7 @@
    "width": 128,
    "height": 128,
    "colors": 24,
-   "added": "2027-01-16",
+   "added": "2026-12-31",
    "titles": {
     "en": "The Birth of Venus — right",
     "es": "El nacimiento de Venus — derecha",
@@ -346,7 +346,7 @@
     "ja": "ヴィーナスの誕生 — 右",
     "ko": "비너스의 탄생 — 오른쪽"
    },
-   "rev": "bf862fc757"
+   "rev": "e6d0af9a79"
   },
   {
    "id": "005_primavera_centr_120",
@@ -377,7 +377,7 @@
    "width": 120,
    "height": 120,
    "colors": 15,
-   "added": "2027-01-09",
+   "added": "2027-01-01",
    "titles": {
     "en": "Primavera — center",
     "es": "Primavera — centro",
@@ -389,7 +389,7 @@
     "ja": "プリマヴェーラ（春） — 中央",
     "ko": "프리마베라 (봄) — 가운데"
    },
-   "rev": "bf22e681bc"
+   "rev": "92e6bd6033"
   },
   {
    "id": "005_primavera_left_120",
@@ -420,7 +420,7 @@
    "width": 120,
    "height": 120,
    "colors": 16,
-   "added": "2027-01-14",
+   "added": "2027-01-02",
    "titles": {
     "en": "Primavera — left",
     "es": "Primavera — izquierda",
@@ -432,7 +432,7 @@
     "ja": "プリマヴェーラ（春） — 左",
     "ko": "프리마베라 (봄) — 왼쪽"
    },
-   "rev": "3075308ece"
+   "rev": "05412eca6d"
   },
   {
    "id": "005_primavera_right_120",
@@ -463,7 +463,7 @@
    "width": 120,
    "height": 120,
    "colors": 13,
-   "added": "2026-11-26",
+   "added": "2027-01-03",
    "titles": {
     "en": "Primavera — right",
     "es": "Primavera — derecha",
@@ -475,7 +475,7 @@
     "ja": "プリマヴェーラ（春） — 右",
     "ko": "프리마베라 (봄) — 오른쪽"
    },
-   "rev": "2d71540b4d"
+   "rev": "4a27a9f1bd"
   },
   {
    "id": "005_the_thinker_128",
@@ -505,7 +505,7 @@
    "width": 120,
    "height": 120,
    "colors": 20,
-   "added": "2026-12-30",
+   "added": "2027-03-01",
    "titles": {
     "en": "The Thinker",
     "es": "El pensador",
@@ -517,7 +517,7 @@
     "ja": "考える人",
     "ko": "생각하는 사람"
    },
-   "rev": "a098445224"
+   "rev": "b481cccb47"
   },
   {
    "id": "006_the_creation_of_adam_centr_112",
@@ -550,7 +550,7 @@
    "width": 112,
    "height": 112,
    "colors": 14,
-   "added": "2027-01-11",
+   "added": "2027-01-04",
    "titles": {
     "en": "The Creation of Adam — center",
     "es": "La creación de Adán — centro",
@@ -562,7 +562,7 @@
     "ja": "アダムの創造 — 中央",
     "ko": "아담의 창조 — 가운데"
    },
-   "rev": "cbf8969feb"
+   "rev": "e5b919b323"
   },
   {
    "id": "006_the_creation_of_adam_left_112",
@@ -595,7 +595,7 @@
    "width": 112,
    "height": 112,
    "colors": 17,
-   "added": "2026-12-31",
+   "added": "2027-01-05",
    "titles": {
     "en": "The Creation of Adam — left",
     "es": "La creación de Adán — izquierda",
@@ -607,7 +607,7 @@
     "ja": "アダムの創造 — 左",
     "ko": "아담의 창조 — 왼쪽"
    },
-   "rev": "af419d6ae3"
+   "rev": "7746a901fc"
   },
   {
    "id": "006_the_creation_of_adam_right_112",
@@ -684,7 +684,7 @@
    "width": 112,
    "height": 112,
    "colors": 13,
-   "added": "2027-01-09",
+   "added": "2027-01-26",
    "titles": {
     "en": "Phaistos Disc",
     "es": "Disco de Festo",
@@ -696,7 +696,7 @@
     "ja": "ファイストスの円盤",
     "ko": "파이스토스 원반"
    },
-   "rev": "87505061ab"
+   "rev": "c660037753"
   },
   {
    "id": "008_sistine_madonna_angel_1_80",
@@ -729,7 +729,7 @@
    "width": 80,
    "height": 80,
    "colors": 16,
-   "added": "2026-12-28",
+   "added": "2027-01-07",
    "titles": {
     "en": "Sistine Madonna — angel 1",
     "es": "Madona Sixtina — ángel 1",
@@ -741,7 +741,7 @@
     "ja": "システィーナの聖母 — 天使 1",
     "ko": "시스티나의 성모 — 천사 1"
    },
-   "rev": "2862c887f0"
+   "rev": "dec14ea737"
   },
   {
    "id": "008_sistine_madonna_angel_2_104",
@@ -774,7 +774,7 @@
    "width": 104,
    "height": 104,
    "colors": 18,
-   "added": "2027-01-10",
+   "added": "2027-01-08",
    "titles": {
     "en": "Sistine Madonna — angel 2",
     "es": "Madona Sixtina — ángel 2",
@@ -786,7 +786,7 @@
     "ja": "システィーナの聖母 — 天使 2",
     "ko": "시스티나의 성모 — 천사 2"
    },
-   "rev": "1d14b9ad90"
+   "rev": "baa5681f39"
   },
   {
    "id": "008_sistine_madonna_centr_120",
@@ -819,7 +819,7 @@
    "width": 120,
    "height": 120,
    "colors": 22,
-   "added": "2027-01-01",
+   "added": "2027-01-09",
    "titles": {
     "en": "Sistine Madonna — center",
     "es": "Madona Sixtina — centro",
@@ -831,7 +831,7 @@
     "ja": "システィーナの聖母 — 中央",
     "ko": "시스티나의 성모 — 가운데"
    },
-   "rev": "7bc8b8ad78"
+   "rev": "17bf209de8"
   },
   {
    "id": "008_statue_of_liberty_128",
@@ -863,7 +863,7 @@
    "width": 128,
    "height": 128,
    "colors": 6,
-   "added": "2026-12-27",
+   "added": "2027-01-30",
    "titles": {
     "en": "Statue of Liberty",
     "es": "Estatua de la Libertad",
@@ -875,7 +875,7 @@
     "ja": "自由の女神像",
     "ko": "자유의 여신상"
    },
-   "rev": "8b8fee0562"
+   "rev": "43facfb88e"
   },
   {
    "id": "011_sutton_hoo_helmet_128",
@@ -905,7 +905,7 @@
    "width": 112,
    "height": 112,
    "colors": 13,
-   "added": "2026-11-21",
+   "added": "2027-01-04",
    "titles": {
     "en": "Sutton Hoo Helmet",
     "es": "Casco de Sutton Hoo",
@@ -917,7 +917,7 @@
     "ja": "サットン・フーの兜",
     "ko": "서튼 후 투구"
    },
-   "rev": "b2f57139e0"
+   "rev": "33e0c0842a"
   },
   {
    "id": "015_alhambra_112",
@@ -949,7 +949,7 @@
    "width": 112,
    "height": 112,
    "colors": 18,
-   "added": "2026-12-10",
+   "added": "2027-02-08",
    "titles": {
     "en": "Alhambra",
     "es": "Alhambra",
@@ -961,7 +961,7 @@
     "ja": "アルハンブラ宮殿",
     "ko": "알함브라 궁전"
    },
-   "rev": "7b6d7d91d7"
+   "rev": "a1b5790788"
   },
   {
    "id": "015_hunters_in_the_snow_left_120",
@@ -992,7 +992,7 @@
    "width": 120,
    "height": 120,
    "colors": 17,
-   "added": "2026-11-28",
+   "added": "2027-01-10",
    "titles": {
     "en": "Hunters in the Snow",
     "es": "Cazadores en la nieve",
@@ -1004,7 +1004,7 @@
     "ja": "雪中の狩人",
     "ko": "눈 속의 사냥꾼"
    },
-   "rev": "f5bb7e36d4"
+   "rev": "3add2d3009"
   },
   {
    "id": "016_the_tower_of_babel_centr_120",
@@ -1033,7 +1033,7 @@
    "width": 120,
    "height": 120,
    "colors": 20,
-   "added": "2027-01-15",
+   "added": "2027-01-11",
    "titles": {
     "en": "The Tower of Babel",
     "es": "La torre de Babel",
@@ -1045,7 +1045,7 @@
     "ja": "バベルの塔",
     "ko": "바벨탑"
    },
-   "rev": "c282a5591d"
+   "rev": "bbc1347c2a"
   },
   {
    "id": "017_the_ambassadors_centr_128",
@@ -1076,7 +1076,7 @@
    "width": 128,
    "height": 128,
    "colors": 12,
-   "added": "2027-01-10",
+   "added": "2027-01-12",
    "titles": {
     "en": "The Ambassadors",
     "es": "Los embajadores",
@@ -1088,7 +1088,7 @@
     "ja": "大使たち",
     "ko": "대사들"
    },
-   "rev": "45f67c2764"
+   "rev": "68ae8cb2c7"
   },
   {
    "id": "018_great_sphinx_of_giza_104",
@@ -1118,7 +1118,7 @@
    "width": 104,
    "height": 104,
    "colors": 18,
-   "added": "2027-01-16",
+   "added": "2027-02-01",
    "titles": {
     "en": "Great Sphinx of Giza",
     "es": "Gran Esfinge de Guiza",
@@ -1130,7 +1130,7 @@
     "ja": "ギザの大スフィンクス",
     "ko": "기자의 대스핑크스"
    },
-   "rev": "da1cf60fa0"
+   "rev": "f1d7f94f1b"
   },
   {
    "id": "018_little_dancer_of_fourteen_years_112",
@@ -1160,7 +1160,7 @@
    "width": 112,
    "height": 112,
    "colors": 15,
-   "added": "2027-01-11",
+   "added": "2027-02-14",
    "titles": {
     "en": "Little Dancer Aged Fourteen",
     "es": "La pequeña bailarina de catorce años",
@@ -1172,7 +1172,7 @@
     "ja": "14歳の小さな踊り子",
     "ko": "14세의 어린 무용수"
    },
-   "rev": "dffa344e21"
+   "rev": "4f0dac6711"
   },
   {
    "id": "018_the_night_watch_centr_128",
@@ -1203,7 +1203,7 @@
    "width": 128,
    "height": 128,
    "colors": 7,
-   "added": "2026-12-02",
+   "added": "2027-01-13",
    "titles": {
     "en": "The Night Watch",
     "es": "La ronda de noche",
@@ -1215,7 +1215,7 @@
     "ja": "夜警",
     "ko": "야경"
    },
-   "rev": "62e9766b00"
+   "rev": "1b871c79a4"
   },
   {
    "id": "019_capitoline_wolf_112",
@@ -1245,7 +1245,7 @@
    "width": 112,
    "height": 112,
    "colors": 11,
-   "added": "2027-01-11",
+   "added": "2027-02-26",
    "titles": {
     "en": "Capitoline Wolf",
     "es": "Loba Capitolina",
@@ -1257,7 +1257,7 @@
     "ja": "カピトリーノの雌狼",
     "ko": "카피톨리노의 암늑대"
    },
-   "rev": "88207fc560"
+   "rev": "59f59758cc"
   },
   {
    "id": "019_kazan_cathedral_saint_petersburg_120",
@@ -1289,7 +1289,7 @@
    "width": 120,
    "height": 120,
    "colors": 16,
-   "added": "2026-12-29",
+   "added": "2027-02-11",
    "titles": {
     "en": "Kazan Cathedral, Saint Petersburg",
     "es": "Catedral de Kazán, San Petersburgo",
@@ -1301,7 +1301,7 @@
     "ja": "カザン大聖堂（サンクトペテルブルク）",
     "ko": "카잔 대성당 (상트페테르부르크)"
    },
-   "rev": "b517ddc67d"
+   "rev": "01f110631a"
   },
   {
    "id": "019_nebra_sky_disc_96",
@@ -1332,7 +1332,7 @@
    "width": 96,
    "height": 96,
    "colors": 20,
-   "added": "2026-12-13",
+   "added": "2027-03-07",
    "titles": {
     "en": "Nebra Sky Disc",
     "es": "Disco celeste de Nebra",
@@ -1344,7 +1344,7 @@
     "ja": "ネブラの天空円盤",
     "ko": "네브라 하늘 원반"
    },
-   "rev": "bab5db0072"
+   "rev": "dc557ac171"
   },
   {
    "id": "019_the_anatomy_lesson_of_dr_nicolaes_tulp_centr_112",
@@ -1375,7 +1375,7 @@
    "width": 112,
    "height": 112,
    "colors": 11,
-   "added": "2027-01-02",
+   "added": "2027-01-14",
    "titles": {
     "en": "The Anatomy Lesson of Dr. Nicolaes Tulp",
     "es": "La lección de anatomía del doctor Nicolaes Tulp",
@@ -1387,7 +1387,7 @@
     "ja": "テュルプ博士の解剖学講義",
     "ko": "니콜라스 튈프 박사의 해부학 강의"
    },
-   "rev": "a46129bd21"
+   "rev": "ebadd1a3ed"
   },
   {
    "id": "020_augustus_of_prima_porta_112",
@@ -1417,7 +1417,7 @@
    "width": 112,
    "height": 112,
    "colors": 12,
-   "added": "2027-01-06",
+   "added": "2027-02-27",
    "titles": {
     "en": "Augustus of Prima Porta",
     "es": "Augusto de Prima Porta",
@@ -1429,7 +1429,7 @@
     "ja": "プリマポルタのアウグストゥス",
     "ko": "프리마 포르타의 아우구스투스"
    },
-   "rev": "548eadec47"
+   "rev": "d6a20742a5"
   },
   {
    "id": "020_mask_of_agamemnon_104",
@@ -1459,7 +1459,7 @@
    "width": 104,
    "height": 104,
    "colors": 11,
-   "added": "2027-01-09",
+   "added": "2027-02-28",
    "titles": {
     "en": "Mask of Agamemnon",
     "es": "Máscara de Agamenón",
@@ -1471,7 +1471,7 @@
     "ja": "アガメムノンのマスク",
     "ko": "아가멤논의 가면"
    },
-   "rev": "545e52add5"
+   "rev": "b07319489b"
   },
   {
    "id": "020_the_return_of_the_prodigal_son_centr_128",
@@ -1502,7 +1502,7 @@
    "width": 128,
    "height": 128,
    "colors": 9,
-   "added": "2027-01-08",
+   "added": "2027-01-15",
    "titles": {
     "en": "The Return of the Prodigal Son",
     "es": "El regreso del hijo pródigo",
@@ -1514,55 +1514,151 @@
     "ja": "放蕩息子の帰還",
     "ko": "탕자의 귀환"
    },
-   "rev": "e9d4133e6e"
+   "rev": "ec042d2ea9"
   },
   {
    "id": "035_liberty_leading_the_people_128",
    "file": "035_liberty_leading_the_people_128.json",
-   "title": "035_Liberty_Leading_the_People",
-   "theme": "other",
-   "tags": [],
+   "title": "Свобода, ведущая народ",
+   "theme": "paintings",
+   "tags": [
+    "painting",
+    "delacroix",
+    "liberty",
+    "revolution",
+    "romanticism",
+    "картина",
+    "делакруа",
+    "свобода",
+    "революция",
+    "живопись",
+    "пикселарт",
+    "pixelart"
+   ],
    "width": 128,
    "height": 128,
    "colors": 18,
-   "added": "2026-11-24",
-   "rev": "e71bc7fb3a"
+   "added": "2027-01-16",
+   "titles": {
+    "en": "Liberty Leading the People",
+    "es": "La libertad guiando al pueblo",
+    "pt_BR": "A Liberdade guiando o povo",
+    "de": "Die Freiheit führt das Volk",
+    "fr": "La Liberté guidant le peuple",
+    "tr": "Halka Önderlik Eden Özgürlük",
+    "id": "Kebebasan Memimpin Rakyat",
+    "ja": "民衆を導く自由の女神",
+    "ko": "민중을 이끄는 자유의 여신"
+   },
+   "rev": "82d9b15c95"
   },
   {
    "id": "062_sunflowers_96",
    "file": "062_sunflowers_96.json",
-   "title": "062_Sunflowers",
-   "theme": "other",
-   "tags": [],
+   "title": "Подсолнухи",
+   "theme": "paintings",
+   "tags": [
+    "painting",
+    "van gogh",
+    "sunflowers",
+    "flowers",
+    "post-impressionism",
+    "картина",
+    "ван гог",
+    "подсолнухи",
+    "цветы",
+    "живопись",
+    "пикселарт",
+    "pixelart"
+   ],
    "width": 96,
    "height": 96,
-   "colors": 21,
-   "added": "2026-11-25",
-   "rev": "a5068c75c9"
+   "colors": 14,
+   "added": "2027-01-17",
+   "titles": {
+    "en": "Sunflowers",
+    "es": "Girasoles",
+    "pt_BR": "Girassóis",
+    "de": "Sonnenblumen",
+    "fr": "Tournesols",
+    "tr": "Ayçiçekleri",
+    "id": "Bunga matahari",
+    "ja": "ひまわり",
+    "ko": "해바라기"
+   },
+   "rev": "37d4c4cdce"
   },
   {
    "id": "086_morning_in_a_pine_forest_112",
    "file": "086_morning_in_a_pine_forest_112.json",
-   "title": "086_Morning_in_a_Pine_Forest",
-   "theme": "other",
-   "tags": [],
+   "title": "Утро в сосновом лесу",
+   "theme": "paintings",
+   "tags": [
+    "painting",
+    "shishkin",
+    "forest",
+    "bears",
+    "realism",
+    "картина",
+    "шишкин",
+    "лес",
+    "медведи",
+    "живопись",
+    "пикселарт",
+    "pixelart"
+   ],
    "width": 112,
    "height": 112,
-   "colors": 24,
-   "added": "2026-11-26",
-   "rev": "566a4fe6ea"
+   "colors": 20,
+   "added": "2027-01-18",
+   "titles": {
+    "en": "Morning in a Pine Forest",
+    "es": "Mañana en un bosque de pinos",
+    "pt_BR": "Manhã numa floresta de pinheiros",
+    "de": "Morgen im Kiefernwald",
+    "fr": "Matin dans une forêt de pins",
+    "tr": "Çam ormanında sabah",
+    "id": "Pagi di hutan pinus",
+    "ja": "松林の朝",
+    "ko": "소나무 숲의 아침"
+   },
+   "rev": "a9f01a74c8"
   },
   {
    "id": "090_girl_with_peaches_120",
    "file": "090_girl_with_peaches_120.json",
-   "title": "090_Girl_with_Peaches",
-   "theme": "other",
-   "tags": [],
+   "title": "Девочка с персиками",
+   "theme": "paintings",
+   "tags": [
+    "painting",
+    "serov",
+    "girl",
+    "peaches",
+    "portrait",
+    "картина",
+    "серов",
+    "девочка",
+    "персики",
+    "живопись",
+    "пикселарт",
+    "pixelart"
+   ],
    "width": 120,
    "height": 120,
-   "colors": 23,
-   "added": "2026-11-27",
-   "rev": "c114be2cb8"
+   "colors": 20,
+   "added": "2027-01-19",
+   "titles": {
+    "en": "Girl with Peaches",
+    "es": "Niña con melocotones",
+    "pt_BR": "Menina com pêssegos",
+    "de": "Mädchen mit Pfirsichen",
+    "fr": "Fillette aux pêches",
+    "tr": "Şeftalili kız",
+    "id": "Gadis dengan persik",
+    "ja": "桃を持つ少女",
+    "ko": "복숭아를 든 소녀"
+   },
+   "rev": "740599e588"
   },
   {
    "id": "1_96",
@@ -1582,7 +1678,7 @@
    "width": 96,
    "height": 96,
    "colors": 16,
-   "added": "2026-12-24",
+   "added": "2027-02-09",
    "titles": {
     "en": "Facade on Ligovsky Avenue",
     "es": "Fachada en la avenida Ligovski",
@@ -1594,7 +1690,7 @@
     "ja": "リゴフスキー大通りのファサード",
     "ko": "리고프스키 대로의 파사드"
    },
-   "rev": "49cd1de440"
+   "rev": "03da0ee023"
   },
   {
    "id": "647_st_petersburg_ligovsky_prospect_137_96",
@@ -1614,7 +1710,7 @@
    "width": 96,
    "height": 96,
    "colors": 19,
-   "added": "2026-12-22",
+   "added": "2027-01-15",
    "titles": {
     "en": "Ligovsky Avenue 137",
     "es": "Avenida Ligovski 137",
@@ -1626,7 +1722,7 @@
     "ja": "リゴフスキー大通り137番地",
     "ko": "리고프스키 대로 137번지"
    },
-   "rev": "656b533432"
+   "rev": "3c9746aed1"
   },
   {
    "id": "a_cozy_nap_of_a_calico_cat_64",
@@ -1651,7 +1747,7 @@
    "width": 64,
    "height": 64,
    "colors": 18,
-   "added": "2027-01-06",
+   "added": "2027-01-19",
    "titles": {
     "en": "Sleeping cat",
     "es": "Gato durmiendo",
@@ -1663,7 +1759,7 @@
     "ja": "眠る猫",
     "ko": "자는 고양이"
    },
-   "rev": "c267358cd2"
+   "rev": "c5df808fa8"
   },
   {
    "id": "a_painting_by_max_friedrich_koch_donar_thor_96",
@@ -1695,7 +1791,7 @@
    "width": 96,
    "height": 96,
    "colors": 19,
-   "added": "2026-11-28",
+   "added": "2027-01-20",
    "titles": {
     "en": "Donar-Thor",
     "es": "Donar-Thor",
@@ -1707,7 +1803,7 @@
     "ja": "ドナール＝トール",
     "ko": "도나르-토르"
    },
-   "rev": "7ebb05fece"
+   "rev": "3cd4f77e31"
   },
   {
    "id": "a_solitary_house_96",
@@ -1725,7 +1821,7 @@
    "width": 96,
    "height": 96,
    "colors": 13,
-   "added": "2026-11-25",
+   "added": "2027-01-05",
    "titles": {
     "en": "Lonely house at sunset",
     "es": "Casa solitaria al atardecer",
@@ -1737,7 +1833,7 @@
     "ja": "夕暮れの一軒家",
     "ko": "해질녘의 외딴집"
    },
-   "rev": "f3500216cd"
+   "rev": "61c32f2ad9"
   },
   {
    "id": "aggressive_girl_1_128",
@@ -1799,7 +1895,7 @@
    "width": 96,
    "height": 96,
    "colors": 19,
-   "added": "2026-11-18",
+   "added": "2027-01-21",
    "titles": {
     "en": "The Ninth Wave",
     "es": "La novena ola",
@@ -1811,7 +1907,7 @@
     "ja": "第九の波",
     "ko": "아홉 번째 파도"
    },
-   "rev": "c85ff4d997"
+   "rev": "3ab39d04a3"
   },
   {
    "id": "american_gothic_grant_wood_128",
@@ -1844,7 +1940,7 @@
    "width": 128,
    "height": 128,
    "colors": 27,
-   "added": "2026-11-29",
+   "added": "2027-01-22",
    "titles": {
     "en": "American Gothic",
     "es": "Gótico americano",
@@ -1856,7 +1952,7 @@
     "ja": "アメリカン・ゴシック",
     "ko": "아메리칸 고딕"
    },
-   "rev": "0e5fea1fc2"
+   "rev": "cf78969813"
   },
   {
    "id": "anubis_standing_svg_64",
@@ -1886,7 +1982,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2027-01-15",
+   "added": "2027-01-08",
    "titles": {
     "en": "Anubis",
     "es": "Anubis",
@@ -1898,7 +1994,7 @@
     "ja": "アヌビス",
     "ko": "아누비스"
    },
-   "rev": "e8cb92a750"
+   "rev": "285c88c271"
   },
   {
    "id": "ararat_1_96",
@@ -1916,7 +2012,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2026-11-27",
+   "added": "2027-02-02",
    "titles": {
     "en": "Mount Ararat at sunset",
     "es": "Monte Ararat al atardecer",
@@ -1928,7 +2024,7 @@
     "ja": "夕暮れのアララト山",
     "ko": "해질녘의 아라라트산"
    },
-   "rev": "8c22c07e28"
+   "rev": "898800daed"
   },
   {
    "id": "ararat_2_96",
@@ -1946,7 +2042,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2026-11-24",
+   "added": "2027-01-23",
    "titles": {
     "en": "Mount Ararat at dawn",
     "es": "Monte Ararat al amanecer",
@@ -1958,7 +2054,7 @@
     "ja": "夜明けのアララト山",
     "ko": "새벽의 아라라트산"
    },
-   "rev": "b25cba9d3f"
+   "rev": "4c7ccc2545"
   },
   {
    "id": "arweltatty_daisy_10294239_88",
@@ -1975,7 +2071,7 @@
    "width": 88,
    "height": 88,
    "colors": 8,
-   "added": "2027-01-06",
+   "added": "2027-02-02",
    "titles": {
     "en": "Field of daisies",
     "es": "Campo de margaritas",
@@ -1987,7 +2083,7 @@
     "ja": "デイジー畑",
     "ko": "데이지 들판"
    },
-   "rev": "01b3ac5657"
+   "rev": "1254f46767"
   },
   {
    "id": "bat_88",
@@ -2039,7 +2135,7 @@
    "width": 64,
    "height": 64,
    "colors": 11,
-   "added": "2026-11-20",
+   "added": "2027-01-08",
    "titles": {
     "en": "Red sun over the sea",
     "es": "Sol rojo sobre el mar",
@@ -2051,7 +2147,7 @@
     "ja": "海の上の赤い太陽",
     "ko": "바다 위의 붉은 태양"
    },
-   "rev": "ef9bdff848"
+   "rev": "6880c9b24c"
   },
   {
    "id": "beautiful_sea_image_128",
@@ -2069,7 +2165,7 @@
    "width": 128,
    "height": 128,
    "colors": 18,
-   "added": "2026-12-05",
+   "added": "2027-02-15",
    "titles": {
     "en": "Sunset over the sea",
     "es": "Atardecer sobre el mar",
@@ -2081,7 +2177,7 @@
     "ja": "海に沈む夕日",
     "ko": "바다 위의 노을"
    },
-   "rev": "7db7b1cf86"
+   "rev": "64ad84450e"
   },
   {
    "id": "bessi_woman_96",
@@ -2101,7 +2197,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-03",
+   "added": "2027-01-27",
    "titles": {
     "en": "The gaze",
     "es": "La mirada",
@@ -2113,19 +2209,39 @@
     "ja": "まなざし",
     "ko": "시선"
    },
-   "rev": "5df4398439"
+   "rev": "5aca4bfe16"
   },
   {
    "id": "birch_trees_112",
    "file": "birch_trees_112.json",
-   "title": "birch_trees",
-   "theme": "other",
-   "tags": [],
+   "title": "Берёзы",
+   "theme": "landscape",
+   "tags": [
+    "birch",
+    "trees",
+    "forest",
+    "landscape",
+    "берёзы",
+    "деревья",
+    "лес",
+    "пейзаж"
+   ],
    "width": 112,
    "height": 112,
    "colors": 30,
-   "added": "2026-11-27",
-   "rev": "1c8049d21f"
+   "added": "2027-01-06",
+   "titles": {
+    "en": "Birch trees",
+    "es": "Abedules",
+    "pt_BR": "Bétulas",
+    "de": "Birken",
+    "fr": "Bouleaux",
+    "tr": "Huş ağaçları",
+    "id": "Pohon birch",
+    "ja": "シラカバ",
+    "ko": "자작나무"
+   },
+   "rev": "b920886272"
   },
   {
    "id": "birth_of_venus_botticelli_128",
@@ -2188,7 +2304,7 @@
    "width": 64,
    "height": 64,
    "colors": 12,
-   "added": "2026-12-03",
+   "added": "2027-01-18",
    "titles": {
     "en": "Book and tea",
     "es": "Libro y té",
@@ -2200,7 +2316,7 @@
     "ja": "本とお茶",
     "ko": "책과 차"
    },
-   "rev": "e19e419d83"
+   "rev": "ccb6c5174c"
   },
   {
    "id": "burger_002_80",
@@ -2224,7 +2340,7 @@
    "width": 80,
    "height": 80,
    "colors": 13,
-   "added": "2027-01-16",
+   "added": "2027-01-15",
    "titles": {
     "en": "Burger",
     "es": "Hamburguesa",
@@ -2236,7 +2352,7 @@
     "ja": "ハンバーガー",
     "ko": "햄버거"
    },
-   "rev": "7119b9e932"
+   "rev": "55f639d52d"
   },
   {
    "id": "cake_91_128",
@@ -2318,7 +2434,7 @@
    "width": 72,
    "height": 72,
    "colors": 14,
-   "added": "2027-01-14",
+   "added": "2027-03-02",
    "titles": {
     "en": "Camera 1",
     "es": "Cámara 1",
@@ -2330,7 +2446,7 @@
     "ja": "カメラ 1",
     "ko": "카메라 1"
    },
-   "rev": "b96f15e6ec"
+   "rev": "bc7970cf4b"
   },
   {
    "id": "castle_and_moon_96",
@@ -2348,7 +2464,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-11-18",
+   "added": "2027-03-02",
    "titles": {
     "en": "Castle and moon",
     "es": "Castillo y luna",
@@ -2360,31 +2476,71 @@
     "ja": "城と月",
     "ko": "성과 달"
    },
-   "rev": "3cca478644"
+   "rev": "c577dde6fe"
   },
   {
    "id": "cat_08_112",
    "file": "cat_08_112.json",
-   "title": "cat_08",
-   "theme": "other",
-   "tags": [],
+   "title": "Кошка 29",
+   "theme": "cats",
+   "tags": [
+    "cat",
+    "kitten",
+    "pet",
+    "animals",
+    "кошка",
+    "кот",
+    "питомец",
+    "животные"
+   ],
    "width": 112,
    "height": 112,
    "colors": 17,
-   "added": "2026-11-22",
-   "rev": "cb76c0a311"
+   "added": "2027-02-27",
+   "titles": {
+    "en": "Cat 29",
+    "es": "Gato 29",
+    "pt_BR": "Gato 29",
+    "de": "Katze 29",
+    "fr": "Chat 29",
+    "tr": "Kedi 29",
+    "id": "Kucing 29",
+    "ja": "猫 29",
+    "ko": "고양이 29"
+   },
+   "rev": "f55d10703a"
   },
   {
    "id": "cat_09_88",
    "file": "cat_09_88.json",
-   "title": "cat_09",
-   "theme": "other",
-   "tags": [],
+   "title": "Кошка 30",
+   "theme": "cats",
+   "tags": [
+    "cat",
+    "kitten",
+    "pet",
+    "animals",
+    "кошка",
+    "кот",
+    "питомец",
+    "животные"
+   ],
    "width": 88,
    "height": 88,
    "colors": 22,
-   "added": "2026-11-20",
-   "rev": "016c122869"
+   "added": "2027-02-06",
+   "titles": {
+    "en": "Cat 30",
+    "es": "Gato 30",
+    "pt_BR": "Gato 30",
+    "de": "Katze 30",
+    "fr": "Chat 30",
+    "tr": "Kedi 30",
+    "id": "Kucing 30",
+    "ja": "猫 30",
+    "ko": "고양이 30"
+   },
+   "rev": "db63544939"
   },
   {
    "id": "cat_123_64",
@@ -2470,7 +2626,7 @@
    "width": 96,
    "height": 96,
    "colors": 17,
-   "added": "2027-01-02",
+   "added": "2027-03-03",
    "titles": {
     "en": "Cat 21",
     "es": "Gato 21",
@@ -2482,7 +2638,7 @@
     "ja": "猫 21",
     "ko": "고양이 21"
    },
-   "rev": "3bc39e995c"
+   "rev": "5729e997c3"
   },
   {
    "id": "cat_23_96",
@@ -2502,7 +2658,7 @@
    "width": 96,
    "height": 96,
    "colors": 24,
-   "added": "2027-01-05",
+   "added": "2027-02-24",
    "titles": {
     "en": "Cat 22",
     "es": "Gato 22",
@@ -2514,7 +2670,7 @@
     "ja": "猫 22",
     "ko": "고양이 22"
    },
-   "rev": "2f4e611ac3"
+   "rev": "bcf7568084"
   },
   {
    "id": "cat_24_96",
@@ -2534,7 +2690,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2026-12-06",
+   "added": "2027-03-04",
    "titles": {
     "en": "Cat 3",
     "es": "Gato 3",
@@ -2546,7 +2702,7 @@
     "ja": "猫 3",
     "ko": "고양이 3"
    },
-   "rev": "8f7cd7f9a2"
+   "rev": "bab3fafb7b"
   },
   {
    "id": "cat_25_128",
@@ -2566,7 +2722,7 @@
    "width": 128,
    "height": 128,
    "colors": 8,
-   "added": "2027-01-07",
+   "added": "2027-03-07",
    "titles": {
     "en": "Cat 4",
     "es": "Gato 4",
@@ -2578,7 +2734,7 @@
     "ja": "猫 4",
     "ko": "고양이 4"
    },
-   "rev": "ba29adeac6"
+   "rev": "d473741d2a"
   },
   {
    "id": "cat_26_96",
@@ -2598,7 +2754,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2027-01-01",
+   "added": "2027-01-13",
    "titles": {
     "en": "Cat 5",
     "es": "Gato 5",
@@ -2610,7 +2766,7 @@
     "ja": "猫 5",
     "ko": "고양이 5"
    },
-   "rev": "bd1a63b478"
+   "rev": "e7309f7461"
   },
   {
    "id": "cat_27_96",
@@ -2630,7 +2786,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2027-01-05",
+   "added": "2027-02-19",
    "titles": {
     "en": "Cat 6",
     "es": "Gato 6",
@@ -2642,7 +2798,7 @@
     "ja": "猫 6",
     "ko": "고양이 6"
    },
-   "rev": "7556b689c7"
+   "rev": "270bebda82"
   },
   {
    "id": "cat_28_96",
@@ -2662,7 +2818,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2027-01-11",
+   "added": "2027-02-24",
    "titles": {
     "en": "Cat 7",
     "es": "Gato 7",
@@ -2674,7 +2830,7 @@
     "ja": "猫 7",
     "ko": "고양이 7"
    },
-   "rev": "2d7459b3d3"
+   "rev": "0ec9b7dd3d"
   },
   {
    "id": "cat_29_96",
@@ -2694,7 +2850,7 @@
    "width": 96,
    "height": 96,
    "colors": 18,
-   "added": "2027-01-17",
+   "added": "2027-03-11",
    "titles": {
     "en": "Cat 23",
     "es": "Gato 23",
@@ -2706,7 +2862,7 @@
     "ja": "猫 23",
     "ko": "고양이 23"
    },
-   "rev": "44706e5a85"
+   "rev": "f252a93c10"
   },
   {
    "id": "cat_30_128",
@@ -2758,7 +2914,7 @@
    "width": 96,
    "height": 96,
    "colors": 16,
-   "added": "2027-01-05",
+   "added": "2027-01-06",
    "titles": {
     "en": "Cat 8",
     "es": "Gato 8",
@@ -2770,7 +2926,7 @@
     "ja": "猫 8",
     "ko": "고양이 8"
    },
-   "rev": "f19a107261"
+   "rev": "d608b98107"
   },
   {
    "id": "cat_32_96",
@@ -2790,7 +2946,7 @@
    "width": 96,
    "height": 96,
    "colors": 13,
-   "added": "2027-01-02",
+   "added": "2026-12-29",
    "titles": {
     "en": "Cat 9",
     "es": "Gato 9",
@@ -2802,7 +2958,7 @@
     "ja": "猫 9",
     "ko": "고양이 9"
    },
-   "rev": "706c2197ad"
+   "rev": "d00ecdf3af"
   },
   {
    "id": "cat_33_96",
@@ -2822,7 +2978,7 @@
    "width": 96,
    "height": 96,
    "colors": 13,
-   "added": "2027-01-15",
+   "added": "2027-03-06",
    "titles": {
     "en": "Cat 25",
     "es": "Gato 25",
@@ -2834,19 +2990,39 @@
     "ja": "猫 25",
     "ko": "고양이 25"
    },
-   "rev": "8da7325208"
+   "rev": "a3024129db"
   },
   {
    "id": "cat_34_104",
    "file": "cat_34_104.json",
-   "title": "cat_34",
-   "theme": "other",
-   "tags": [],
+   "title": "Кошка 31",
+   "theme": "cats",
+   "tags": [
+    "cat",
+    "kitten",
+    "pet",
+    "animals",
+    "кошка",
+    "кот",
+    "питомец",
+    "животные"
+   ],
    "width": 104,
    "height": 104,
    "colors": 6,
-   "added": "2026-11-21",
-   "rev": "00cd4f6680"
+   "added": "2027-03-02",
+   "titles": {
+    "en": "Cat 31",
+    "es": "Gato 31",
+    "pt_BR": "Gato 31",
+    "de": "Katze 31",
+    "fr": "Chat 31",
+    "tr": "Kedi 31",
+    "id": "Kucing 31",
+    "ja": "猫 31",
+    "ko": "고양이 31"
+   },
+   "rev": "429529ab34"
   },
   {
    "id": "cat_34_128",
@@ -2866,7 +3042,7 @@
    "width": 128,
    "height": 128,
    "colors": 12,
-   "added": "2026-12-20",
+   "added": "2027-02-28",
    "titles": {
     "en": "Cat 10",
     "es": "Gato 10",
@@ -2878,7 +3054,7 @@
     "ja": "猫 10",
     "ko": "고양이 10"
    },
-   "rev": "a1a8443839"
+   "rev": "62c0e0270c"
   },
   {
    "id": "cat_35_96",
@@ -2898,7 +3074,7 @@
    "width": 96,
    "height": 96,
    "colors": 18,
-   "added": "2027-01-07",
+   "added": "2027-03-03",
    "titles": {
     "en": "Cat 11",
     "es": "Gato 11",
@@ -2910,7 +3086,7 @@
     "ja": "猫 11",
     "ko": "고양이 11"
    },
-   "rev": "abe7e2d709"
+   "rev": "60badf8d7c"
   },
   {
    "id": "cat_36_96",
@@ -2930,7 +3106,7 @@
    "width": 96,
    "height": 96,
    "colors": 15,
-   "added": "2027-01-08",
+   "added": "2027-03-05",
    "titles": {
     "en": "Cat 12",
     "es": "Gato 12",
@@ -2942,7 +3118,7 @@
     "ja": "猫 12",
     "ko": "고양이 12"
    },
-   "rev": "69f443fd66"
+   "rev": "beaccb78c8"
   },
   {
    "id": "cat_37_96",
@@ -2962,7 +3138,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2027-01-02",
+   "added": "2027-03-01",
    "titles": {
     "en": "Cat 13",
     "es": "Gato 13",
@@ -2974,7 +3150,7 @@
     "ja": "猫 13",
     "ko": "고양이 13"
    },
-   "rev": "3beb957a94"
+   "rev": "c0a8fd858f"
   },
   {
    "id": "cat_40_128",
@@ -2994,7 +3170,7 @@
    "width": 128,
    "height": 128,
    "colors": 22,
-   "added": "2027-01-17",
+   "added": "2027-03-10",
    "titles": {
     "en": "Cat 26",
     "es": "Gato 26",
@@ -3006,7 +3182,7 @@
     "ja": "猫 26",
     "ko": "고양이 26"
    },
-   "rev": "f0f8720f83"
+   "rev": "562811f231"
   },
   {
    "id": "cat_41_96",
@@ -3026,7 +3202,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2027-01-13",
+   "added": "2027-01-22",
    "titles": {
     "en": "Cat 14",
     "es": "Gato 14",
@@ -3038,7 +3214,7 @@
     "ja": "猫 14",
     "ko": "고양이 14"
    },
-   "rev": "97acd22d66"
+   "rev": "307ee6c2b4"
   },
   {
    "id": "cat_42_96",
@@ -3058,7 +3234,7 @@
    "width": 96,
    "height": 96,
    "colors": 15,
-   "added": "2026-11-18",
+   "added": "2027-02-13",
    "titles": {
     "en": "Cat 15",
     "es": "Gato 15",
@@ -3070,7 +3246,7 @@
     "ja": "猫 15",
     "ko": "고양이 15"
    },
-   "rev": "23f988e051"
+   "rev": "4db6b21fc1"
   },
   {
    "id": "cat_43_96",
@@ -3090,7 +3266,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2027-01-10",
+   "added": "2027-03-07",
    "titles": {
     "en": "Cat 27",
     "es": "Gato 27",
@@ -3102,7 +3278,7 @@
     "ja": "猫 27",
     "ko": "고양이 27"
    },
-   "rev": "7dc462f0f3"
+   "rev": "45a390896b"
   },
   {
    "id": "cat_44_96",
@@ -3122,7 +3298,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2027-01-17",
+   "added": "2027-03-04",
    "titles": {
     "en": "Cat 16",
     "es": "Gato 16",
@@ -3134,19 +3310,39 @@
     "ja": "猫 16",
     "ko": "고양이 16"
    },
-   "rev": "79e490d7eb"
+   "rev": "86a5a4b099"
   },
   {
    "id": "cat_45_104",
    "file": "cat_45_104.json",
-   "title": "cat_45",
-   "theme": "other",
-   "tags": [],
+   "title": "Кошка 32",
+   "theme": "cats",
+   "tags": [
+    "cat",
+    "kitten",
+    "pet",
+    "animals",
+    "кошка",
+    "кот",
+    "питомец",
+    "животные"
+   ],
    "width": 104,
    "height": 104,
    "colors": 11,
-   "added": "2026-11-22",
-   "rev": "40b79775f2"
+   "added": "2027-03-02",
+   "titles": {
+    "en": "Cat 32",
+    "es": "Gato 32",
+    "pt_BR": "Gato 32",
+    "de": "Katze 32",
+    "fr": "Chat 32",
+    "tr": "Kedi 32",
+    "id": "Kucing 32",
+    "ja": "猫 32",
+    "ko": "고양이 32"
+   },
+   "rev": "2909279eb2"
   },
   {
    "id": "cat_45_96",
@@ -3166,7 +3362,7 @@
    "width": 96,
    "height": 96,
    "colors": 11,
-   "added": "2026-11-30",
+   "added": "2027-02-24",
    "titles": {
     "en": "Cat 28",
     "es": "Gato 28",
@@ -3178,7 +3374,7 @@
     "ja": "猫 28",
     "ko": "고양이 28"
    },
-   "rev": "be3443afe9"
+   "rev": "15ee698b80"
   },
   {
    "id": "cat_46_96",
@@ -3198,7 +3394,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-25",
+   "added": "2027-02-27",
    "titles": {
     "en": "Cat 17",
     "es": "Gato 17",
@@ -3210,7 +3406,7 @@
     "ja": "猫 17",
     "ko": "고양이 17"
    },
-   "rev": "90e99fd978"
+   "rev": "6782a6753a"
   },
   {
    "id": "cat_47_128",
@@ -3230,7 +3426,7 @@
    "width": 128,
    "height": 128,
    "colors": 16,
-   "added": "2026-12-08",
+   "added": "2027-03-03",
    "titles": {
     "en": "Cat 18",
     "es": "Gato 18",
@@ -3242,7 +3438,7 @@
     "ja": "猫 18",
     "ko": "고양이 18"
    },
-   "rev": "b62f7ca1b0"
+   "rev": "8afbf1142f"
   },
   {
    "id": "cat_48_96",
@@ -3262,7 +3458,7 @@
    "width": 96,
    "height": 96,
    "colors": 14,
-   "added": "2026-12-15",
+   "added": "2027-01-23",
    "titles": {
     "en": "Cat 19",
     "es": "Gato 19",
@@ -3274,7 +3470,7 @@
     "ja": "猫 19",
     "ko": "고양이 19"
    },
-   "rev": "23764ea2ac"
+   "rev": "a0dba8853f"
   },
   {
    "id": "cat_49_96",
@@ -3294,7 +3490,7 @@
    "width": 96,
    "height": 96,
    "colors": 13,
-   "added": "2027-01-04",
+   "added": "2027-01-05",
    "titles": {
     "en": "Cat 20",
     "es": "Gato 20",
@@ -3306,7 +3502,7 @@
     "ja": "猫 20",
     "ko": "고양이 20"
    },
-   "rev": "0acc7d64e9"
+   "rev": "daba56105d"
   },
   {
    "id": "cat_4_96",
@@ -3326,7 +3522,7 @@
    "width": 96,
    "height": 96,
    "colors": 20,
-   "added": "2027-01-07",
+   "added": "2027-02-23",
    "titles": {
     "en": "Cat 2",
     "es": "Gato 2",
@@ -3338,13 +3534,13 @@
     "ja": "猫 2",
     "ko": "고양이 2"
    },
-   "rev": "531b304bf2"
+   "rev": "015a0050f3"
   },
   {
    "id": "cat_64",
    "file": "cat_64.json",
    "title": "Кот",
-   "theme": "other",
+   "theme": "cats",
    "tags": [
     "кот",
     "кошка",
@@ -3374,7 +3570,7 @@
    "width": 64,
    "height": 64,
    "colors": 18,
-   "added": "2027-01-07",
+   "added": "2026-12-31",
    "titles": {
     "en": "Cat",
     "es": "Gato",
@@ -3386,31 +3582,75 @@
     "ja": "猫",
     "ko": "고양이"
    },
-   "rev": "f84852fc17"
+   "rev": "4b09f2abf6"
   },
   {
    "id": "cat_in_box_96",
    "file": "cat_in_box_96.json",
-   "title": "cat_in_box",
-   "theme": "other",
-   "tags": [],
+   "title": "Кот в коробке",
+   "theme": "cats",
+   "tags": [
+    "cat",
+    "kitten",
+    "box",
+    "pet",
+    "animals",
+    "кошка",
+    "кот",
+    "коробка",
+    "питомец",
+    "животные"
+   ],
    "width": 96,
    "height": 96,
-   "colors": 19,
-   "added": "2026-11-28",
-   "rev": "8ffd06b8dc"
+   "colors": 17,
+   "added": "2027-02-05",
+   "titles": {
+    "en": "Cat in a box",
+    "es": "Gato en una caja",
+    "pt_BR": "Gato na caixa",
+    "de": "Katze im Karton",
+    "fr": "Chat dans une boîte",
+    "tr": "Kutudaki kedi",
+    "id": "Kucing di dalam kotak",
+    "ja": "箱の中の猫",
+    "ko": "상자 속 고양이"
+   },
+   "rev": "e97f432b6c"
   },
   {
    "id": "cat_in_space_128",
    "file": "cat_in_space_128.json",
-   "title": "cat_in_space",
-   "theme": "other",
-   "tags": [],
+   "title": "Кошки и НЛО",
+   "theme": "fantasy",
+   "tags": [
+    "cats",
+    "ufo",
+    "space",
+    "moon",
+    "fantasy",
+    "кошки",
+    "нло",
+    "космос",
+    "луна",
+    "фэнтези"
+   ],
    "width": 128,
    "height": 128,
    "colors": 15,
-   "added": "2026-11-28",
-   "rev": "d2aff07990"
+   "added": "2027-01-28",
+   "titles": {
+    "en": "Cats and a UFO",
+    "es": "Gatos y un OVNI",
+    "pt_BR": "Gatos e um OVNI",
+    "de": "Katzen und ein UFO",
+    "fr": "Chats et un OVNI",
+    "tr": "Kediler ve bir UFO",
+    "id": "Kucing dan UFO",
+    "ja": "猫とUFO",
+    "ko": "고양이와 UFO"
+   },
+   "rev": "8c6d7bd0a8"
   },
   {
    "id": "cheerful_pumpkins_128",
@@ -3427,7 +3667,7 @@
    "width": 105,
    "height": 105,
    "colors": 16,
-   "added": "2027-01-13",
+   "added": "2027-01-07",
    "titles": {
     "en": "Cheerful pumpkins",
     "es": "Calabazas alegres",
@@ -3439,7 +3679,7 @@
     "ja": "楽しいカボチャ",
     "ko": "즐거운 호박"
    },
-   "rev": "eabd3a479c"
+   "rev": "c5ded61f6c"
   },
   {
    "id": "city_at_sunset_image_64",
@@ -3456,7 +3696,7 @@
    "width": 96,
    "height": 96,
    "colors": 16,
-   "added": "2026-11-30",
+   "added": "2027-02-14",
    "titles": {
     "en": "City at sunset",
     "es": "Ciudad al atardecer",
@@ -3468,7 +3708,7 @@
     "ja": "夕暮れの街",
     "ko": "해질녘의 도시"
    },
-   "rev": "1d78632f80"
+   "rev": "98e25c7c79"
   },
   {
    "id": "clock_2_72",
@@ -3484,7 +3724,7 @@
    "width": 72,
    "height": 72,
    "colors": 16,
-   "added": "2027-01-04",
+   "added": "2027-03-10",
    "titles": {
     "en": "Alarm clock",
     "es": "Despertador",
@@ -3496,7 +3736,7 @@
     "ja": "目覚まし時計",
     "ko": "알람 시계"
    },
-   "rev": "dfe93eae39"
+   "rev": "b0892961b0"
   },
   {
    "id": "coop_1_96",
@@ -3542,7 +3782,7 @@
    "width": 64,
    "height": 64,
    "colors": 15,
-   "added": "2026-12-11",
+   "added": "2027-03-01",
    "titles": {
     "en": "Cup of coffee",
     "es": "Taza de café",
@@ -3554,19 +3794,41 @@
     "ja": "コーヒーカップ",
     "ko": "커피 한 잔"
    },
-   "rev": "64520812a4"
+   "rev": "f608a4894d"
   },
   {
    "id": "cowboy_21_104",
    "file": "cowboy_21_104.json",
-   "title": "cowboy_21",
-   "theme": "other",
-   "tags": [],
+   "title": "Ковбой в каньоне",
+   "theme": "landscape",
+   "tags": [
+    "cowboy",
+    "canyon",
+    "horse",
+    "sunset",
+    "desert",
+    "ковбой",
+    "каньон",
+    "лошадь",
+    "закат",
+    "пустыня"
+   ],
    "width": 104,
    "height": 104,
    "colors": 13,
-   "added": "2026-11-21",
-   "rev": "5c1bc46e4d"
+   "added": "2026-12-28",
+   "titles": {
+    "en": "Cowboy in the canyon",
+    "es": "Vaquero en el cañón",
+    "pt_BR": "Cowboy no cânion",
+    "de": "Cowboy im Canyon",
+    "fr": "Cow-boy dans le canyon",
+    "tr": "Kanyonda kovboy",
+    "id": "Koboi di ngarai",
+    "ja": "峡谷のカウボーイ",
+    "ko": "협곡의 카우보이"
+   },
+   "rev": "cfb87c9115"
   },
   {
    "id": "cristiyor_woman_96",
@@ -3584,7 +3846,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-11-22",
+   "added": "2026-12-29",
    "titles": {
     "en": "Woman in a headscarf",
     "es": "Mujer con pañuelo",
@@ -3596,7 +3858,7 @@
     "ja": "スカーフの女性",
     "ko": "스카프를 쓴 여인"
    },
-   "rev": "ffce655379"
+   "rev": "31aa5c2a24"
   },
   {
    "id": "crocuses_4_72",
@@ -3612,7 +3874,7 @@
    "width": 72,
    "height": 72,
    "colors": 26,
-   "added": "2026-12-14",
+   "added": "2027-03-06",
    "titles": {
     "en": "Crocuses",
     "es": "Crocos",
@@ -3624,19 +3886,41 @@
     "ja": "クロッカス",
     "ko": "크로커스"
    },
-   "rev": "7922e2de3b"
+   "rev": "bbe0b2cfb6"
   },
   {
    "id": "crow_12_128",
    "file": "crow_12_128.json",
-   "title": "crow_12",
-   "theme": "other",
-   "tags": [],
+   "title": "Ворон с фонарём",
+   "theme": "animals",
+   "tags": [
+    "raven",
+    "crow",
+    "bird",
+    "lantern",
+    "night",
+    "ворон",
+    "ворона",
+    "птица",
+    "фонарь",
+    "ночь"
+   ],
    "width": 128,
    "height": 128,
    "colors": 13,
-   "added": "2026-11-29",
-   "rev": "9143056e5b"
+   "added": "2027-03-09",
+   "titles": {
+    "en": "Raven with a lantern",
+    "es": "Cuervo con farol",
+    "pt_BR": "Corvo com lanterna",
+    "de": "Rabe mit Laterne",
+    "fr": "Corbeau à la lanterne",
+    "tr": "Fenerli kuzgun",
+    "id": "Gagak dengan lentera",
+    "ja": "ランタンを持つカラス",
+    "ko": "등불을 든 까마귀"
+   },
+   "rev": "2c183d3b53"
   },
   {
    "id": "cute_little_fox_in_a_blooming_meadow_es_lindo_zorr_96",
@@ -3666,7 +3950,7 @@
    "width": 96,
    "height": 96,
    "colors": 22,
-   "added": "2027-01-05",
+   "added": "2027-01-16",
    "titles": {
     "en": "Cute Little Fox in a Blooming Meadow",
     "es": "Lindo zorrito en un prado florecido",
@@ -3678,13 +3962,13 @@
     "ja": "花咲く草原の可愛い子狐",
     "ko": "꽃이 핀 들판 위의 귀여운 아기 여우"
    },
-   "rev": "faca52fea4"
+   "rev": "ffd491ae0d"
   },
   {
    "id": "cute_pixel_pug_on_a_yellow_background_es_lindo_pug_96",
    "file": "cute_pixel_pug_on_a_yellow_background_es_lindo_pug_96.json",
    "title": "Милый пиксельный мопс на жёлтом фоне",
-   "theme": "other",
+   "theme": "dogs",
    "tags": [
     "мопс",
     "собака",
@@ -3707,7 +3991,7 @@
    "width": 96,
    "height": 96,
    "colors": 7,
-   "added": "2027-01-04",
+   "added": "2027-03-03",
    "titles": {
     "en": "Cute Pixel Pug on a Yellow Background",
     "es": "Lindo pug de píxeles sobre fondo amarillo",
@@ -3719,7 +4003,7 @@
     "ja": "黄色い背景の可愛いピクセルパグ",
     "ko": "노란 배경 위의 귀여운 픽셀 퍼그"
    },
-   "rev": "2c2037f791"
+   "rev": "d1f90c6525"
   },
   {
    "id": "cyberpunk_male_portrait_es_retrato_de_hombre_cyber_64",
@@ -3745,7 +4029,7 @@
    "width": 64,
    "height": 64,
    "colors": 15,
-   "added": "2027-01-16",
+   "added": "2027-03-10",
    "titles": {
     "en": "Cyberpunk Male Portrait",
     "es": "Retrato de hombre cyberpunk",
@@ -3757,7 +4041,7 @@
     "ja": "サイバーパンクの男性の肖像画",
     "ko": "사이버펑크 남성 초상화"
    },
-   "rev": "0b11192fb8"
+   "rev": "d2e7035ccc"
   },
   {
    "id": "daemon_girl_1_96",
@@ -3776,7 +4060,7 @@
    "width": 96,
    "height": 96,
    "colors": 20,
-   "added": "2026-12-08",
+   "added": "2027-01-03",
    "titles": {
     "en": "Demon girl",
     "es": "Chica demonio",
@@ -3788,7 +4072,7 @@
     "ja": "悪魔の少女",
     "ko": "악마 소녀"
    },
-   "rev": "f9506336f9"
+   "rev": "ed63f0d3f7"
   },
   {
    "id": "dog_30_96",
@@ -3808,7 +4092,7 @@
    "width": 96,
    "height": 96,
    "colors": 15,
-   "added": "2026-12-16",
+   "added": "2027-01-21",
    "titles": {
     "en": "Dog 2",
     "es": "Perro 2",
@@ -3820,7 +4104,7 @@
     "ja": "犬 2",
     "ko": "강아지 2"
    },
-   "rev": "12fd7d5002"
+   "rev": "ea5c24f4ef"
   },
   {
    "id": "dog_31_96",
@@ -3840,7 +4124,7 @@
    "width": 96,
    "height": 96,
    "colors": 22,
-   "added": "2027-01-07",
+   "added": "2027-02-04",
    "titles": {
     "en": "Dog 3",
     "es": "Perro 3",
@@ -3852,7 +4136,7 @@
     "ja": "犬 3",
     "ko": "강아지 3"
    },
-   "rev": "1156bb68b1"
+   "rev": "8be5000993"
   },
   {
    "id": "dog_32_96",
@@ -3872,7 +4156,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2027-01-03",
+   "added": "2027-03-05",
    "titles": {
     "en": "Dog 4",
     "es": "Perro 4",
@@ -3884,7 +4168,7 @@
     "ja": "犬 4",
     "ko": "강아지 4"
    },
-   "rev": "ae68b862fb"
+   "rev": "0024f49ae4"
   },
   {
    "id": "dog_33_96",
@@ -3904,7 +4188,7 @@
    "width": 96,
    "height": 96,
    "colors": 29,
-   "added": "2027-01-17",
+   "added": "2027-03-10",
    "titles": {
     "en": "Dog 16",
     "es": "Perro 16",
@@ -3916,7 +4200,7 @@
     "ja": "犬 16",
     "ko": "강아지 16"
    },
-   "rev": "1a800fce21"
+   "rev": "6a1dc3bee4"
   },
   {
    "id": "dog_34_96",
@@ -3936,7 +4220,7 @@
    "width": 96,
    "height": 96,
    "colors": 13,
-   "added": "2027-01-08",
+   "added": "2027-02-18",
    "titles": {
     "en": "Dog 5",
     "es": "Perro 5",
@@ -3948,7 +4232,7 @@
     "ja": "犬 5",
     "ko": "강아지 5"
    },
-   "rev": "a724738618"
+   "rev": "4d95116f72"
   },
   {
    "id": "dog_35_96",
@@ -3968,7 +4252,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2027-01-03",
+   "added": "2027-03-07",
    "titles": {
     "en": "Dog 6",
     "es": "Perro 6",
@@ -3980,7 +4264,7 @@
     "ja": "犬 6",
     "ko": "강아지 6"
    },
-   "rev": "ea112dcbe4"
+   "rev": "ad0f9477a8"
   },
   {
    "id": "dog_36_96",
@@ -4000,7 +4284,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-11-29",
+   "added": "2027-02-24",
    "titles": {
     "en": "Dog 17",
     "es": "Perro 17",
@@ -4012,7 +4296,7 @@
     "ja": "犬 17",
     "ko": "강아지 17"
    },
-   "rev": "fa39616333"
+   "rev": "ff5b22773d"
   },
   {
    "id": "dog_37_64",
@@ -4032,7 +4316,7 @@
    "width": 64,
    "height": 64,
    "colors": 12,
-   "added": "2027-01-05",
+   "added": "2027-01-14",
    "titles": {
     "en": "Dog 7",
     "es": "Perro 7",
@@ -4044,7 +4328,7 @@
     "ja": "犬 7",
     "ko": "강아지 7"
    },
-   "rev": "333ca463b1"
+   "rev": "afec1ec952"
   },
   {
    "id": "dog_38_96",
@@ -4064,7 +4348,7 @@
    "width": 96,
    "height": 96,
    "colors": 18,
-   "added": "2026-12-07",
+   "added": "2027-03-05",
    "titles": {
     "en": "Dog 18",
     "es": "Perro 18",
@@ -4076,7 +4360,7 @@
     "ja": "犬 18",
     "ko": "강아지 18"
    },
-   "rev": "d9b811921b"
+   "rev": "ccd6d4d120"
   },
   {
    "id": "dog_39_96",
@@ -4096,7 +4380,7 @@
    "width": 96,
    "height": 96,
    "colors": 14,
-   "added": "2027-01-09",
+   "added": "2027-02-08",
    "titles": {
     "en": "Dog 8",
     "es": "Perro 8",
@@ -4108,7 +4392,7 @@
     "ja": "犬 8",
     "ko": "강아지 8"
    },
-   "rev": "98279fa562"
+   "rev": "f97463c8cd"
   },
   {
    "id": "dog_3_128",
@@ -4128,7 +4412,7 @@
    "width": 128,
    "height": 128,
    "colors": 26,
-   "added": "2027-01-04",
+   "added": "2027-03-02",
    "titles": {
     "en": "Dog 15",
     "es": "Perro 15",
@@ -4140,7 +4424,7 @@
     "ja": "犬 15",
     "ko": "강아지 15"
    },
-   "rev": "b1ff0077b7"
+   "rev": "9c063ec70e"
   },
   {
    "id": "dog_40_96",
@@ -4192,7 +4476,7 @@
    "width": 96,
    "height": 96,
    "colors": 14,
-   "added": "2027-01-13",
+   "added": "2027-02-10",
    "titles": {
     "en": "Dog 10",
     "es": "Perro 10",
@@ -4204,7 +4488,7 @@
     "ja": "犬 10",
     "ko": "강아지 10"
    },
-   "rev": "d42b44876e"
+   "rev": "0ca9b0e655"
   },
   {
    "id": "dog_42_96",
@@ -4224,7 +4508,7 @@
    "width": 96,
    "height": 96,
    "colors": 16,
-   "added": "2026-12-01",
+   "added": "2027-02-26",
    "titles": {
     "en": "Dog 11",
     "es": "Perro 11",
@@ -4236,7 +4520,7 @@
     "ja": "犬 11",
     "ko": "강아지 11"
    },
-   "rev": "07707b4980"
+   "rev": "7acc751601"
   },
   {
    "id": "dog_43_128",
@@ -4256,7 +4540,7 @@
    "width": 128,
    "height": 128,
    "colors": 12,
-   "added": "2026-11-18",
+   "added": "2027-02-16",
    "titles": {
     "en": "Dog 12",
     "es": "Perro 12",
@@ -4268,7 +4552,7 @@
     "ja": "犬 12",
     "ko": "강아지 12"
    },
-   "rev": "b14c89e472"
+   "rev": "4362810519"
   },
   {
    "id": "dog_44_96",
@@ -4288,7 +4572,7 @@
    "width": 96,
    "height": 96,
    "colors": 14,
-   "added": "2027-01-09",
+   "added": "2027-01-27",
    "titles": {
     "en": "Dog 19",
     "es": "Perro 19",
@@ -4300,7 +4584,7 @@
     "ja": "犬 19",
     "ko": "강아지 19"
    },
-   "rev": "88bd0da5dc"
+   "rev": "31766871b9"
   },
   {
    "id": "dog_45_96",
@@ -4320,7 +4604,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2027-01-01",
+   "added": "2027-02-26",
    "titles": {
     "en": "Dog 20",
     "es": "Perro 20",
@@ -4332,7 +4616,7 @@
     "ja": "犬 20",
     "ko": "강아지 20"
    },
-   "rev": "87910bf514"
+   "rev": "bbc95f25e4"
   },
   {
    "id": "dog_46_96",
@@ -4384,7 +4668,7 @@
    "width": 96,
    "height": 96,
    "colors": 17,
-   "added": "2027-01-12",
+   "added": "2027-02-01",
    "titles": {
     "en": "Dog 21",
     "es": "Perro 21",
@@ -4396,7 +4680,7 @@
     "ja": "犬 21",
     "ko": "강아지 21"
    },
-   "rev": "ca233d7f12"
+   "rev": "54ea929c67"
   },
   {
    "id": "dog_48_64",
@@ -4416,7 +4700,7 @@
    "width": 64,
    "height": 64,
    "colors": 20,
-   "added": "2027-01-14",
+   "added": "2027-02-23",
    "titles": {
     "en": "Dog 22",
     "es": "Perro 22",
@@ -4428,7 +4712,7 @@
     "ja": "犬 22",
     "ko": "강아지 22"
    },
-   "rev": "31aba6bac9"
+   "rev": "22edbbc846"
   },
   {
    "id": "dog_49_96",
@@ -4448,7 +4732,7 @@
    "width": 96,
    "height": 96,
    "colors": 14,
-   "added": "2027-01-16",
+   "added": "2027-01-10",
    "titles": {
     "en": "Dog 23",
     "es": "Perro 23",
@@ -4460,7 +4744,7 @@
     "ja": "犬 23",
     "ko": "강아지 23"
    },
-   "rev": "51745644fa"
+   "rev": "1a57a473f1"
   },
   {
    "id": "dog_4_96",
@@ -4512,7 +4796,7 @@
    "width": 96,
    "height": 96,
    "colors": 18,
-   "added": "2026-11-23",
+   "added": "2027-01-12",
    "titles": {
     "en": "Dog 14",
     "es": "Perro 14",
@@ -4524,7 +4808,7 @@
     "ja": "犬 14",
     "ko": "강아지 14"
    },
-   "rev": "87afd1d005"
+   "rev": "8041467335"
   },
   {
    "id": "dog_51_96",
@@ -4544,7 +4828,7 @@
    "width": 96,
    "height": 96,
    "colors": 16,
-   "added": "2027-01-08",
+   "added": "2027-02-26",
    "titles": {
     "en": "Dog 24",
     "es": "Perro 24",
@@ -4556,7 +4840,7 @@
     "ja": "犬 24",
     "ko": "강아지 24"
    },
-   "rev": "f95668fbf7"
+   "rev": "176798a18c"
   },
   {
    "id": "duck_01_56",
@@ -4589,14 +4873,32 @@
   {
    "id": "duck_34_80",
    "file": "duck_34_80.json",
-   "title": "duck_34",
-   "theme": "other",
-   "tags": [],
+   "title": "Утка",
+   "theme": "animals",
+   "tags": [
+    "duck",
+    "bird",
+    "animals",
+    "утка",
+    "птица",
+    "животные"
+   ],
    "width": 80,
    "height": 80,
-   "colors": 16,
-   "added": "2026-11-23",
-   "rev": "85e8c07807"
+   "colors": 14,
+   "added": "2027-01-11",
+   "titles": {
+    "en": "Duck",
+    "es": "Pato",
+    "pt_BR": "Pato",
+    "de": "Ente",
+    "fr": "Canard",
+    "tr": "Ördek",
+    "id": "Bebek",
+    "ja": "アヒル",
+    "ko": "오리"
+   },
+   "rev": "5b5818d775"
   },
   {
    "id": "edvard_munch_the_scream_96",
@@ -4645,14 +4947,34 @@
   {
    "id": "elephant_portrait_80",
    "file": "elephant_portrait_80.json",
-   "title": "elephant_portrait",
-   "theme": "other",
-   "tags": [],
+   "title": "Портрет слона",
+   "theme": "animals",
+   "tags": [
+    "elephant",
+    "animals",
+    "portrait",
+    "savanna",
+    "слон",
+    "животные",
+    "портрет",
+    "саванна"
+   ],
    "width": 80,
    "height": 80,
-   "colors": 14,
-   "added": "2026-12-02",
-   "rev": "b1a3dd5038"
+   "colors": 10,
+   "added": "2027-01-17",
+   "titles": {
+    "en": "Elephant portrait",
+    "es": "Retrato de elefante",
+    "pt_BR": "Retrato de elefante",
+    "de": "Elefantenporträt",
+    "fr": "Portrait d'éléphant",
+    "tr": "Fil portresi",
+    "id": "Potret gajah",
+    "ja": "ゾウの肖像",
+    "ko": "코끼리 초상"
+   },
+   "rev": "ae7b735e3a"
   },
   {
    "id": "elf_girl_128",
@@ -4669,7 +4991,7 @@
    "width": 120,
    "height": 120,
    "colors": 17,
-   "added": "2026-12-02",
+   "added": "2027-01-06",
    "titles": {
     "en": "Elf girl",
     "es": "Chica elfo",
@@ -4681,7 +5003,7 @@
     "ja": "エルフの少女",
     "ko": "엘프 소녀"
    },
-   "rev": "8a7515421c"
+   "rev": "84b9584f55"
   },
   {
    "id": "evening_sky_image_96",
@@ -4700,7 +5022,7 @@
    "width": 96,
    "height": 96,
    "colors": 16,
-   "added": "2026-12-14",
+   "added": "2027-02-03",
    "titles": {
     "en": "Evening sky",
     "es": "Cielo vespertino",
@@ -4712,7 +5034,7 @@
     "ja": "夕空",
     "ko": "저녁 하늘"
    },
-   "rev": "e9213a2343"
+   "rev": "123b0df65c"
   },
   {
    "id": "fashion_girl_1_128",
@@ -4731,7 +5053,7 @@
    "width": 128,
    "height": 128,
    "colors": 10,
-   "added": "2026-11-18",
+   "added": "2027-01-21",
    "titles": {
     "en": "Girl in a hat",
     "es": "Chica con sombrero",
@@ -4743,7 +5065,7 @@
     "ja": "帽子の少女",
     "ko": "모자를 쓴 소녀"
    },
-   "rev": "7cb766ed45"
+   "rev": "9707bf6dfd"
   },
   {
    "id": "fence_in_the_forest_64",
@@ -4761,7 +5083,7 @@
    "width": 64,
    "height": 64,
    "colors": 12,
-   "added": "2026-12-19",
+   "added": "2027-01-31",
    "titles": {
     "en": "Fence in the autumn forest",
     "es": "Valla en el bosque otoñal",
@@ -4773,7 +5095,7 @@
     "ja": "秋の森の柵",
     "ko": "가을 숲속의 울타리"
    },
-   "rev": "faeac34a96"
+   "rev": "3646df0117"
   },
   {
    "id": "flowers_72",
@@ -4788,7 +5110,7 @@
    "width": 72,
    "height": 72,
    "colors": 19,
-   "added": "2026-11-22",
+   "added": "2027-03-06",
    "titles": {
     "en": "Flowers",
     "es": "Flores",
@@ -4800,7 +5122,7 @@
     "ja": "花",
     "ko": "꽃"
    },
-   "rev": "053c737bac"
+   "rev": "1f544f9787"
   },
   {
    "id": "foji_mountain_96",
@@ -4818,7 +5140,7 @@
    "width": 96,
    "height": 96,
    "colors": 15,
-   "added": "2026-12-18",
+   "added": "2027-01-29",
    "titles": {
     "en": "Mount Fuji",
     "es": "Monte Fuji",
@@ -4830,7 +5152,7 @@
     "ja": "富士山",
     "ko": "후지산"
    },
-   "rev": "5207d584f6"
+   "rev": "92f06c28a2"
   },
   {
    "id": "forest_by_the_lake_64",
@@ -4866,7 +5188,7 @@
    "width": 64,
    "height": 64,
    "colors": 18,
-   "added": "2026-12-25",
+   "added": "2027-02-17",
    "titles": {
     "en": "Forest by the lake",
     "es": "Bosque junto al lago",
@@ -4878,7 +5200,7 @@
     "ja": "湖畔の森",
     "ko": "호숫가 숲"
    },
-   "rev": "6eac128264"
+   "rev": "49912793ea"
   },
   {
    "id": "forest_campfire_96",
@@ -4896,7 +5218,7 @@
    "width": 96,
    "height": 96,
    "colors": 11,
-   "added": "2026-12-23",
+   "added": "2026-12-29",
    "titles": {
     "en": "Campfire in the forest",
     "es": "Fogata en el bosque",
@@ -4908,7 +5230,7 @@
     "ja": "森のたき火",
     "ko": "숲속 모닥불"
    },
-   "rev": "de5861c64e"
+   "rev": "a9fa9627b6"
   },
   {
    "id": "forest_in_the_mountains_64",
@@ -4925,7 +5247,7 @@
    "width": 64,
    "height": 64,
    "colors": 11,
-   "added": "2026-12-13",
+   "added": "2027-01-20",
    "titles": {
     "en": "Forest in the mountains",
     "es": "Bosque en las montañas",
@@ -4937,31 +5259,71 @@
     "ja": "山の森",
     "ko": "산속의 숲"
    },
-   "rev": "959251e069"
+   "rev": "1cc43bfd20"
   },
   {
    "id": "fox_and_moon_104",
    "file": "fox_and_moon_104.json",
-   "title": "fox_and_moon",
-   "theme": "other",
-   "tags": [],
+   "title": "Лиса и луна",
+   "theme": "animals",
+   "tags": [
+    "fox",
+    "moon",
+    "night",
+    "animals",
+    "лиса",
+    "луна",
+    "ночь",
+    "животные"
+   ],
    "width": 104,
    "height": 104,
    "colors": 12,
-   "added": "2026-11-20",
-   "rev": "1ce24ceec2"
+   "added": "2027-02-07",
+   "titles": {
+    "en": "Fox and the Moon",
+    "es": "Zorro y luna",
+    "pt_BR": "Raposa e lua",
+    "de": "Fuchs und Mond",
+    "fr": "Renard et lune",
+    "tr": "Tilki ve ay",
+    "id": "Rubah dan bulan",
+    "ja": "キツネと月",
+    "ko": "여우와 달"
+   },
+   "rev": "473d691844"
   },
   {
    "id": "fox_portrait_128",
    "file": "fox_portrait_128.json",
-   "title": "fox_portrait",
-   "theme": "other",
-   "tags": [],
+   "title": "Портрет лисы",
+   "theme": "animals",
+   "tags": [
+    "fox",
+    "portrait",
+    "animals",
+    "forest",
+    "лиса",
+    "портрет",
+    "животные",
+    "лес"
+   ],
    "width": 128,
    "height": 128,
-   "colors": 16,
-   "added": "2026-12-05",
-   "rev": "2187f7d858"
+   "colors": 15,
+   "added": "2027-03-09",
+   "titles": {
+    "en": "Fox portrait",
+    "es": "Retrato de zorro",
+    "pt_BR": "Retrato de raposa",
+    "de": "Fuchsporträt",
+    "fr": "Portrait de renard",
+    "tr": "Tilki portresi",
+    "id": "Potret rubah",
+    "ja": "キツネの肖像",
+    "ko": "여우 초상"
+   },
+   "rev": "b85f1e359c"
   },
   {
    "id": "frof_crasy_2_120",
@@ -4976,7 +5338,7 @@
    "width": 120,
    "height": 120,
    "colors": 14,
-   "added": "2026-12-12",
+   "added": "2027-02-24",
    "titles": {
     "en": "Frog",
     "es": "Rana",
@@ -4988,7 +5350,7 @@
     "ja": "カエル",
     "ko": "개구리"
    },
-   "rev": "8c60f4903b"
+   "rev": "cea6246c8f"
   },
   {
    "id": "fruit_7_64",
@@ -5010,7 +5372,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-11-18",
+   "added": "2027-03-06",
    "titles": {
     "en": "Fruit",
     "es": "Fruta",
@@ -5022,7 +5384,7 @@
     "ja": "フルーツ",
     "ko": "과일"
    },
-   "rev": "507394f09a"
+   "rev": "7c2109c4c5"
   },
   {
    "id": "ghost_with_a_cup_of_coffee_64",
@@ -5041,7 +5403,7 @@
    "width": 64,
    "height": 64,
    "colors": 5,
-   "added": "2027-01-08",
+   "added": "2027-03-04",
    "titles": {
     "en": "Ghost with a cup of coffee",
     "es": "Fantasma con una taza de café",
@@ -5053,151 +5415,391 @@
     "ja": "コーヒーを持つ幽霊",
     "ko": "커피를 든 유령"
    },
-   "rev": "1459420e7b"
+   "rev": "08dc903339"
   },
   {
    "id": "girl_09801_80",
    "file": "girl_09801_80.json",
-   "title": "girl_09801",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 1",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 80,
    "height": 80,
    "colors": 19,
-   "added": "2026-12-07",
-   "rev": "e256f79c49"
+   "added": "2027-01-10",
+   "titles": {
+    "en": "Girl 1",
+    "es": "Chica 1",
+    "pt_BR": "Garota 1",
+    "de": "Mädchen 1",
+    "fr": "Fille 1",
+    "tr": "Kız 1",
+    "id": "Gadis 1",
+    "ja": "少女 1",
+    "ko": "소녀 1"
+   },
+   "rev": "0fe8e77a51"
   },
   {
    "id": "girl_0981_104",
    "file": "girl_0981_104.json",
-   "title": "girl_0981",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 2",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 23,
-   "added": "2026-11-28",
-   "rev": "5d3689ad45"
+   "colors": 17,
+   "added": "2027-01-02",
+   "titles": {
+    "en": "Girl 2",
+    "es": "Chica 2",
+    "pt_BR": "Garota 2",
+    "de": "Mädchen 2",
+    "fr": "Fille 2",
+    "tr": "Kız 2",
+    "id": "Gadis 2",
+    "ja": "少女 2",
+    "ko": "소녀 2"
+   },
+   "rev": "00459b41e4"
   },
   {
    "id": "girl_0982_104",
    "file": "girl_0982_104.json",
-   "title": "girl_0982",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 3",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 27,
-   "added": "2026-11-29",
-   "rev": "2498b99e0e"
+   "colors": 23,
+   "added": "2027-01-25",
+   "titles": {
+    "en": "Girl 3",
+    "es": "Chica 3",
+    "pt_BR": "Garota 3",
+    "de": "Mädchen 3",
+    "fr": "Fille 3",
+    "tr": "Kız 3",
+    "id": "Gadis 3",
+    "ja": "少女 3",
+    "ko": "소녀 3"
+   },
+   "rev": "660b97fa57"
   },
   {
    "id": "girl_0983_104",
    "file": "girl_0983_104.json",
-   "title": "girl_0983",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 4",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 14,
-   "added": "2026-11-30",
-   "rev": "f395a92bb4"
+   "colors": 13,
+   "added": "2027-01-20",
+   "titles": {
+    "en": "Girl 4",
+    "es": "Chica 4",
+    "pt_BR": "Garota 4",
+    "de": "Mädchen 4",
+    "fr": "Fille 4",
+    "tr": "Kız 4",
+    "id": "Gadis 4",
+    "ja": "少女 4",
+    "ko": "소녀 4"
+   },
+   "rev": "757a2516ff"
   },
   {
    "id": "girl_0984_104",
    "file": "girl_0984_104.json",
-   "title": "girl_0984",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 5",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 17,
-   "added": "2026-12-01",
-   "rev": "73afbb0e33"
+   "colors": 15,
+   "added": "2027-02-01",
+   "titles": {
+    "en": "Girl 5",
+    "es": "Chica 5",
+    "pt_BR": "Garota 5",
+    "de": "Mädchen 5",
+    "fr": "Fille 5",
+    "tr": "Kız 5",
+    "id": "Gadis 5",
+    "ja": "少女 5",
+    "ko": "소녀 5"
+   },
+   "rev": "748d7004cc"
   },
   {
    "id": "girl_0985_104",
    "file": "girl_0985_104.json",
-   "title": "girl_0985",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 6",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 25,
-   "added": "2026-12-02",
-   "rev": "6e2e600ae6"
+   "colors": 24,
+   "added": "2027-01-05",
+   "titles": {
+    "en": "Girl 6",
+    "es": "Chica 6",
+    "pt_BR": "Garota 6",
+    "de": "Mädchen 6",
+    "fr": "Fille 6",
+    "tr": "Kız 6",
+    "id": "Gadis 6",
+    "ja": "少女 6",
+    "ko": "소녀 6"
+   },
+   "rev": "0957170088"
   },
   {
    "id": "girl_0986_104",
    "file": "girl_0986_104.json",
-   "title": "girl_0986",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 7",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 17,
-   "added": "2026-12-03",
-   "rev": "c43f2e53f2"
+   "colors": 12,
+   "added": "2027-01-19",
+   "titles": {
+    "en": "Girl 7",
+    "es": "Chica 7",
+    "pt_BR": "Garota 7",
+    "de": "Mädchen 7",
+    "fr": "Fille 7",
+    "tr": "Kız 7",
+    "id": "Gadis 7",
+    "ja": "少女 7",
+    "ko": "소녀 7"
+   },
+   "rev": "4a7bff5c98"
   },
   {
    "id": "girl_0987_104",
    "file": "girl_0987_104.json",
-   "title": "girl_0987",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 8",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
    "colors": 14,
-   "added": "2026-12-04",
-   "rev": "76bb543c91"
+   "added": "2027-01-15",
+   "titles": {
+    "en": "Girl 8",
+    "es": "Chica 8",
+    "pt_BR": "Garota 8",
+    "de": "Mädchen 8",
+    "fr": "Fille 8",
+    "tr": "Kız 8",
+    "id": "Gadis 8",
+    "ja": "少女 8",
+    "ko": "소녀 8"
+   },
+   "rev": "43417644ea"
   },
   {
    "id": "girl_0988_104",
    "file": "girl_0988_104.json",
-   "title": "girl_0988",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 9",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 24,
-   "added": "2026-12-05",
-   "rev": "53f71af622"
+   "colors": 17,
+   "added": "2027-01-29",
+   "titles": {
+    "en": "Girl 9",
+    "es": "Chica 9",
+    "pt_BR": "Garota 9",
+    "de": "Mädchen 9",
+    "fr": "Fille 9",
+    "tr": "Kız 9",
+    "id": "Gadis 9",
+    "ja": "少女 9",
+    "ko": "소녀 9"
+   },
+   "rev": "4ab2669060"
   },
   {
    "id": "girl_0989_104",
    "file": "girl_0989_104.json",
-   "title": "girl_0989",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 10",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 18,
-   "added": "2026-12-06",
-   "rev": "110690d1f3"
+   "colors": 14,
+   "added": "2027-02-02",
+   "titles": {
+    "en": "Girl 10",
+    "es": "Chica 10",
+    "pt_BR": "Garota 10",
+    "de": "Mädchen 10",
+    "fr": "Fille 10",
+    "tr": "Kız 10",
+    "id": "Gadis 10",
+    "ja": "少女 10",
+    "ko": "소녀 10"
+   },
+   "rev": "4e62fc4398"
   },
   {
    "id": "girl_098_104",
    "file": "girl_098_104.json",
-   "title": "girl_098",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 11",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 21,
-   "added": "2026-11-27",
-   "rev": "1cecbe7091"
+   "colors": 17,
+   "added": "2027-01-23",
+   "titles": {
+    "en": "Girl 11",
+    "es": "Chica 11",
+    "pt_BR": "Garota 11",
+    "de": "Mädchen 11",
+    "fr": "Fille 11",
+    "tr": "Kız 11",
+    "id": "Gadis 11",
+    "ja": "少女 11",
+    "ko": "소녀 11"
+   },
+   "rev": "5098528a7c"
   },
   {
    "id": "girl_09_80",
    "file": "girl_09_80.json",
-   "title": "girl_09",
-   "theme": "other",
-   "tags": [],
+   "title": "Девушка 12",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "portrait",
+    "anime",
+    "face",
+    "девушка",
+    "портрет",
+    "аниме",
+    "лицо"
+   ],
    "width": 80,
    "height": 80,
    "colors": 8,
-   "added": "2026-12-04",
-   "rev": "40e33a877f"
+   "added": "2027-01-22",
+   "titles": {
+    "en": "Girl 12",
+    "es": "Chica 12",
+    "pt_BR": "Garota 12",
+    "de": "Mädchen 12",
+    "fr": "Fille 12",
+    "tr": "Kız 12",
+    "id": "Gadis 12",
+    "ja": "少女 12",
+    "ko": "소녀 12"
+   },
+   "rev": "c62227d9bd"
   },
   {
    "id": "girl_2_64",
@@ -5216,7 +5818,7 @@
    "width": 64,
    "height": 64,
    "colors": 17,
-   "added": "2026-11-30",
+   "added": "2027-01-12",
    "titles": {
     "en": "Portrait of a girl",
     "es": "Retrato de una chica",
@@ -5228,7 +5830,7 @@
     "ja": "少女の肖像",
     "ko": "소녀의 초상"
    },
-   "rev": "60646505cf"
+   "rev": "738a4fd401"
   },
   {
    "id": "girl_96",
@@ -5247,7 +5849,7 @@
    "width": 96,
    "height": 96,
    "colors": 20,
-   "added": "2026-12-09",
+   "added": "2027-01-11",
    "titles": {
     "en": "Girl among greenery",
     "es": "Chica entre el verde",
@@ -5259,7 +5861,7 @@
     "ja": "緑の中の少女",
     "ko": "초록 속의 소녀"
    },
-   "rev": "aac267fc4c"
+   "rev": "b385238532"
   },
   {
    "id": "girl_on_a_bicycle_128",
@@ -5276,7 +5878,7 @@
    "width": 128,
    "height": 128,
    "colors": 14,
-   "added": "2026-11-23",
+   "added": "2027-01-09",
    "titles": {
     "en": "Girl on a bicycle",
     "es": "Chica en bicicleta",
@@ -5288,7 +5890,7 @@
     "ja": "自転車の少女",
     "ko": "자전거 탄 소녀"
    },
-   "rev": "42d152e90e"
+   "rev": "e55030ccb2"
   },
   {
    "id": "girl_with_a_lollipop_96",
@@ -5306,7 +5908,7 @@
    "width": 96,
    "height": 96,
    "colors": 11,
-   "added": "2026-12-05",
+   "added": "2027-01-16",
    "titles": {
     "en": "Girl with a lollipop",
     "es": "Chica con una piruleta",
@@ -5318,7 +5920,7 @@
     "ja": "ロリポップの少女",
     "ko": "막대사탕을 든 소녀"
    },
-   "rev": "7f02b879be"
+   "rev": "0e81ba9d61"
   },
   {
    "id": "girl_with_a_pearl_earring_96",
@@ -5394,7 +5996,7 @@
    "width": 96,
    "height": 96,
    "colors": 22,
-   "added": "2026-11-25",
+   "added": "2027-01-23",
    "titles": {
     "en": "American Gothic",
     "es": "Gótico americano",
@@ -5406,7 +6008,7 @@
     "ja": "アメリカン・ゴシック",
     "ko": "아메리칸 고딕"
    },
-   "rev": "e0b1c19c43"
+   "rev": "d410d8c28d"
   },
   {
    "id": "grapes_3_64",
@@ -5421,7 +6023,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2027-01-03",
+   "added": "2027-02-23",
    "titles": {
     "en": "Grapes",
     "es": "Uvas",
@@ -5433,7 +6035,7 @@
     "ja": "ブドウ",
     "ko": "포도"
    },
-   "rev": "f5cef269a4"
+   "rev": "0c4ca33cb1"
   },
   {
    "id": "grass_on_the_meadow_96",
@@ -5461,7 +6063,7 @@
    "width": 96,
    "height": 96,
    "colors": 18,
-   "added": "2026-12-02",
+   "added": "2027-01-10",
    "titles": {
     "en": "Grass on the Meadow",
     "es": "Hierba en el prado",
@@ -5473,7 +6075,7 @@
     "ja": "草原の草",
     "ko": "초원의 풀"
    },
-   "rev": "e9cb1590fe"
+   "rev": "8c581bc640"
   },
   {
    "id": "hangry_girl_96",
@@ -5491,7 +6093,7 @@
    "width": 96,
    "height": 96,
    "colors": 18,
-   "added": "2026-12-01",
+   "added": "2027-01-24",
    "titles": {
     "en": "Angry girl",
     "es": "Chica enfadada",
@@ -5503,7 +6105,7 @@
     "ja": "怒った少女",
     "ko": "화난 소녀"
    },
-   "rev": "3ba30166b8"
+   "rev": "6c2e8b225b"
   },
   {
    "id": "heart_9_128",
@@ -5563,7 +6165,7 @@
    "width": 64,
    "height": 64,
    "colors": 14,
-   "added": "2026-11-20",
+   "added": "2027-03-09",
    "titles": {
     "en": "Sphinx and Pyramid",
     "es": "Esfinge y pirámide",
@@ -5575,7 +6177,7 @@
     "ja": "スフィンクスとピラミッド",
     "ko": "스핑크스와 피라미드"
    },
-   "rev": "9ff65c17aa"
+   "rev": "13cacbcc56"
   },
   {
    "id": "house_123_128",
@@ -5622,7 +6224,7 @@
    "width": 96,
    "height": 96,
    "colors": 19,
-   "added": "2026-12-17",
+   "added": "2027-01-11",
    "titles": {
     "en": "House among greenery",
     "es": "Casa entre el verde",
@@ -5634,7 +6236,7 @@
     "ja": "緑の中の家",
     "ko": "초록 속의 집"
    },
-   "rev": "ec1380b970"
+   "rev": "f0c43106c8"
   },
   {
    "id": "house_7_120",
@@ -5650,7 +6252,7 @@
    "width": 120,
    "height": 120,
    "colors": 13,
-   "added": "2026-11-18",
+   "added": "2027-01-16",
    "titles": {
     "en": "Cozy house",
     "es": "Casa acogedora",
@@ -5662,7 +6264,7 @@
     "ja": "居心地のよい家",
     "ko": "아늑한 집"
    },
-   "rev": "fd2ed5debc"
+   "rev": "f808c105b1"
   },
   {
    "id": "house_in_mountyn_88",
@@ -5679,7 +6281,7 @@
    "width": 88,
    "height": 88,
    "colors": 19,
-   "added": "2026-12-07",
+   "added": "2027-02-18",
    "titles": {
     "en": "House in the mountains",
     "es": "Casa en las montañas",
@@ -5691,7 +6293,7 @@
     "ja": "山の家",
     "ko": "산속의 집"
    },
-   "rev": "1ae35c4a58"
+   "rev": "6c2dabadcb"
   },
   {
    "id": "house_on_ligovsky_64",
@@ -5720,7 +6322,7 @@
    "width": 64,
    "height": 64,
    "colors": 16,
-   "added": "2026-11-18",
+   "added": "2027-01-18",
    "titles": {
     "en": "House on Ligovsky",
     "es": "Casa en Ligovski",
@@ -5732,7 +6334,7 @@
     "ja": "リゴフスキー通りの家",
     "ko": "리고프스키의 집"
    },
-   "rev": "b46373bb98"
+   "rev": "ad648a0455"
   },
   {
    "id": "houses_on_the_river_96",
@@ -5750,7 +6352,7 @@
    "width": 96,
    "height": 96,
    "colors": 19,
-   "added": "2026-12-15",
+   "added": "2027-01-19",
    "titles": {
     "en": "Houses by the river",
     "es": "Casas junto al río",
@@ -5762,7 +6364,7 @@
     "ja": "川辺の家々",
     "ko": "강가의 집들"
    },
-   "rev": "1897cddc69"
+   "rev": "5967d04424"
   },
   {
    "id": "hut_in_the_mountains_image_96",
@@ -5781,7 +6383,7 @@
    "width": 96,
    "height": 96,
    "colors": 15,
-   "added": "2026-12-04",
+   "added": "2027-01-27",
    "titles": {
     "en": "Hut in the mountains",
     "es": "Cabaña en las montañas",
@@ -5793,7 +6395,7 @@
     "ja": "山小屋",
     "ko": "산속의 오두막"
    },
-   "rev": "32ad1fd2d9"
+   "rev": "7bedb0bfb3"
   },
   {
    "id": "image_90",
@@ -5818,7 +6420,7 @@
    "width": 90,
    "height": 90,
    "colors": 30,
-   "added": "2026-12-11",
+   "added": "2027-01-26",
    "titles": {
     "en": "Neon Runner",
     "es": "Corredora de neón",
@@ -5830,7 +6432,7 @@
     "ja": "ネオンランナー",
     "ko": "네온 러нер"
    },
-   "rev": "0da751f0bb"
+   "rev": "7dd60922a4"
   },
   {
    "id": "in_castle_23_104",
@@ -5846,7 +6448,7 @@
    "width": 95,
    "height": 95,
    "colors": 14,
-   "added": "2027-01-14",
+   "added": "2026-12-28",
    "titles": {
     "en": "In the castle",
     "es": "En el castillo",
@@ -5858,7 +6460,7 @@
     "ja": "城の中",
     "ko": "성 안에서"
    },
-   "rev": "f95e036076"
+   "rev": "8c910e902f"
   },
   {
    "id": "in_the_bus_128",
@@ -5875,7 +6477,7 @@
    "width": 128,
    "height": 128,
    "colors": 18,
-   "added": "2027-01-12",
+   "added": "2027-01-09",
    "titles": {
     "en": "On the bus",
     "es": "En el autobús",
@@ -5887,7 +6489,7 @@
     "ja": "バスの中",
     "ko": "버스 안에서"
    },
-   "rev": "9db0907b97"
+   "rev": "c1aa46dd51"
   },
   {
    "id": "in_the_mountains_image_64",
@@ -5904,7 +6506,7 @@
    "width": 64,
    "height": 64,
    "colors": 14,
-   "added": "2026-11-28",
+   "added": "2027-01-28",
    "titles": {
     "en": "Mountains at sunset",
     "es": "Montañas al atardecer",
@@ -5916,7 +6518,7 @@
     "ja": "夕暮れの山々",
     "ko": "해질녘의 산"
    },
-   "rev": "0d45a1e9fd"
+   "rev": "2479df30db"
   },
   {
    "id": "isaakievskiy_sobor_sankt_peterburg_96",
@@ -5936,7 +6538,7 @@
    "width": 96,
    "height": 96,
    "colors": 18,
-   "added": "2026-12-12",
+   "added": "2027-01-09",
    "titles": {
     "en": "Saint Isaac's Cathedral",
     "es": "Catedral de San Isaac",
@@ -5948,7 +6550,7 @@
     "ja": "イサアク大聖堂",
     "ko": "이삭 대성당"
    },
-   "rev": "2d3d727622"
+   "rev": "fe2ec0bdeb"
   },
   {
    "id": "jacob_jordaens_pegasus_96",
@@ -5978,7 +6580,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-11-27",
+   "added": "2027-01-24",
    "titles": {
     "en": "Pegasus",
     "es": "Pegaso",
@@ -5990,19 +6592,39 @@
     "ja": "ペガサス",
     "ko": "페가수스"
    },
-   "rev": "422acb8d2f"
+   "rev": "b090c0669e"
   },
   {
    "id": "kangaroo_portrait_96",
    "file": "kangaroo_portrait_96.json",
-   "title": "kangaroo_portrait",
-   "theme": "other",
-   "tags": [],
+   "title": "Портрет кенгуру",
+   "theme": "animals",
+   "tags": [
+    "kangaroo",
+    "portrait",
+    "animals",
+    "australia",
+    "кенгуру",
+    "портрет",
+    "животные",
+    "австралия"
+   ],
    "width": 96,
    "height": 96,
-   "colors": 20,
-   "added": "2026-12-01",
-   "rev": "a8580bc571"
+   "colors": 19,
+   "added": "2027-03-08",
+   "titles": {
+    "en": "Kangaroo portrait",
+    "es": "Retrato de canguro",
+    "pt_BR": "Retrato de canguru",
+    "de": "Känguru-Porträt",
+    "fr": "Portrait de kangourou",
+    "tr": "Kanguru portresi",
+    "id": "Potret kanguru",
+    "ja": "カンガルーの肖像",
+    "ko": "캥거루 초상"
+   },
+   "rev": "e3edeb354a"
   },
   {
    "id": "kazanskiy_sobor_sankt_peterburg_96",
@@ -6022,7 +6644,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2026-12-09",
+   "added": "2027-01-12",
    "titles": {
     "en": "Kazan Cathedral",
     "es": "Catedral de Kazán",
@@ -6034,7 +6656,7 @@
     "ja": "カザン大聖堂",
     "ko": "카잔 대성당"
    },
-   "rev": "4a60f5f077"
+   "rev": "a7b97f59b8"
   },
   {
    "id": "klimt_the_kiss_96",
@@ -6066,7 +6688,7 @@
    "width": 96,
    "height": 96,
    "colors": 17,
-   "added": "2026-11-18",
+   "added": "2027-01-25",
    "titles": {
     "en": "The Kiss",
     "es": "El beso",
@@ -6078,31 +6700,71 @@
     "ja": "接吻",
     "ko": "키스"
    },
-   "rev": "0e97f01744"
+   "rev": "61f557c4ba"
   },
   {
    "id": "knight_in_forest_104",
    "file": "knight_in_forest_104.json",
-   "title": "knight_in_forest",
-   "theme": "other",
-   "tags": [],
+   "title": "Рыцарь в лесу",
+   "theme": "fantasy",
+   "tags": [
+    "knight",
+    "forest",
+    "armor",
+    "fantasy",
+    "рыцарь",
+    "лес",
+    "доспехи",
+    "фэнтези"
+   ],
    "width": 104,
    "height": 104,
    "colors": 11,
-   "added": "2026-11-23",
-   "rev": "840d147b00"
+   "added": "2027-02-25",
+   "titles": {
+    "en": "Knight in the forest",
+    "es": "Caballero en el bosque",
+    "pt_BR": "Cavaleiro na floresta",
+    "de": "Ritter im Wald",
+    "fr": "Chevalier dans la forêt",
+    "tr": "Ormanda şövalye",
+    "id": "Ksatria di hutan",
+    "ja": "森の騎士",
+    "ko": "숲속의 기사"
+   },
+   "rev": "0d911c4ebb"
   },
   {
    "id": "korgiy_88",
    "file": "korgiy_88.json",
-   "title": "korgiy",
-   "theme": "other",
-   "tags": [],
+   "title": "Корги",
+   "theme": "dogs",
+   "tags": [
+    "corgi",
+    "dog",
+    "pet",
+    "animals",
+    "корги",
+    "собака",
+    "питомец",
+    "животные"
+   ],
    "width": 88,
    "height": 88,
-   "colors": 24,
-   "added": "2026-11-27",
-   "rev": "5ea0bfba93"
+   "colors": 20,
+   "added": "2027-02-28",
+   "titles": {
+    "en": "Corgi",
+    "es": "Corgi",
+    "pt_BR": "Corgi",
+    "de": "Corgi",
+    "fr": "Corgi",
+    "tr": "Corgi",
+    "id": "Corgi",
+    "ja": "コーギー",
+    "ko": "코기"
+   },
+   "rev": "aaf787d8c5"
   },
   {
    "id": "lady_with_an_ermine_leonardo_da_vinci_google_art_p_128",
@@ -6132,7 +6794,7 @@
    "width": 128,
    "height": 128,
    "colors": 7,
-   "added": "2026-11-23",
+   "added": "2027-01-26",
    "titles": {
     "en": "Lady with an Ermine",
     "es": "La dama del armiño",
@@ -6144,7 +6806,7 @@
     "ja": "白貂を抱く貴婦人",
     "ko": "흰 족제비를 안은 여인"
    },
-   "rev": "d1bddd7f53"
+   "rev": "278e0e04a6"
   },
   {
    "id": "lamppost_in_the_park_96",
@@ -6161,7 +6823,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-16",
+   "added": "2027-02-06",
    "titles": {
     "en": "Lamppost in the park",
     "es": "Farola en el parque",
@@ -6173,7 +6835,7 @@
     "ja": "公園の街灯",
     "ko": "공원의 가로등"
    },
-   "rev": "d4c4fca0b6"
+   "rev": "09b4654338"
   },
   {
    "id": "leonardo_da_vinci_mona_lisa_96",
@@ -6233,7 +6895,7 @@
    "width": 128,
    "height": 128,
    "colors": 15,
-   "added": "2026-11-18",
+   "added": "2027-01-31",
    "titles": {
     "en": "Light bulb",
     "es": "Bombilla",
@@ -6245,7 +6907,7 @@
     "ja": "電球",
     "ko": "전구"
    },
-   "rev": "c6128890c2"
+   "rev": "fd959d56f4"
   },
   {
    "id": "loves_cat_96",
@@ -6261,7 +6923,7 @@
    "width": 92,
    "height": 92,
    "colors": 18,
-   "added": "2026-12-23",
+   "added": "2027-02-11",
    "titles": {
     "en": "Beloved cat",
     "es": "Gato querido",
@@ -6273,7 +6935,7 @@
     "ja": "大好きな猫",
     "ko": "사랑하는 고양이"
    },
-   "rev": "007c90548c"
+   "rev": "908301786a"
   },
   {
    "id": "makeup_girl_128",
@@ -6292,7 +6954,7 @@
    "width": 128,
    "height": 128,
    "colors": 20,
-   "added": "2026-12-07",
+   "added": "2026-12-30",
    "titles": {
     "en": "Girl with makeup",
     "es": "Chica con maquillaje",
@@ -6304,7 +6966,7 @@
     "ja": "メイクの少女",
     "ko": "화장한 소녀"
    },
-   "rev": "ae91950724"
+   "rev": "e4f4433e1a"
   },
   {
    "id": "malevich_kazimir_severinovich_black_square_64",
@@ -6336,7 +6998,7 @@
    "width": 64,
    "height": 64,
    "colors": 7,
-   "added": "2026-11-20",
+   "added": "2027-01-27",
    "titles": {
     "en": "Black Square",
     "es": "Cuadrado negro",
@@ -6348,7 +7010,7 @@
     "ja": "黒の正方形",
     "ko": "검은 사각형"
    },
-   "rev": "9e068f18fc"
+   "rev": "a4cd3b1ed7"
   },
   {
    "id": "mandala_001_64",
@@ -6368,7 +7030,7 @@
    "width": 64,
    "height": 64,
    "colors": 11,
-   "added": "2026-12-31",
+   "added": "2026-12-28",
    "titles": {
     "en": "Mandala 1",
     "ru": "Мандала 1",
@@ -6381,7 +7043,7 @@
     "ja": "マンダラ 1",
     "ko": "만다라 1"
    },
-   "rev": "c6460825bd"
+   "rev": "5f07f4cfa9"
   },
   {
    "id": "mandala_001_96",
@@ -6401,7 +7063,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-12-08",
+   "added": "2026-12-29",
    "titles": {
     "en": "Mandala 1",
     "ru": "Мандала 1",
@@ -6414,7 +7076,7 @@
     "ja": "マンダラ 1",
     "ko": "만다라 1"
    },
-   "rev": "32f33ba7eb"
+   "rev": "e91fceb813"
   },
   {
    "id": "mandala_002_64",
@@ -6434,7 +7096,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-12",
+   "added": "2026-12-30",
    "titles": {
     "en": "Mandala 2",
     "ru": "Мандала 2",
@@ -6447,7 +7109,7 @@
     "ja": "マンダラ 2",
     "ko": "만다라 2"
    },
-   "rev": "b5176c35d8"
+   "rev": "37702e0218"
   },
   {
    "id": "mandala_002_96",
@@ -6500,7 +7162,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-26",
+   "added": "2026-12-31",
    "titles": {
     "en": "Mandala 3",
     "ru": "Мандала 3",
@@ -6513,7 +7175,7 @@
     "ja": "マンダラ 3",
     "ko": "만다라 3"
    },
-   "rev": "35269798f1"
+   "rev": "048929a205"
   },
   {
    "id": "mandala_003_96",
@@ -6533,7 +7195,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-06",
+   "added": "2027-01-01",
    "titles": {
     "en": "Mandala 3",
     "ru": "Мандала 3",
@@ -6546,7 +7208,7 @@
     "ja": "マンダラ 3",
     "ko": "만다라 3"
    },
-   "rev": "808be81310"
+   "rev": "a957f03f75"
   },
   {
    "id": "mandala_004_64",
@@ -6566,7 +7228,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-23",
+   "added": "2027-01-02",
    "titles": {
     "en": "Mandala 4",
     "ru": "Мандала 4",
@@ -6579,7 +7241,7 @@
     "ja": "マンダラ 4",
     "ko": "만다라 4"
    },
-   "rev": "a25cfbf007"
+   "rev": "321cc7283b"
   },
   {
    "id": "mandala_004_96",
@@ -6599,7 +7261,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-11-18",
+   "added": "2027-01-03",
    "titles": {
     "en": "Mandala 4",
     "ru": "Мандала 4",
@@ -6612,7 +7274,7 @@
     "ja": "マンダラ 4",
     "ko": "만다라 4"
    },
-   "rev": "4ffc52ff9f"
+   "rev": "b1b748d266"
   },
   {
    "id": "mandala_005_64",
@@ -6632,7 +7294,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-21",
+   "added": "2027-01-04",
    "titles": {
     "en": "Mandala 5",
     "ru": "Мандала 5",
@@ -6645,7 +7307,7 @@
     "ja": "マンダラ 5",
     "ko": "만다라 5"
    },
-   "rev": "bc423fdd8a"
+   "rev": "ea6ddd2317"
   },
   {
    "id": "mandala_005_96",
@@ -6698,7 +7360,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-25",
+   "added": "2027-01-05",
    "titles": {
     "en": "Mandala 6",
     "ru": "Мандала 6",
@@ -6711,7 +7373,7 @@
     "ja": "マンダラ 6",
     "ko": "만다라 6"
    },
-   "rev": "b4a3ffa4d5"
+   "rev": "0a4e2601e1"
   },
   {
    "id": "mandala_006_96",
@@ -6731,7 +7393,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-11-28",
+   "added": "2027-01-06",
    "titles": {
     "en": "Mandala 6",
     "ru": "Мандала 6",
@@ -6744,7 +7406,7 @@
     "ja": "マンダラ 6",
     "ko": "만다라 6"
    },
-   "rev": "602c90833f"
+   "rev": "9d85c5bd01"
   },
   {
    "id": "mandala_007_64",
@@ -6764,7 +7426,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-27",
+   "added": "2027-01-07",
    "titles": {
     "en": "Mandala 7",
     "ru": "Мандала 7",
@@ -6777,7 +7439,7 @@
     "ja": "マンダラ 7",
     "ko": "만다라 7"
    },
-   "rev": "fa10d4fdac"
+   "rev": "fa26988b82"
   },
   {
    "id": "mandala_007_96",
@@ -6797,7 +7459,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-16",
+   "added": "2027-01-08",
    "titles": {
     "en": "Mandala 7",
     "ru": "Мандала 7",
@@ -6810,7 +7472,7 @@
     "ja": "マンダラ 7",
     "ko": "만다라 7"
    },
-   "rev": "7e3440a6a0"
+   "rev": "a69ec38093"
   },
   {
    "id": "mandala_008_64",
@@ -6830,7 +7492,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-20",
+   "added": "2027-01-09",
    "titles": {
     "en": "Mandala 8",
     "ru": "Мандала 8",
@@ -6843,7 +7505,7 @@
     "ja": "マンダラ 8",
     "ko": "만다라 8"
    },
-   "rev": "d8143f4ec9"
+   "rev": "68d8ee1538"
   },
   {
    "id": "mandala_008_96",
@@ -6863,7 +7525,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-11",
+   "added": "2027-01-10",
    "titles": {
     "en": "Mandala 8",
     "ru": "Мандала 8",
@@ -6876,7 +7538,7 @@
     "ja": "マンダラ 8",
     "ko": "만다라 8"
    },
-   "rev": "9539ffab85"
+   "rev": "9a357d5570"
   },
   {
    "id": "mandala_009_64",
@@ -6896,7 +7558,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-17",
+   "added": "2027-01-11",
    "titles": {
     "en": "Mandala 9",
     "ru": "Мандала 9",
@@ -6909,7 +7571,7 @@
     "ja": "マンダラ 9",
     "ko": "만다라 9"
    },
-   "rev": "f0e84f2de4"
+   "rev": "040d35b55a"
   },
   {
    "id": "mandala_009_96",
@@ -6929,7 +7591,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-11-24",
+   "added": "2027-01-12",
    "titles": {
     "en": "Mandala 9",
     "ru": "Мандала 9",
@@ -6942,7 +7604,7 @@
     "ja": "マンダラ 9",
     "ko": "만다라 9"
    },
-   "rev": "fc281c0144"
+   "rev": "9af923dcb8"
   },
   {
    "id": "mandala_010_64",
@@ -6962,7 +7624,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-28",
+   "added": "2027-01-13",
    "titles": {
     "en": "Mandala 10",
     "ru": "Мандала 10",
@@ -6975,7 +7637,7 @@
     "ja": "マンダラ 10",
     "ko": "만다라 10"
    },
-   "rev": "1ef78a84bd"
+   "rev": "4f9202733b"
   },
   {
    "id": "mandala_010_96",
@@ -6995,7 +7657,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-11-22",
+   "added": "2027-01-14",
    "titles": {
     "en": "Mandala 10",
     "ru": "Мандала 10",
@@ -7008,7 +7670,7 @@
     "ja": "マンダラ 10",
     "ko": "만다라 10"
    },
-   "rev": "a74eb96891"
+   "rev": "71a315f65d"
   },
   {
    "id": "mandala_011_64",
@@ -7028,7 +7690,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-25",
+   "added": "2027-01-15",
    "titles": {
     "en": "Mandala 11",
     "ru": "Мандала 11",
@@ -7041,7 +7703,7 @@
     "ja": "マンダラ 11",
     "ko": "만다라 11"
    },
-   "rev": "ae1e060028"
+   "rev": "841ffd82d2"
   },
   {
    "id": "mandala_011_96",
@@ -7061,7 +7723,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-01",
+   "added": "2027-01-16",
    "titles": {
     "en": "Mandala 11",
     "ru": "Мандала 11",
@@ -7074,7 +7736,7 @@
     "ja": "マンダラ 11",
     "ko": "만다라 11"
    },
-   "rev": "e97fa178b5"
+   "rev": "b6289322e2"
   },
   {
    "id": "mandala_012_64",
@@ -7094,7 +7756,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-28",
+   "added": "2027-01-17",
    "titles": {
     "en": "Mandala 12",
     "ru": "Мандала 12",
@@ -7107,7 +7769,7 @@
     "ja": "マンダラ 12",
     "ko": "만다라 12"
    },
-   "rev": "b015632a87"
+   "rev": "12c136dc44"
   },
   {
    "id": "mandala_012_96",
@@ -7160,7 +7822,7 @@
    "width": 64,
    "height": 64,
    "colors": 12,
-   "added": "2026-12-25",
+   "added": "2027-01-18",
    "titles": {
     "en": "Mandala 13",
     "ru": "Мандала 13",
@@ -7173,7 +7835,7 @@
     "ja": "マンダラ 13",
     "ko": "만다라 13"
    },
-   "rev": "52616adcb3"
+   "rev": "c6311edb4a"
   },
   {
    "id": "mandala_013_96",
@@ -7193,7 +7855,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-11-30",
+   "added": "2027-01-19",
    "titles": {
     "en": "Mandala 13",
     "ru": "Мандала 13",
@@ -7206,7 +7868,7 @@
     "ja": "マンダラ 13",
     "ko": "만다라 13"
    },
-   "rev": "7075d44796"
+   "rev": "24d8ff884a"
   },
   {
    "id": "mandala_014_64",
@@ -7226,7 +7888,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-15",
+   "added": "2027-01-20",
    "titles": {
     "en": "Mandala 14",
     "ru": "Мандала 14",
@@ -7239,7 +7901,7 @@
     "ja": "マンダラ 14",
     "ko": "만다라 14"
    },
-   "rev": "a87c2aa11e"
+   "rev": "955653d4d4"
   },
   {
    "id": "mandala_014_96",
@@ -7259,7 +7921,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-11-20",
+   "added": "2027-01-21",
    "titles": {
     "en": "Mandala 14",
     "ru": "Мандала 14",
@@ -7272,7 +7934,7 @@
     "ja": "マンダラ 14",
     "ko": "만다라 14"
    },
-   "rev": "4b2b80ead6"
+   "rev": "a27aee7f40"
   },
   {
    "id": "mandala_015_64",
@@ -7292,7 +7954,7 @@
    "width": 64,
    "height": 64,
    "colors": 12,
-   "added": "2026-12-30",
+   "added": "2027-01-22",
    "titles": {
     "en": "Mandala 15",
     "ru": "Мандала 15",
@@ -7305,7 +7967,7 @@
     "ja": "マンダラ 15",
     "ko": "만다라 15"
    },
-   "rev": "c5761d71e1"
+   "rev": "0c2f24ae34"
   },
   {
    "id": "mandala_015_96",
@@ -7325,7 +7987,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-12-14",
+   "added": "2027-01-23",
    "titles": {
     "en": "Mandala 15",
     "ru": "Мандала 15",
@@ -7338,7 +8000,7 @@
     "ja": "マンダラ 15",
     "ko": "만다라 15"
    },
-   "rev": "9c9958c3d6"
+   "rev": "79ebff232a"
   },
   {
    "id": "mandala_016_64",
@@ -7358,7 +8020,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-21",
+   "added": "2027-01-24",
    "titles": {
     "en": "Mandala 16",
     "ru": "Мандала 16",
@@ -7371,7 +8033,7 @@
     "ja": "マンダラ 16",
     "ko": "만다라 16"
    },
-   "rev": "91ae33e0a2"
+   "rev": "8a54d7f2b5"
   },
   {
    "id": "mandala_016_96",
@@ -7391,7 +8053,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-05",
+   "added": "2027-01-25",
    "titles": {
     "en": "Mandala 16",
     "ru": "Мандала 16",
@@ -7404,7 +8066,7 @@
     "ja": "マンダラ 16",
     "ko": "만다라 16"
    },
-   "rev": "18877c5ccc"
+   "rev": "53339d547d"
   },
   {
    "id": "mandala_017_64",
@@ -7424,7 +8086,7 @@
    "width": 64,
    "height": 64,
    "colors": 7,
-   "added": "2026-12-30",
+   "added": "2027-01-26",
    "titles": {
     "en": "Mandala 17",
     "ru": "Мандала 17",
@@ -7437,7 +8099,7 @@
     "ja": "マンダラ 17",
     "ko": "만다라 17"
    },
-   "rev": "d2e951857c"
+   "rev": "ad4744a6ab"
   },
   {
    "id": "mandala_017_96",
@@ -7457,7 +8119,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2026-12-13",
+   "added": "2027-01-27",
    "titles": {
     "en": "Mandala 17",
     "ru": "Мандала 17",
@@ -7470,7 +8132,7 @@
     "ja": "マンダラ 17",
     "ko": "만다라 17"
    },
-   "rev": "07b5e62551"
+   "rev": "883cb657e0"
   },
   {
    "id": "mandala_018_64",
@@ -7490,7 +8152,7 @@
    "width": 64,
    "height": 64,
    "colors": 11,
-   "added": "2026-12-27",
+   "added": "2027-01-28",
    "titles": {
     "en": "Mandala 18",
     "ru": "Мандала 18",
@@ -7503,7 +8165,7 @@
     "ja": "マンダラ 18",
     "ko": "만다라 18"
    },
-   "rev": "f4d13cbb10"
+   "rev": "f368c5d59f"
   },
   {
    "id": "mandala_018_96",
@@ -7523,7 +8185,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-12-10",
+   "added": "2027-01-29",
    "titles": {
     "en": "Mandala 18",
     "ru": "Мандала 18",
@@ -7536,7 +8198,7 @@
     "ja": "マンダラ 18",
     "ko": "만다라 18"
    },
-   "rev": "968691dd36"
+   "rev": "d6659115f0"
   },
   {
    "id": "mandala_019_64",
@@ -7556,7 +8218,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-29",
+   "added": "2027-01-30",
    "titles": {
     "en": "Mandala 19",
     "ru": "Мандала 19",
@@ -7569,7 +8231,7 @@
     "ja": "マンダラ 19",
     "ko": "만다라 19"
    },
-   "rev": "c77b21b228"
+   "rev": "63d6be8afe"
   },
   {
    "id": "mandala_019_96",
@@ -7589,7 +8251,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-13",
+   "added": "2027-01-31",
    "titles": {
     "en": "Mandala 19",
     "ru": "Мандала 19",
@@ -7602,7 +8264,7 @@
     "ja": "マンダラ 19",
     "ko": "만다라 19"
    },
-   "rev": "42de6cc6af"
+   "rev": "e31c223843"
   },
   {
    "id": "mandala_020_64",
@@ -7622,7 +8284,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-20",
+   "added": "2027-02-01",
    "titles": {
     "en": "Mandala 20",
     "ru": "Мандала 20",
@@ -7635,7 +8297,7 @@
     "ja": "マンダラ 20",
     "ko": "만다라 20"
    },
-   "rev": "67d13c223c"
+   "rev": "3eacff75c5"
   },
   {
    "id": "mandala_020_96",
@@ -7655,7 +8317,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-13",
+   "added": "2027-02-02",
    "titles": {
     "en": "Mandala 20",
     "ru": "Мандала 20",
@@ -7668,7 +8330,7 @@
     "ja": "マンダラ 20",
     "ko": "만다라 20"
    },
-   "rev": "e4330657aa"
+   "rev": "3e789302b3"
   },
   {
    "id": "mandala_021_64",
@@ -7688,7 +8350,7 @@
    "width": 64,
    "height": 64,
    "colors": 11,
-   "added": "2026-12-29",
+   "added": "2027-02-03",
    "titles": {
     "en": "Mandala 21",
     "ru": "Мандала 21",
@@ -7701,7 +8363,7 @@
     "ja": "マンダラ 21",
     "ko": "만다라 21"
    },
-   "rev": "c2524b23cf"
+   "rev": "73e35e7efe"
   },
   {
    "id": "mandala_021_96",
@@ -7721,7 +8383,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-12-07",
+   "added": "2027-02-03",
    "titles": {
     "en": "Mandala 21",
     "ru": "Мандала 21",
@@ -7734,7 +8396,7 @@
     "ja": "マンダラ 21",
     "ko": "만다라 21"
    },
-   "rev": "bc7be4fb2a"
+   "rev": "18533d6c61"
   },
   {
    "id": "mandala_022_64",
@@ -7754,7 +8416,7 @@
    "width": 64,
    "height": 64,
    "colors": 7,
-   "added": "2026-12-28",
+   "added": "2027-02-04",
    "titles": {
     "en": "Mandala 22",
     "ru": "Мандала 22",
@@ -7767,7 +8429,7 @@
     "ja": "マンダラ 22",
     "ko": "만다라 22"
    },
-   "rev": "ca90c16a60"
+   "rev": "77f69dbea9"
   },
   {
    "id": "mandala_022_96",
@@ -7787,7 +8449,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-03",
+   "added": "2027-02-04",
    "titles": {
     "en": "Mandala 22",
     "ru": "Мандала 22",
@@ -7800,7 +8462,7 @@
     "ja": "マンダラ 22",
     "ko": "만다라 22"
    },
-   "rev": "fe6e21a640"
+   "rev": "d198f870a2"
   },
   {
    "id": "mandala_023_64",
@@ -7820,7 +8482,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-18",
+   "added": "2027-02-04",
    "titles": {
     "en": "Mandala 23",
     "ru": "Мандала 23",
@@ -7833,7 +8495,7 @@
     "ja": "マンダラ 23",
     "ko": "만다라 23"
    },
-   "rev": "590109ddf0"
+   "rev": "5518023a8e"
   },
   {
    "id": "mandala_023_96",
@@ -7853,7 +8515,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-02",
+   "added": "2027-02-05",
    "titles": {
     "en": "Mandala 23",
     "ru": "Мандала 23",
@@ -7866,7 +8528,7 @@
     "ja": "マンダラ 23",
     "ko": "만다라 23"
    },
-   "rev": "02d4085bb6"
+   "rev": "98b5b03009"
   },
   {
    "id": "mandala_024_64",
@@ -7886,7 +8548,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-24",
+   "added": "2027-02-05",
    "titles": {
     "en": "Mandala 24",
     "ru": "Мандала 24",
@@ -7899,7 +8561,7 @@
     "ja": "マンダラ 24",
     "ko": "만다라 24"
    },
-   "rev": "ff6bad6614"
+   "rev": "3cab546bda"
   },
   {
    "id": "mandala_024_96",
@@ -7919,7 +8581,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-11-23",
+   "added": "2027-02-05",
    "titles": {
     "en": "Mandala 24",
     "ru": "Мандала 24",
@@ -7932,7 +8594,7 @@
     "ja": "マンダラ 24",
     "ko": "만다라 24"
    },
-   "rev": "07fa00ad12"
+   "rev": "ff40195c54"
   },
   {
    "id": "mandala_025_64",
@@ -7952,7 +8614,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-26",
+   "added": "2027-02-06",
    "titles": {
     "en": "Mandala 25",
     "ru": "Мандала 25",
@@ -7965,7 +8627,7 @@
     "ja": "マンダラ 25",
     "ko": "만다라 25"
    },
-   "rev": "5a79466f64"
+   "rev": "df9e1122e8"
   },
   {
    "id": "mandala_025_96",
@@ -7985,7 +8647,7 @@
    "width": 96,
    "height": 96,
    "colors": 11,
-   "added": "2026-11-26",
+   "added": "2027-02-06",
    "titles": {
     "en": "Mandala 25",
     "ru": "Мандала 25",
@@ -7998,7 +8660,7 @@
     "ja": "マンダラ 25",
     "ko": "만다라 25"
    },
-   "rev": "c6025d29fa"
+   "rev": "7026b7cb57"
   },
   {
    "id": "mandala_026_64",
@@ -8018,7 +8680,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-29",
+   "added": "2027-02-06",
    "titles": {
     "en": "Mandala 26",
     "ru": "Мандала 26",
@@ -8031,7 +8693,7 @@
     "ja": "マンダラ 26",
     "ko": "만다라 26"
    },
-   "rev": "3ca83bf4d5"
+   "rev": "3792e5675e"
   },
   {
    "id": "mandala_026_96",
@@ -8051,7 +8713,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-08",
+   "added": "2027-02-07",
    "titles": {
     "en": "Mandala 26",
     "ru": "Мандала 26",
@@ -8064,7 +8726,7 @@
     "ja": "マンダラ 26",
     "ko": "만다라 26"
    },
-   "rev": "8c8f1e859d"
+   "rev": "eba860b2ea"
   },
   {
    "id": "mandala_027_64",
@@ -8084,7 +8746,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-23",
+   "added": "2027-02-07",
    "titles": {
     "en": "Mandala 27",
     "ru": "Мандала 27",
@@ -8097,7 +8759,7 @@
     "ja": "マンダラ 27",
     "ko": "만다라 27"
    },
-   "rev": "0b4241c6d4"
+   "rev": "9a513b089c"
   },
   {
    "id": "mandala_027_96",
@@ -8117,7 +8779,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-09",
+   "added": "2027-02-07",
    "titles": {
     "en": "Mandala 27",
     "ru": "Мандала 27",
@@ -8130,7 +8792,7 @@
     "ja": "マンダラ 27",
     "ko": "만다라 27"
    },
-   "rev": "1d3e323aa1"
+   "rev": "077524de6a"
   },
   {
    "id": "mandala_028_64",
@@ -8150,7 +8812,7 @@
    "width": 64,
    "height": 64,
    "colors": 6,
-   "added": "2026-12-22",
+   "added": "2027-02-08",
    "titles": {
     "en": "Mandala 28",
     "ru": "Мандала 28",
@@ -8163,7 +8825,7 @@
     "ja": "マンダラ 28",
     "ko": "만다라 28"
    },
-   "rev": "4c3151ebdf"
+   "rev": "e9524b7603"
   },
   {
    "id": "mandala_028_96",
@@ -8183,7 +8845,7 @@
    "width": 96,
    "height": 96,
    "colors": 11,
-   "added": "2026-12-17",
+   "added": "2027-02-08",
    "titles": {
     "en": "Mandala 28",
     "ru": "Мандала 28",
@@ -8196,7 +8858,7 @@
     "ja": "マンダラ 28",
     "ko": "만다라 28"
    },
-   "rev": "1b99f8c0cf"
+   "rev": "005d929d77"
   },
   {
    "id": "mandala_029_64",
@@ -8216,7 +8878,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-26",
+   "added": "2027-02-08",
    "titles": {
     "en": "Mandala 29",
     "ru": "Мандала 29",
@@ -8229,7 +8891,7 @@
     "ja": "マンダラ 29",
     "ko": "만다라 29"
    },
-   "rev": "a1e78fe8ae"
+   "rev": "75afbae111"
   },
   {
    "id": "mandala_029_96",
@@ -8249,7 +8911,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-11-27",
+   "added": "2027-02-09",
    "titles": {
     "en": "Mandala 29",
     "ru": "Мандала 29",
@@ -8262,7 +8924,7 @@
     "ja": "マンダラ 29",
     "ko": "만다라 29"
    },
-   "rev": "d33980f084"
+   "rev": "048787a0e1"
   },
   {
    "id": "mandala_030_64",
@@ -8282,7 +8944,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-04",
+   "added": "2027-02-09",
    "titles": {
     "en": "Mandala 30",
     "ru": "Мандала 30",
@@ -8295,7 +8957,7 @@
     "ja": "マンダラ 30",
     "ko": "만다라 30"
    },
-   "rev": "14f3439eb4"
+   "rev": "f3f45fa44c"
   },
   {
    "id": "mandala_030_96",
@@ -8315,7 +8977,7 @@
    "width": 96,
    "height": 96,
    "colors": 11,
-   "added": "2026-12-16",
+   "added": "2027-02-09",
    "titles": {
     "en": "Mandala 30",
     "ru": "Мандала 30",
@@ -8328,7 +8990,7 @@
     "ja": "マンダラ 30",
     "ko": "만다라 30"
    },
-   "rev": "7070845319"
+   "rev": "42eed52a5b"
   },
   {
    "id": "mandala_031_64",
@@ -8348,7 +9010,7 @@
    "width": 64,
    "height": 64,
    "colors": 7,
-   "added": "2026-12-21",
+   "added": "2027-02-10",
    "titles": {
     "en": "Mandala 31",
     "ru": "Мандала 31",
@@ -8361,7 +9023,7 @@
     "ja": "マンダラ 31",
     "ko": "만다라 31"
    },
-   "rev": "8d8b7eb21b"
+   "rev": "84f6a716ee"
   },
   {
    "id": "mandala_031_96",
@@ -8381,7 +9043,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-11-18",
+   "added": "2027-02-10",
    "titles": {
     "en": "Mandala 31",
     "ru": "Мандала 31",
@@ -8394,7 +9056,7 @@
     "ja": "マンダラ 31",
     "ko": "만다라 31"
    },
-   "rev": "78134f177f"
+   "rev": "4d9ff3ebfe"
   },
   {
    "id": "mandala_032_64",
@@ -8414,7 +9076,7 @@
    "width": 64,
    "height": 64,
    "colors": 5,
-   "added": "2026-12-22",
+   "added": "2027-02-10",
    "titles": {
     "en": "Mandala 32",
     "ru": "Мандала 32",
@@ -8427,7 +9089,7 @@
     "ja": "マンダラ 32",
     "ko": "만다라 32"
    },
-   "rev": "0f1da09ed4"
+   "rev": "77fed5ad8b"
   },
   {
    "id": "mandala_032_96",
@@ -8447,7 +9109,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-11-18",
+   "added": "2027-02-11",
    "titles": {
     "en": "Mandala 32",
     "ru": "Мандала 32",
@@ -8460,7 +9122,7 @@
     "ja": "マンダラ 32",
     "ko": "만다라 32"
    },
-   "rev": "4e6bf3a7fd"
+   "rev": "3995e581ce"
   },
   {
    "id": "mandala_033_64",
@@ -8480,7 +9142,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-28",
+   "added": "2027-02-11",
    "titles": {
     "en": "Mandala 33",
     "ru": "Мандала 33",
@@ -8493,7 +9155,7 @@
     "ja": "マンダラ 33",
     "ko": "만다라 33"
    },
-   "rev": "e7412d4ed4"
+   "rev": "8f0b7f082c"
   },
   {
    "id": "mandala_033_96",
@@ -8513,7 +9175,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-11-29",
+   "added": "2027-02-11",
    "titles": {
     "en": "Mandala 33",
     "ru": "Мандала 33",
@@ -8526,7 +9188,7 @@
     "ja": "マンダラ 33",
     "ko": "만다라 33"
    },
-   "rev": "0cfe3b5dbe"
+   "rev": "369c7d2589"
   },
   {
    "id": "mandala_034_64",
@@ -8546,7 +9208,7 @@
    "width": 64,
    "height": 64,
    "colors": 7,
-   "added": "2026-12-19",
+   "added": "2027-02-12",
    "titles": {
     "en": "Mandala 34",
     "ru": "Мандала 34",
@@ -8559,7 +9221,7 @@
     "ja": "マンダラ 34",
     "ko": "만다라 34"
    },
-   "rev": "ac49fc8c58"
+   "rev": "45a1614ff9"
   },
   {
    "id": "mandala_034_96",
@@ -8579,7 +9241,7 @@
    "width": 96,
    "height": 96,
    "colors": 6,
-   "added": "2026-11-25",
+   "added": "2027-02-12",
    "titles": {
     "en": "Mandala 34",
     "ru": "Мандала 34",
@@ -8592,7 +9254,7 @@
     "ja": "マンダラ 34",
     "ko": "만다라 34"
    },
-   "rev": "c0825bc028"
+   "rev": "525e19a39e"
   },
   {
    "id": "mandala_035_64",
@@ -8612,7 +9274,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-17",
+   "added": "2027-02-12",
    "titles": {
     "en": "Mandala 35",
     "ru": "Мандала 35",
@@ -8625,7 +9287,7 @@
     "ja": "マンダラ 35",
     "ko": "만다라 35"
    },
-   "rev": "a48b4a6030"
+   "rev": "baba4686d3"
   },
   {
    "id": "mandala_035_96",
@@ -8645,7 +9307,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-06",
+   "added": "2027-02-13",
    "titles": {
     "en": "Mandala 35",
     "ru": "Мандала 35",
@@ -8658,7 +9320,7 @@
     "ja": "マンダラ 35",
     "ko": "만다라 35"
    },
-   "rev": "6e407b2c40"
+   "rev": "c26f76fcf0"
   },
   {
    "id": "mandala_036_64",
@@ -8678,7 +9340,7 @@
    "width": 64,
    "height": 64,
    "colors": 6,
-   "added": "2026-12-18",
+   "added": "2027-02-13",
    "titles": {
     "en": "Mandala 36",
     "ru": "Мандала 36",
@@ -8691,7 +9353,7 @@
     "ja": "マンダラ 36",
     "ko": "만다라 36"
    },
-   "rev": "4114be6a54"
+   "rev": "87a24cb6ce"
   },
   {
    "id": "mandala_036_96",
@@ -8711,7 +9373,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-03",
+   "added": "2027-02-13",
    "titles": {
     "en": "Mandala 36",
     "ru": "Мандала 36",
@@ -8724,7 +9386,7 @@
     "ja": "マンダラ 36",
     "ko": "만다라 36"
    },
-   "rev": "41e2ab0e2f"
+   "rev": "af8945abb1"
   },
   {
    "id": "mandala_037_64",
@@ -8744,7 +9406,7 @@
    "width": 64,
    "height": 64,
    "colors": 11,
-   "added": "2026-12-30",
+   "added": "2027-02-14",
    "titles": {
     "en": "Mandala 37",
     "ru": "Мандала 37",
@@ -8757,7 +9419,7 @@
     "ja": "マンダラ 37",
     "ko": "만다라 37"
    },
-   "rev": "7d54cc04b1"
+   "rev": "6136720c2e"
   },
   {
    "id": "mandala_037_96",
@@ -8777,7 +9439,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-09",
+   "added": "2027-02-14",
    "titles": {
     "en": "Mandala 37",
     "ru": "Мандала 37",
@@ -8790,7 +9452,7 @@
     "ja": "マンダラ 37",
     "ko": "만다라 37"
    },
-   "rev": "1bd23b9913"
+   "rev": "0f38443b1f"
   },
   {
    "id": "mandala_038_64",
@@ -8810,7 +9472,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-24",
+   "added": "2027-02-14",
    "titles": {
     "en": "Mandala 38",
     "ru": "Мандала 38",
@@ -8823,7 +9485,7 @@
     "ja": "マンダラ 38",
     "ko": "만다라 38"
    },
-   "rev": "03ff52749e"
+   "rev": "f4216c88ce"
   },
   {
    "id": "mandala_038_96",
@@ -8843,7 +9505,7 @@
    "width": 96,
    "height": 96,
    "colors": 6,
-   "added": "2026-12-14",
+   "added": "2027-02-15",
    "titles": {
     "en": "Mandala 38",
     "ru": "Мандала 38",
@@ -8856,7 +9518,7 @@
     "ja": "マンダラ 38",
     "ko": "만다라 38"
    },
-   "rev": "c981b3a249"
+   "rev": "b2830bf295"
   },
   {
    "id": "mandala_039_64",
@@ -8876,7 +9538,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-30",
+   "added": "2027-02-15",
    "titles": {
     "en": "Mandala 39",
     "ru": "Мандала 39",
@@ -8889,7 +9551,7 @@
     "ja": "マンダラ 39",
     "ko": "만다라 39"
    },
-   "rev": "9f3d96db2a"
+   "rev": "380522e21e"
   },
   {
    "id": "mandala_039_96",
@@ -8909,7 +9571,7 @@
    "width": 96,
    "height": 96,
    "colors": 11,
-   "added": "2026-11-21",
+   "added": "2027-02-15",
    "titles": {
     "en": "Mandala 39",
     "ru": "Мандала 39",
@@ -8922,7 +9584,7 @@
     "ja": "マンダラ 39",
     "ko": "만다라 39"
    },
-   "rev": "64f091db52"
+   "rev": "5edea89330"
   },
   {
    "id": "mandala_040_64",
@@ -8942,7 +9604,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-19",
+   "added": "2027-02-16",
    "titles": {
     "en": "Mandala 40",
     "ru": "Мандала 40",
@@ -8955,7 +9617,7 @@
     "ja": "マンダラ 40",
     "ko": "만다라 40"
    },
-   "rev": "3270b50ac9"
+   "rev": "0659624661"
   },
   {
    "id": "mandala_040_96",
@@ -8975,7 +9637,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-10",
+   "added": "2027-02-16",
    "titles": {
     "en": "Mandala 40",
     "ru": "Мандала 40",
@@ -8988,7 +9650,7 @@
     "ja": "マンダラ 40",
     "ko": "만다라 40"
    },
-   "rev": "b66d4c9215"
+   "rev": "8ee3974e8e"
   },
   {
    "id": "mandala_041_64",
@@ -9008,7 +9670,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-19",
+   "added": "2027-02-16",
    "titles": {
     "en": "Mandala 41",
     "ru": "Мандала 41",
@@ -9021,7 +9683,7 @@
     "ja": "マンダラ 41",
     "ko": "만다라 41"
    },
-   "rev": "2306b02c01"
+   "rev": "5c81dd74c2"
   },
   {
    "id": "mandala_041_96",
@@ -9041,7 +9703,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-04",
+   "added": "2027-02-17",
    "titles": {
     "en": "Mandala 41",
     "ru": "Мандала 41",
@@ -9054,7 +9716,7 @@
     "ja": "マンダラ 41",
     "ko": "만다라 41"
    },
-   "rev": "bfc24a1349"
+   "rev": "e4249db672"
   },
   {
    "id": "mandala_042_64",
@@ -9074,7 +9736,7 @@
    "width": 64,
    "height": 64,
    "colors": 6,
-   "added": "2026-12-11",
+   "added": "2027-02-17",
    "titles": {
     "en": "Mandala 42",
     "ru": "Мандала 42",
@@ -9087,7 +9749,7 @@
     "ja": "マンダラ 42",
     "ko": "만다라 42"
    },
-   "rev": "445c346311"
+   "rev": "3b2694c495"
   },
   {
    "id": "mandala_042_96",
@@ -9107,7 +9769,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-01",
+   "added": "2027-02-17",
    "titles": {
     "en": "Mandala 42",
     "ru": "Мандала 42",
@@ -9120,7 +9782,7 @@
     "ja": "マンダラ 42",
     "ko": "만다라 42"
    },
-   "rev": "4c2d7bde37"
+   "rev": "c80ef0df8c"
   },
   {
    "id": "mandala_043_64",
@@ -9140,7 +9802,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-24",
+   "added": "2027-02-18",
    "titles": {
     "en": "Mandala 43",
     "ru": "Мандала 43",
@@ -9153,7 +9815,7 @@
     "ja": "マンダラ 43",
     "ko": "만다라 43"
    },
-   "rev": "9011744686"
+   "rev": "d61d1c340b"
   },
   {
    "id": "mandala_043_96",
@@ -9173,7 +9835,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-12",
+   "added": "2027-02-18",
    "titles": {
     "en": "Mandala 43",
     "ru": "Мандала 43",
@@ -9186,7 +9848,7 @@
     "ja": "マンダラ 43",
     "ko": "만다라 43"
    },
-   "rev": "b9f035bd84"
+   "rev": "577c03b3f0"
   },
   {
    "id": "mandala_044_64",
@@ -9206,7 +9868,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-18",
+   "added": "2027-02-18",
    "titles": {
     "en": "Mandala 44",
     "ru": "Мандала 44",
@@ -9219,7 +9881,7 @@
     "ja": "マンダラ 44",
     "ko": "만다라 44"
    },
-   "rev": "df4a780617"
+   "rev": "d46875dfbc"
   },
   {
    "id": "mandala_044_96",
@@ -9239,7 +9901,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-12-07",
+   "added": "2027-02-19",
    "titles": {
     "en": "Mandala 44",
     "ru": "Мандала 44",
@@ -9252,7 +9914,7 @@
     "ja": "マンダラ 44",
     "ko": "만다라 44"
    },
-   "rev": "0788793327"
+   "rev": "b70dd64ab1"
   },
   {
    "id": "mandala_045_64",
@@ -9272,7 +9934,7 @@
    "width": 64,
    "height": 64,
    "colors": 11,
-   "added": "2026-12-27",
+   "added": "2027-02-19",
    "titles": {
     "en": "Mandala 45",
     "ru": "Мандала 45",
@@ -9285,7 +9947,7 @@
     "ja": "マンダラ 45",
     "ko": "만다라 45"
    },
-   "rev": "697628f6e5"
+   "rev": "fc8ea9a426"
   },
   {
    "id": "mandala_045_96",
@@ -9305,7 +9967,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-12",
+   "added": "2027-02-19",
    "titles": {
     "en": "Mandala 45",
     "ru": "Мандала 45",
@@ -9318,7 +9980,7 @@
     "ja": "マンダラ 45",
     "ko": "만다라 45"
    },
-   "rev": "a64f8bacc7"
+   "rev": "70863a1ca3"
   },
   {
    "id": "mandala_046_64",
@@ -9338,7 +10000,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-29",
+   "added": "2027-02-20",
    "titles": {
     "en": "Mandala 46",
     "ru": "Мандала 46",
@@ -9351,7 +10013,7 @@
     "ja": "マンダラ 46",
     "ko": "만다라 46"
    },
-   "rev": "f0e3b93941"
+   "rev": "92ca21a7e2"
   },
   {
    "id": "mandala_046_96",
@@ -9371,7 +10033,7 @@
    "width": 96,
    "height": 96,
    "colors": 8,
-   "added": "2026-12-02",
+   "added": "2027-02-20",
    "titles": {
     "en": "Mandala 46",
     "ru": "Мандала 46",
@@ -9384,7 +10046,7 @@
     "ja": "マンダラ 46",
     "ko": "만다라 46"
    },
-   "rev": "0caf5ca62a"
+   "rev": "80472d821f"
   },
   {
    "id": "mandala_047_64",
@@ -9404,7 +10066,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-14",
+   "added": "2027-02-20",
    "titles": {
     "en": "Mandala 47",
     "ru": "Мандала 47",
@@ -9417,7 +10079,7 @@
     "ja": "マンダラ 47",
     "ko": "만다라 47"
    },
-   "rev": "72922c9744"
+   "rev": "41f3cf9534"
   },
   {
    "id": "mandala_047_96",
@@ -9437,7 +10099,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-05",
+   "added": "2027-02-21",
    "titles": {
     "en": "Mandala 47",
     "ru": "Мандала 47",
@@ -9450,7 +10112,7 @@
     "ja": "マンダラ 47",
     "ko": "만다라 47"
    },
-   "rev": "8f084c73ce"
+   "rev": "fae4d0a6b0"
   },
   {
    "id": "mandala_048_64",
@@ -9470,7 +10132,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-22",
+   "added": "2027-02-21",
    "titles": {
     "en": "Mandala 48",
     "ru": "Мандала 48",
@@ -9483,7 +10145,7 @@
     "ja": "マンダラ 48",
     "ko": "만다라 48"
    },
-   "rev": "61ee12827c"
+   "rev": "17e1680473"
   },
   {
    "id": "mandala_048_96",
@@ -9503,7 +10165,7 @@
    "width": 96,
    "height": 96,
    "colors": 11,
-   "added": "2026-12-23",
+   "added": "2027-02-21",
    "titles": {
     "en": "Mandala 48",
     "ru": "Мандала 48",
@@ -9516,7 +10178,7 @@
     "ja": "マンダラ 48",
     "ko": "만다라 48"
    },
-   "rev": "4e15a554bd"
+   "rev": "cf2340ad33"
   },
   {
    "id": "mandala_049_64",
@@ -9536,7 +10198,7 @@
    "width": 64,
    "height": 64,
    "colors": 10,
-   "added": "2026-12-20",
+   "added": "2027-02-22",
    "titles": {
     "en": "Mandala 49",
     "ru": "Мандала 49",
@@ -9549,7 +10211,7 @@
     "ja": "マンダラ 49",
     "ko": "만다라 49"
    },
-   "rev": "44cb59d14a"
+   "rev": "785d39015a"
   },
   {
    "id": "mandala_049_96",
@@ -9569,7 +10231,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-15",
+   "added": "2027-02-22",
    "titles": {
     "en": "Mandala 49",
     "ru": "Мандала 49",
@@ -9582,7 +10244,7 @@
     "ja": "マンダラ 49",
     "ko": "만다라 49"
    },
-   "rev": "1c145461d1"
+   "rev": "7dffa35543"
   },
   {
    "id": "mandala_050_64",
@@ -9602,7 +10264,7 @@
    "width": 64,
    "height": 64,
    "colors": 8,
-   "added": "2026-12-16",
+   "added": "2027-02-22",
    "titles": {
     "en": "Mandala 50",
     "ru": "Мандала 50",
@@ -9615,7 +10277,7 @@
     "ja": "マンダラ 50",
     "ko": "만다라 50"
    },
-   "rev": "6aacd7a813"
+   "rev": "e079ec36ce"
   },
   {
    "id": "mandala_050_96",
@@ -9635,7 +10297,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-12-15",
+   "added": "2027-02-22",
    "titles": {
     "en": "Mandala 50",
     "ru": "Мандала 50",
@@ -9648,19 +10310,41 @@
     "ja": "マンダラ 50",
     "ko": "만다라 50"
    },
-   "rev": "8090605532"
+   "rev": "4918d2c4a9"
   },
   {
    "id": "martian_128",
    "file": "martian_128.json",
-   "title": "Martian",
-   "theme": "other",
-   "tags": [],
+   "title": "Путник на закате",
+   "theme": "landscape",
+   "tags": [
+    "sunset",
+    "traveler",
+    "cliff",
+    "desert",
+    "landscape",
+    "закат",
+    "путник",
+    "обрыв",
+    "пустыня",
+    "пейзаж"
+   ],
    "width": 128,
    "height": 128,
    "colors": 18,
-   "added": "2026-11-24",
-   "rev": "db73908cdc"
+   "added": "2027-02-07",
+   "titles": {
+    "en": "Traveler at sunset",
+    "es": "Viajero al atardecer",
+    "pt_BR": "Viajante ao pôr do sol",
+    "de": "Wanderer im Sonnenuntergang",
+    "fr": "Voyageur au coucher du soleil",
+    "tr": "Gün batımında yolcu",
+    "id": "Pengembara saat matahari terbenam",
+    "ja": "夕日の旅人",
+    "ko": "해 질 녘의 나그네"
+   },
+   "rev": "bd6d0b096e"
   },
   {
    "id": "meadow_in_the_mountains_image_96",
@@ -9678,7 +10362,7 @@
    "width": 96,
    "height": 96,
    "colors": 17,
-   "added": "2026-12-06",
+   "added": "2027-01-04",
    "titles": {
     "en": "Meadow in the mountains",
     "es": "Prado en las montañas",
@@ -9690,7 +10374,7 @@
     "ja": "山の草原",
     "ko": "산속 초원"
    },
-   "rev": "7a59d9924d"
+   "rev": "5679dd5ba8"
   },
   {
    "id": "medusa_by_carvaggio_64",
@@ -9722,7 +10406,7 @@
    "width": 64,
    "height": 64,
    "colors": 7,
-   "added": "2026-11-26",
+   "added": "2027-01-28",
    "titles": {
     "en": "Medusa by Caravaggio",
     "es": "Medusa de Caravaggio",
@@ -9734,7 +10418,7 @@
     "ja": "カラヴァッジョの『メドゥーサ』",
     "ko": "카라바조의 메두사"
    },
-   "rev": "0450fb700d"
+   "rev": "2a4a937474"
   },
   {
    "id": "medusa_murtola02_96",
@@ -9764,7 +10448,7 @@
    "width": 96,
    "height": 96,
    "colors": 6,
-   "added": "2026-11-21",
+   "added": "2027-01-29",
    "titles": {
     "en": "Medusa (Murtola)",
     "es": "Medusa (Murtola)",
@@ -9776,7 +10460,7 @@
     "ja": "メドゥーサ（ムルトラ）",
     "ko": "메두사 (무르톨라)"
    },
-   "rev": "28e5b81222"
+   "rev": "77059c9f6d"
   },
   {
    "id": "modest_girl_128",
@@ -9793,7 +10477,7 @@
    "width": 128,
    "height": 128,
    "colors": 9,
-   "added": "2026-11-20",
+   "added": "2026-12-31",
    "titles": {
     "en": "Anime girl 2",
     "es": "Chica anime 2",
@@ -9805,7 +10489,7 @@
     "ja": "アニメの少女 2",
     "ko": "애니메 소녀 2"
    },
-   "rev": "36eb6afd12"
+   "rev": "c090734a60"
   },
   {
    "id": "modest_girl_20_88",
@@ -9822,7 +10506,7 @@
    "width": 88,
    "height": 88,
    "colors": 13,
-   "added": "2026-11-29",
+   "added": "2027-01-04",
    "titles": {
     "en": "Anime girl 3",
     "es": "Chica anime 3",
@@ -9834,19 +10518,41 @@
     "ja": "アニメの少女 3",
     "ko": "애니메 소녀 3"
    },
-   "rev": "a82bdb6ec9"
+   "rev": "ea070f6eb4"
   },
   {
    "id": "moon_12_88",
    "file": "moon_12_88.json",
-   "title": "moon_12",
-   "theme": "other",
-   "tags": [],
+   "title": "Месяц в звёздной ночи",
+   "theme": "nature",
+   "tags": [
+    "moon",
+    "crescent",
+    "night",
+    "stars",
+    "sky",
+    "луна",
+    "месяц",
+    "ночь",
+    "звёзды",
+    "небо"
+   ],
    "width": 88,
    "height": 88,
    "colors": 8,
-   "added": "2026-11-25",
-   "rev": "57f7702e15"
+   "added": "2027-01-24",
+   "titles": {
+    "en": "Crescent moon at night",
+    "es": "Luna creciente nocturna",
+    "pt_BR": "Lua crescente à noite",
+    "de": "Mondsichel in der Nacht",
+    "fr": "Croissant de lune la nuit",
+    "tr": "Gece hilal",
+    "id": "Bulan sabit di malam hari",
+    "ja": "夜の三日月",
+    "ko": "밤의 초승달"
+   },
+   "rev": "915c3e0a78"
   },
   {
    "id": "moon_1_96",
@@ -9906,7 +10612,7 @@
    "width": 96,
    "height": 96,
    "colors": 7,
-   "added": "2026-11-22",
+   "added": "2026-12-31",
    "titles": {
     "en": "Moon over the Steppe",
     "es": "Luna sobre la estepa",
@@ -9918,7 +10624,7 @@
     "ja": "草原の月",
     "ko": "초원 위의 달"
    },
-   "rev": "0bcb327c11"
+   "rev": "cc4482ab3f"
   },
   {
    "id": "morning_coffee_image_96",
@@ -9936,7 +10642,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2027-01-03",
+   "added": "2027-02-27",
    "titles": {
     "en": "Morning coffee",
     "es": "Café de la mañana",
@@ -9948,19 +10654,39 @@
     "ja": "朝のコーヒー",
     "ko": "아침 커피"
    },
-   "rev": "214986db04"
+   "rev": "87612e300c"
   },
   {
    "id": "mouse_portrait_104",
    "file": "mouse_portrait_104.json",
-   "title": "mouse_portrait",
-   "theme": "other",
-   "tags": [],
+   "title": "Портрет мыши",
+   "theme": "animals",
+   "tags": [
+    "mouse",
+    "portrait",
+    "animals",
+    "rodent",
+    "мышь",
+    "портрет",
+    "животные",
+    "грызун"
+   ],
    "width": 104,
    "height": 104,
    "colors": 20,
-   "added": "2026-11-28",
-   "rev": "2888fe7393"
+   "added": "2027-02-25",
+   "titles": {
+    "en": "Mouse portrait",
+    "es": "Retrato de ratón",
+    "pt_BR": "Retrato de rato",
+    "de": "Mausporträt",
+    "fr": "Portrait de souris",
+    "tr": "Fare portresi",
+    "id": "Potret tikus",
+    "ja": "ネズミの肖像",
+    "ko": "쥐 초상"
+   },
+   "rev": "74bec731f4"
   },
   {
    "id": "mushroom_01_40",
@@ -9975,7 +10701,7 @@
    "width": 40,
    "height": 40,
    "colors": 6,
-   "added": "2026-11-18",
+   "added": "2027-01-14",
    "titles": {
     "en": "Mushroom",
     "es": "Seta",
@@ -9987,7 +10713,7 @@
     "ja": "キノコ",
     "ko": "버섯"
    },
-   "rev": "10f4699a3a"
+   "rev": "a43e3a1737"
   },
   {
    "id": "mushroom_02_64",
@@ -10003,7 +10729,7 @@
    "width": 64,
    "height": 64,
    "colors": 6,
-   "added": "2026-11-18",
+   "added": "2027-01-26",
    "titles": {
     "en": "Fly agaric",
     "es": "Amanita",
@@ -10015,19 +10741,39 @@
     "ja": "ベニテングタケ",
     "ko": "독버섯"
    },
-   "rev": "32bb3e06e0"
+   "rev": "7c6da7b476"
   },
   {
    "id": "mustang_2_120",
    "file": "mustang_2_120.json",
-   "title": "mustang-2",
-   "theme": "other",
-   "tags": [],
+   "title": "Красный Mustang",
+   "theme": "transport",
+   "tags": [
+    "car",
+    "automobile",
+    "mustang",
+    "sports car",
+    "машина",
+    "автомобиль",
+    "мустанг",
+    "спорткар"
+   ],
    "width": 120,
    "height": 120,
    "colors": 20,
-   "added": "2026-11-20",
-   "rev": "1dcbe80009"
+   "added": "2027-02-15",
+   "titles": {
+    "en": "Red Mustang",
+    "es": "Mustang rojo",
+    "pt_BR": "Mustang vermelho",
+    "de": "Roter Mustang",
+    "fr": "Mustang rouge",
+    "tr": "Kırmızı Mustang",
+    "id": "Mustang merah",
+    "ja": "赤いマスタング",
+    "ko": "빨간 머스탱"
+   },
+   "rev": "6ea1eeb25e"
   },
   {
    "id": "night_landscape_64",
@@ -10063,7 +10809,7 @@
    "width": 64,
    "height": 64,
    "colors": 16,
-   "added": "2026-11-21",
+   "added": "2027-02-05",
    "titles": {
     "en": "Night landscape",
     "es": "Paisaje nocturno",
@@ -10075,7 +10821,7 @@
     "ja": "夜の風景",
     "ko": "밤 풍경"
    },
-   "rev": "9f8f20d9e5"
+   "rev": "3c98510b51"
   },
   {
    "id": "nightcity_2_88",
@@ -10092,7 +10838,7 @@
    "width": 88,
    "height": 88,
    "colors": 14,
-   "added": "2026-12-10",
+   "added": "2027-02-13",
    "titles": {
     "en": "Night city",
     "es": "Ciudad nocturna",
@@ -10104,7 +10850,7 @@
     "ja": "夜の街",
     "ko": "밤의 도시"
    },
-   "rev": "da4b983c10"
+   "rev": "290923e7bf"
   },
   {
    "id": "no_sad_girl_2_128",
@@ -10121,7 +10867,7 @@
    "width": 128,
    "height": 128,
    "colors": 19,
-   "added": "2026-11-21",
+   "added": "2027-01-28",
    "titles": {
     "en": "Anime girl 4",
     "es": "Chica anime 4",
@@ -10133,7 +10879,7 @@
     "ja": "アニメの少女 4",
     "ko": "애니메 소녀 4"
    },
-   "rev": "6834372a3b"
+   "rev": "423ce351e5"
   },
   {
    "id": "old_man_64",
@@ -10152,7 +10898,7 @@
    "width": 64,
    "height": 64,
    "colors": 12,
-   "added": "2026-12-31",
+   "added": "2027-01-03",
    "titles": {
     "en": "Old man in the forest",
     "es": "Anciano en el bosque",
@@ -10164,7 +10910,7 @@
     "ja": "森の老人",
     "ko": "숲속의 노인"
    },
-   "rev": "768442feca"
+   "rev": "8db211f2a2"
   },
   {
    "id": "old_mill_112",
@@ -10181,7 +10927,7 @@
    "width": 112,
    "height": 112,
    "colors": 17,
-   "added": "2026-12-01",
+   "added": "2027-02-12",
    "titles": {
     "en": "Old mill",
     "es": "Molino viejo",
@@ -10193,55 +10939,137 @@
     "ja": "古い水車小屋",
     "ko": "오래된 방앗간"
    },
-   "rev": "0dcb07e73b"
+   "rev": "4018e67bbd"
   },
   {
    "id": "orange_fox_72",
    "file": "orange_fox_72.json",
-   "title": "orange_fox",
-   "theme": "other",
-   "tags": [],
+   "title": "Рыжая лиса",
+   "theme": "animals",
+   "tags": [
+    "fox",
+    "orange",
+    "animals",
+    "forest",
+    "лиса",
+    "рыжая",
+    "животные",
+    "лес"
+   ],
    "width": 72,
    "height": 72,
    "colors": 12,
-   "added": "2026-11-23",
-   "rev": "e84c105e24"
+   "added": "2027-03-05",
+   "titles": {
+    "en": "Orange fox",
+    "es": "Zorro naranja",
+    "pt_BR": "Raposa laranja",
+    "de": "Oranger Fuchs",
+    "fr": "Renard roux",
+    "tr": "Turuncu tilki",
+    "id": "Rubah oranye",
+    "ja": "オレンジのキツネ",
+    "ko": "주황 여우"
+   },
+   "rev": "b6f07dd6e7"
   },
   {
    "id": "ostrich_portrait_104",
    "file": "ostrich_portrait_104.json",
-   "title": "ostrich_portrait",
-   "theme": "other",
-   "tags": [],
+   "title": "Портрет страуса",
+   "theme": "animals",
+   "tags": [
+    "ostrich",
+    "bird",
+    "portrait",
+    "animals",
+    "страус",
+    "птица",
+    "портрет",
+    "животные"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 15,
-   "added": "2026-11-30",
-   "rev": "9030099ebc"
+   "colors": 14,
+   "added": "2027-03-03",
+   "titles": {
+    "en": "Ostrich portrait",
+    "es": "Retrato de avestruz",
+    "pt_BR": "Retrato de avestruz",
+    "de": "Straußenporträt",
+    "fr": "Portrait d'autruche",
+    "tr": "Devekuşu portresi",
+    "id": "Potret burung unta",
+    "ja": "ダチョウの肖像",
+    "ko": "타조 초상"
+   },
+   "rev": "869055ff3d"
   },
   {
    "id": "panda_56_128",
    "file": "panda_56_128.json",
-   "title": "panda_56",
-   "theme": "other",
-   "tags": [],
+   "title": "Панда",
+   "theme": "animals",
+   "tags": [
+    "panda",
+    "bamboo",
+    "animals",
+    "china",
+    "панда",
+    "бамбук",
+    "животные",
+    "китай"
+   ],
    "width": 128,
    "height": 128,
-   "colors": 11,
-   "added": "2026-12-03",
-   "rev": "b1f5156fd6"
+   "colors": 9,
+   "added": "2027-03-04",
+   "titles": {
+    "en": "Panda",
+    "es": "Panda",
+    "pt_BR": "Panda",
+    "de": "Panda",
+    "fr": "Panda",
+    "tr": "Panda",
+    "id": "Panda",
+    "ja": "パンダ",
+    "ko": "판다"
+   },
+   "rev": "0c9333926d"
   },
   {
    "id": "park_23_96",
    "file": "park_23_96.json",
-   "title": "park_23",
-   "theme": "other",
-   "tags": [],
+   "title": "Осенний парк",
+   "theme": "landscape",
+   "tags": [
+    "park",
+    "autumn",
+    "bench",
+    "lamp",
+    "landscape",
+    "парк",
+    "осень",
+    "скамейка",
+    "фонарь",
+    "пейзаж"
+   ],
    "width": 96,
    "height": 96,
    "colors": 22,
-   "added": "2026-11-27",
-   "rev": "58e053e78a"
+   "added": "2027-02-21",
+   "titles": {
+    "en": "Autumn park",
+    "es": "Parque otoñal",
+    "pt_BR": "Parque de outono",
+    "de": "Herbstpark",
+    "fr": "Parc d'automne",
+    "tr": "Sonbahar parkı",
+    "id": "Taman musim gugur",
+    "ja": "秋の公園",
+    "ko": "가을 공원"
+   },
+   "rev": "33a00124a5"
   },
   {
    "id": "park_and_buildings_128",
@@ -10258,7 +11086,7 @@
    "width": 128,
    "height": 128,
    "colors": 14,
-   "added": "2026-11-18",
+   "added": "2027-02-20",
    "titles": {
     "en": "Park and buildings",
     "es": "Parque y edificios",
@@ -10270,7 +11098,7 @@
     "ja": "公園と建物",
     "ko": "공원과 건물"
    },
-   "rev": "bddb423288"
+   "rev": "050728e74a"
   },
   {
    "id": "park_in_the_town_128",
@@ -10304,14 +11132,34 @@
   {
    "id": "pink_fox_104",
    "file": "pink_fox_104.json",
-   "title": "pink_fox",
-   "theme": "other",
-   "tags": [],
+   "title": "Розовая лиса",
+   "theme": "animals",
+   "tags": [
+    "fox",
+    "pink",
+    "animals",
+    "fantasy",
+    "лиса",
+    "розовая",
+    "животные",
+    "фэнтези"
+   ],
    "width": 104,
    "height": 104,
-   "colors": 22,
-   "added": "2026-12-05",
-   "rev": "93ac30f667"
+   "colors": 14,
+   "added": "2027-02-25",
+   "titles": {
+    "en": "Pink fox",
+    "es": "Zorro rosa",
+    "pt_BR": "Raposa rosa",
+    "de": "Rosa Fuchs",
+    "fr": "Renard rose",
+    "tr": "Pembe tilki",
+    "id": "Rubah merah muda",
+    "ja": "ピンクのキツネ",
+    "ko": "분홍 여우"
+   },
+   "rev": "5cf4d3d17f"
   },
   {
    "id": "pixel_art_beach_day_by_the_lighthouse_128",
@@ -10337,7 +11185,7 @@
    "width": 128,
    "height": 128,
    "colors": 21,
-   "added": "2026-12-10",
+   "added": "2027-01-14",
    "titles": {
     "en": "Girl on the beach",
     "es": "Chica en la playa",
@@ -10349,7 +11197,7 @@
     "ja": "ビーチの女の子",
     "ko": "해변의 소녀"
    },
-   "rev": "fe56ba7c6a"
+   "rev": "d7ea8ad8af"
   },
   {
    "id": "pixel_art_mandala_of_an_eight_petaled_flower_128",
@@ -10371,7 +11219,7 @@
    "width": 128,
    "height": 128,
    "colors": 15,
-   "added": "2026-12-31",
+   "added": "2027-02-23",
    "titles": {
     "en": "Mandala",
     "es": "Mandala",
@@ -10383,7 +11231,7 @@
     "ja": "マンダラ",
     "ko": "만다라"
    },
-   "rev": "a56620b4b9"
+   "rev": "8076a27e5c"
   },
   {
    "id": "pixel_hero_of_the_neon_city_es_h_roe_de_p_xeles_de_128",
@@ -10413,7 +11261,7 @@
    "width": 128,
    "height": 128,
    "colors": 27,
-   "added": "2027-01-13",
+   "added": "2027-03-05",
    "titles": {
     "en": "Pixel Hero of the Neon City",
     "es": "Héroe de píxeles de la ciudad de neón",
@@ -10425,7 +11273,7 @@
     "ja": "ネオン街のピクセルヒーロー",
     "ko": "네온 도시의 픽셀 영웅"
    },
-   "rev": "ea8d5b7e0c"
+   "rev": "d86a237a04"
   },
   {
    "id": "pixel_sunset_by_a_mountain_lake_es_atardecer_de_p_64",
@@ -10457,7 +11305,7 @@
    "width": 64,
    "height": 64,
    "colors": 20,
-   "added": "2026-12-26",
+   "added": "2027-01-02",
    "titles": {
     "en": "Pixel Sunset by a Mountain Lake",
     "es": "Atardecer de píxeles junto a un lago de montaña",
@@ -10469,7 +11317,7 @@
     "ja": "山の湖のピクセルの夕日",
     "ko": "산정 호수 위의 픽셀 일몰"
    },
-   "rev": "8490d4ea32"
+   "rev": "80d0e1da2f"
   },
   {
    "id": "pixel_sunset_over_the_canyon_es_atardecer_de_p_xel_96",
@@ -10499,7 +11347,7 @@
    "width": 96,
    "height": 96,
    "colors": 28,
-   "added": "2026-12-27",
+   "added": "2027-01-21",
    "titles": {
     "en": "Pixel Sunset over the Canyon",
     "es": "Atardecer de píxeles sobre el cañón",
@@ -10511,7 +11359,7 @@
     "ja": "キャニオンのピクセルの夕日",
     "ko": "협곡 위의 픽셀 일몰"
    },
-   "rev": "59cd6272c4"
+   "rev": "551f3a6c6d"
   },
   {
    "id": "pixelated_ice_cream_with_a_cherry_version_2_128",
@@ -10533,7 +11381,7 @@
    "width": 128,
    "height": 128,
    "colors": 8,
-   "added": "2027-01-10",
+   "added": "2027-03-01",
    "titles": {
     "en": "Ice cream with a cherry 2",
     "es": "Helado con cereza 2",
@@ -10545,7 +11393,7 @@
     "ja": "チェリー付きアイスクリーム 2",
     "ko": "체리가 얹어진 아이스크림 2"
    },
-   "rev": "c0b647d883"
+   "rev": "b04eb81e90"
   },
   {
    "id": "poles_and_wires_96",
@@ -10563,7 +11411,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-11-26",
+   "added": "2027-01-13",
    "titles": {
     "en": "Poles and wires at dawn",
     "es": "Postes y cables al amanecer",
@@ -10575,55 +11423,133 @@
     "ja": "夜明けの電柱と電線",
     "ko": "새벽의 전봇대와 전선"
    },
-   "rev": "e58b4dfd43"
+   "rev": "eb15a5fcfb"
   },
   {
    "id": "portrait_of_a_bullfinch_88",
    "file": "portrait_of_a_bullfinch_88.json",
-   "title": "portrait_of_a_bullfinch",
-   "theme": "other",
-   "tags": [],
+   "title": "Снегирь",
+   "theme": "animals",
+   "tags": [
+    "bullfinch",
+    "bird",
+    "winter",
+    "animals",
+    "снегирь",
+    "птица",
+    "зима",
+    "животные"
+   ],
    "width": 88,
    "height": 88,
-   "colors": 12,
-   "added": "2026-11-27",
-   "rev": "dbb4ef4598"
+   "colors": 11,
+   "added": "2027-03-09",
+   "titles": {
+    "en": "Bullfinch",
+    "es": "Camachuelo",
+    "pt_BR": "Dom-fafe",
+    "de": "Gimpel",
+    "fr": "Bouvreuil",
+    "tr": "Şakrakkuş",
+    "id": "Burung bullfinch",
+    "ja": "ウソ",
+    "ko": "멋쟁이새"
+   },
+   "rev": "39faca5f35"
   },
   {
    "id": "portrait_of_a_girl_128",
    "file": "portrait_of_a_girl_128.json",
-   "title": "portrait_of_a_girl",
-   "theme": "other",
-   "tags": [],
+   "title": "Портрет девушки",
+   "theme": "portraits",
+   "tags": [
+    "portrait",
+    "girl",
+    "face",
+    "портрет",
+    "девушка",
+    "лицо"
+   ],
    "width": 128,
    "height": 128,
-   "colors": 13,
-   "added": "2026-11-27",
-   "rev": "9583760233"
+   "colors": 10,
+   "added": "2027-01-30",
+   "titles": {
+    "en": "Portrait of a girl",
+    "es": "Retrato de una chica",
+    "pt_BR": "Retrato de uma garota",
+    "de": "Porträt eines Mädchens",
+    "fr": "Portrait d'une fille",
+    "tr": "Bir kızın portresi",
+    "id": "Potret seorang gadis",
+    "ja": "少女の肖像",
+    "ko": "소녀의 초상"
+   },
+   "rev": "eabcf79547"
   },
   {
    "id": "portrait_of_a_hippo_128",
    "file": "portrait_of_a_hippo_128.json",
-   "title": "portrait_of_a_hippo",
-   "theme": "other",
-   "tags": [],
+   "title": "Портрет бегемота",
+   "theme": "animals",
+   "tags": [
+    "hippo",
+    "portrait",
+    "animals",
+    "africa",
+    "бегемот",
+    "портрет",
+    "животные",
+    "африка"
+   ],
    "width": 128,
    "height": 128,
-   "colors": 19,
-   "added": "2026-11-29",
-   "rev": "ce070923b0"
+   "colors": 16,
+   "added": "2027-03-01",
+   "titles": {
+    "en": "Hippo portrait",
+    "es": "Retrato de hipopótamo",
+    "pt_BR": "Retrato de hipopótamo",
+    "de": "Nilpferdporträt",
+    "fr": "Portrait d'hippopotame",
+    "tr": "Su aygırı portresi",
+    "id": "Potret kuda nil",
+    "ja": "カバの肖像",
+    "ko": "하마 초상"
+   },
+   "rev": "0e83444f54"
   },
   {
    "id": "rabbit_12_128",
    "file": "rabbit_12_128.json",
-   "title": "rabbit_12",
-   "theme": "other",
-   "tags": [],
+   "title": "Кролик",
+   "theme": "animals",
+   "tags": [
+    "rabbit",
+    "bunny",
+    "animals",
+    "fluffy",
+    "кролик",
+    "заяц",
+    "животные",
+    "пушистый"
+   ],
    "width": 128,
    "height": 128,
-   "colors": 11,
-   "added": "2026-11-29",
-   "rev": "61a5712aa2"
+   "colors": 8,
+   "added": "2027-02-26",
+   "titles": {
+    "en": "Rabbit",
+    "es": "Conejo",
+    "pt_BR": "Coelho",
+    "de": "Hase",
+    "fr": "Lapin",
+    "tr": "Tavşan",
+    "id": "Kelinci",
+    "ja": "ウサギ",
+    "ko": "토끼"
+   },
+   "rev": "c7b94152f5"
   },
   {
    "id": "raining_girl_112",
@@ -10640,7 +11566,7 @@
    "width": 112,
    "height": 112,
    "colors": 13,
-   "added": "2026-12-06",
+   "added": "2027-01-01",
    "titles": {
     "en": "Girl in the rain",
     "es": "Chica bajo la lluvia",
@@ -10652,7 +11578,7 @@
     "ja": "雨の中の少女",
     "ko": "빗속의 소녀"
    },
-   "rev": "a2e2e2e4a6"
+   "rev": "e3e63ee275"
   },
   {
    "id": "rocket_32",
@@ -10667,7 +11593,7 @@
    "width": 32,
    "height": 32,
    "colors": 11,
-   "added": "2026-11-18",
+   "added": "2027-02-28",
    "titles": {
     "en": "Rocket",
     "es": "Cohete",
@@ -10679,7 +11605,7 @@
     "ja": "ロケット",
     "ko": "로켓"
    },
-   "rev": "d28711fb40"
+   "rev": "fc46cf6e6d"
   },
   {
    "id": "sad_girl_20_112",
@@ -10755,7 +11681,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2027-01-10",
+   "added": "2027-02-25",
    "titles": {
     "en": "Cherry blossoms",
     "es": "Cerezos en flor",
@@ -10767,7 +11693,7 @@
     "ja": "桜",
     "ko": "벚꽃"
    },
-   "rev": "e21ea01bac"
+   "rev": "e0f35f4674"
   },
   {
    "id": "scooter_7_128",
@@ -10782,7 +11708,7 @@
    "width": 128,
    "height": 128,
    "colors": 7,
-   "added": "2027-01-04",
+   "added": "2027-03-06",
    "titles": {
     "en": "Scooter",
     "es": "Escúter",
@@ -10794,7 +11720,7 @@
     "ja": "スクーター",
     "ko": "스쿠터"
    },
-   "rev": "ba9efbf25b"
+   "rev": "3de78762f2"
   },
   {
    "id": "sea_7_80",
@@ -10841,7 +11767,7 @@
    "width": 96,
    "height": 96,
    "colors": 17,
-   "added": "2026-12-11",
+   "added": "2027-01-22",
    "titles": {
     "en": "Sea at dawn",
     "es": "Mar al amanecer",
@@ -10853,7 +11779,7 @@
     "ja": "夜明けの海",
     "ko": "새벽의 바다"
    },
-   "rev": "0b3b97ef09"
+   "rev": "d0b193e59d"
   },
   {
    "id": "see_and_moon_96",
@@ -10870,7 +11796,7 @@
    "width": 96,
    "height": 96,
    "colors": 17,
-   "added": "2026-11-29",
+   "added": "2027-01-17",
    "titles": {
     "en": "Sea and moon",
     "es": "Mar y luna",
@@ -10882,19 +11808,39 @@
     "ja": "海と月",
     "ko": "바다와 달"
    },
-   "rev": "5c3c470740"
+   "rev": "be781fb1cc"
   },
   {
    "id": "sheep_23_80",
    "file": "sheep_23_80.json",
-   "title": "sheep_23",
-   "theme": "other",
-   "tags": [],
+   "title": "Овечка",
+   "theme": "animals",
+   "tags": [
+    "sheep",
+    "lamb",
+    "farm",
+    "animals",
+    "овца",
+    "овечка",
+    "ферма",
+    "животные"
+   ],
    "width": 80,
    "height": 80,
    "colors": 10,
-   "added": "2026-11-30",
-   "rev": "620b1bac89"
+   "added": "2027-01-01",
+   "titles": {
+    "en": "Sheep",
+    "es": "Oveja",
+    "pt_BR": "Ovelha",
+    "de": "Schaf",
+    "fr": "Mouton",
+    "tr": "Koyun",
+    "id": "Domba",
+    "ja": "ヒツジ",
+    "ko": "양"
+   },
+   "rev": "397938e2e1"
   },
   {
    "id": "sobbing_girl_104",
@@ -10911,7 +11857,7 @@
    "width": 104,
    "height": 104,
    "colors": 19,
-   "added": "2026-11-24",
+   "added": "2027-01-17",
    "titles": {
     "en": "Anime girl 7",
     "es": "Chica anime 7",
@@ -10923,7 +11869,7 @@
     "ja": "アニメの少女 7",
     "ko": "애니메 소녀 7"
    },
-   "rev": "629def5005"
+   "rev": "40f46906ef"
   },
   {
    "id": "soon_128",
@@ -10940,7 +11886,7 @@
    "width": 128,
    "height": 128,
    "colors": 14,
-   "added": "2026-11-23",
+   "added": "2027-01-03",
    "titles": {
     "en": "House by the road",
     "es": "Casa junto al camino",
@@ -10952,7 +11898,7 @@
     "ja": "道端の家",
     "ko": "길가의 집"
    },
-   "rev": "53861b9810"
+   "rev": "4b0568b157"
   },
   {
    "id": "space_potion_under_the_moon_48",
@@ -10981,7 +11927,7 @@
    "width": 48,
    "height": 48,
    "colors": 17,
-   "added": "2026-12-09",
+   "added": "2027-02-03",
    "titles": {
     "en": "Space Potion under the Moon",
     "es": "Poción espacial bajo la luna",
@@ -10993,7 +11939,7 @@
     "ja": "月の下の宇宙のポーション",
     "ko": "달빛 아래 우주 물약"
    },
-   "rev": "e76a5b258a"
+   "rev": "507ce603dc"
   },
   {
    "id": "sphinx_of_naxos_colored_64",
@@ -11023,7 +11969,7 @@
    "width": 64,
    "height": 64,
    "colors": 7,
-   "added": "2026-12-05",
+   "added": "2027-01-30",
    "titles": {
     "en": "Sphinx of Naxos",
     "es": "Esfinge de Naxos",
@@ -11035,19 +11981,39 @@
     "ja": "ナクソスのスフィンクス",
     "ko": "낙소스의 스핑크스"
    },
-   "rev": "1e34a234fb"
+   "rev": "b1775c1a30"
   },
   {
    "id": "squirrel_and_nut_96",
    "file": "squirrel_and_nut_96.json",
-   "title": "squirrel_and_nut",
-   "theme": "other",
-   "tags": [],
+   "title": "Белка с орехом",
+   "theme": "animals",
+   "tags": [
+    "squirrel",
+    "nut",
+    "animals",
+    "forest",
+    "белка",
+    "орех",
+    "животные",
+    "лес"
+   ],
    "width": 96,
    "height": 96,
-   "colors": 21,
-   "added": "2026-12-01",
-   "rev": "0e6284971d"
+   "colors": 20,
+   "added": "2027-03-07",
+   "titles": {
+    "en": "Squirrel with a nut",
+    "es": "Ardilla con una nuez",
+    "pt_BR": "Esquilo com uma noz",
+    "de": "Eichhörnchen mit Nuss",
+    "fr": "Écureuil avec une noix",
+    "tr": "Cevizli sincap",
+    "id": "Tupai dengan kacang",
+    "ja": "ナッツを持つリス",
+    "ko": "견과를 든 다람쥐"
+   },
+   "rev": "f37dc0b291"
   },
   {
    "id": "steam_locomotive_and_bridge_64",
@@ -11065,7 +12031,7 @@
    "width": 64,
    "height": 64,
    "colors": 11,
-   "added": "2027-01-06",
+   "added": "2027-01-24",
    "titles": {
     "en": "Steam locomotive and bridge",
     "es": "Locomotora de vapor y puente",
@@ -11077,19 +12043,39 @@
     "ja": "蒸気機関車と橋",
     "ko": "증기 기관차와 다리"
    },
-   "rev": "ad639b7ff1"
+   "rev": "5e5cc18b26"
   },
   {
    "id": "sunflowers_7_104",
    "file": "sunflowers_7_104.json",
-   "title": "sunflowers-7",
-   "theme": "other",
-   "tags": [],
+   "title": "Цветущие подсолнухи",
+   "theme": "flowers",
+   "tags": [
+    "sunflowers",
+    "flowers",
+    "summer",
+    "field",
+    "подсолнухи",
+    "цветы",
+    "лето",
+    "поле"
+   ],
    "width": 104,
    "height": 104,
    "colors": 23,
-   "added": "2026-11-23",
-   "rev": "208fca3f93"
+   "added": "2027-02-12",
+   "titles": {
+    "en": "Blooming sunflowers",
+    "es": "Girasoles en flor",
+    "pt_BR": "Girassóis em flor",
+    "de": "Blühende Sonnenblumen",
+    "fr": "Tournesols en fleurs",
+    "tr": "Çiçek açan ayçiçekleri",
+    "id": "Bunga matahari mekar",
+    "ja": "咲くひまわり",
+    "ko": "활짝 핀 해바라기"
+   },
+   "rev": "37dfb3eac5"
   },
   {
    "id": "sunset_on_the_river_image_64",
@@ -11106,7 +12092,7 @@
    "width": 64,
    "height": 64,
    "colors": 18,
-   "added": "2026-12-03",
+   "added": "2027-02-19",
    "titles": {
     "en": "Sunset on the river",
     "es": "Atardecer en el río",
@@ -11118,7 +12104,7 @@
     "ja": "川辺の夕日",
     "ko": "강가의 노을"
    },
-   "rev": "d526943870"
+   "rev": "874351bc83"
   },
   {
    "id": "t_rex_56",
@@ -11133,7 +12119,7 @@
    "width": 56,
    "height": 56,
    "colors": 7,
-   "added": "2026-12-19",
+   "added": "2027-02-22",
    "titles": {
     "en": "T-rex",
     "es": "Tiranosaurio",
@@ -11145,7 +12131,7 @@
     "ja": "ティラノサウルス",
     "ko": "티라노사우루스"
    },
-   "rev": "9933d3e4f6"
+   "rev": "0fd71f2ebf"
   },
   {
    "id": "teapot_and_fruits_80",
@@ -11164,7 +12150,7 @@
    "width": 80,
    "height": 80,
    "colors": 13,
-   "added": "2026-12-31",
+   "added": "2027-02-27",
    "titles": {
     "en": "Teapot and fruits",
     "es": "Tetera y frutas",
@@ -11176,7 +12162,7 @@
     "ja": "ティーポットと果物",
     "ko": "찻주전자와 과일"
    },
-   "rev": "c0bdffbdb5"
+   "rev": "014c76b869"
   },
   {
    "id": "the_great_wave_off_kanagawa_128",
@@ -11252,7 +12238,7 @@
    "width": 96,
    "height": 96,
    "colors": 9,
-   "added": "2026-11-24",
+   "added": "2027-01-30",
    "titles": {
     "en": "The Monkey King Songokū",
     "es": "El Rey Mono Songokū",
@@ -11264,7 +12250,7 @@
     "ja": "孫悟空",
     "ko": "손오공"
    },
-   "rev": "7f665f402f"
+   "rev": "7ede7d460f"
   },
   {
    "id": "thestarrynightbyvincentvangogh_64",
@@ -11298,7 +12284,7 @@
    "width": 64,
    "height": 64,
    "colors": 27,
-   "added": "2026-11-18",
+   "added": "2027-01-31",
    "titles": {
     "en": "The Starry Night",
     "es": "La noche estrellada",
@@ -11310,7 +12296,7 @@
     "ja": "星月夜",
     "ko": "별이 빛나는 밤"
    },
-   "rev": "4916d3a670"
+   "rev": "cfa39764f5"
   },
   {
    "id": "town_23_88",
@@ -11325,7 +12311,7 @@
    "width": 88,
    "height": 88,
    "colors": 19,
-   "added": "2026-12-21",
+   "added": "2026-12-30",
    "titles": {
     "en": "Small town",
     "es": "Pueblo",
@@ -11337,7 +12323,7 @@
     "ja": "小さな町",
     "ko": "작은 마을"
    },
-   "rev": "bc8c30e9d0"
+   "rev": "b71668b03b"
   },
   {
    "id": "toy_10_104",
@@ -11354,7 +12340,7 @@
    "width": 104,
    "height": 104,
    "colors": 18,
-   "added": "2027-01-01",
+   "added": "2027-03-10",
    "titles": {
     "en": "Teddy bear",
     "es": "Osito de peluche",
@@ -11366,7 +12352,7 @@
     "ja": "テディベア",
     "ko": "곰 인형"
    },
-   "rev": "15acb7a726"
+   "rev": "899c1ca4e0"
   },
   {
    "id": "toy_11_88",
@@ -11380,7 +12366,7 @@
    "width": 88,
    "height": 88,
    "colors": 13,
-   "added": "2027-01-12",
+   "added": "2027-01-29",
    "titles": {
     "en": "Toy 1",
     "es": "Juguete 1",
@@ -11392,7 +12378,7 @@
     "ja": "おもちゃ 1",
     "ko": "장난감 1"
    },
-   "rev": "4da9611bed"
+   "rev": "a90759ccd9"
   },
   {
    "id": "toy_12_104",
@@ -11408,7 +12394,7 @@
    "width": 104,
    "height": 104,
    "colors": 10,
-   "added": "2026-12-22",
+   "added": "2027-02-09",
    "titles": {
     "en": "Stacking rings",
     "es": "Pirámide de anillos",
@@ -11420,7 +12406,7 @@
     "ja": "積み木リング",
     "ko": "링 쌓기 장난감"
    },
-   "rev": "272b434124"
+   "rev": "0dc7411c04"
   },
   {
    "id": "toy_13_96",
@@ -11435,7 +12421,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2027-01-12",
+   "added": "2027-03-08",
    "titles": {
     "en": "Window",
     "es": "Ventana",
@@ -11447,7 +12433,7 @@
     "ja": "窓",
     "ko": "창문"
    },
-   "rev": "2e4bf235d3"
+   "rev": "65c41a81a7"
   },
   {
    "id": "toy_14_96",
@@ -11462,7 +12448,7 @@
    "width": 96,
    "height": 96,
    "colors": 10,
-   "added": "2026-12-26",
+   "added": "2027-02-23",
    "titles": {
     "en": "Camera 2",
     "es": "Cámara 2",
@@ -11474,7 +12460,7 @@
     "ja": "カメラ 2",
     "ko": "카메라 2"
    },
-   "rev": "be7e41ff0f"
+   "rev": "c8b4556906"
   },
   {
    "id": "toy_15_128",
@@ -11491,7 +12477,7 @@
    "width": 128,
    "height": 128,
    "colors": 20,
-   "added": "2026-11-18",
+   "added": "2027-01-08",
    "titles": {
     "en": "Girl in a hat",
     "es": "Chica con sombrero",
@@ -11503,7 +12489,7 @@
     "ja": "帽子の少女",
     "ko": "모자를 쓴 소녀"
    },
-   "rev": "28d10dbdaf"
+   "rev": "13ca174a61"
   },
   {
    "id": "toy_16_72",
@@ -11517,7 +12503,7 @@
    "width": 72,
    "height": 72,
    "colors": 15,
-   "added": "2027-01-15",
+   "added": "2027-03-08",
    "titles": {
     "en": "Toy 2",
     "es": "Juguete 2",
@@ -11529,7 +12515,7 @@
     "ja": "おもちゃ 2",
     "ko": "장난감 2"
    },
-   "rev": "cab0b4b680"
+   "rev": "de87b87658"
   },
   {
    "id": "toy_17_128",
@@ -11543,7 +12529,7 @@
    "width": 128,
    "height": 128,
    "colors": 19,
-   "added": "2026-12-18",
+   "added": "2027-03-08",
    "titles": {
     "en": "Toy 3",
     "es": "Juguete 3",
@@ -11555,7 +12541,7 @@
     "ja": "おもちゃ 3",
     "ko": "장난감 3"
    },
-   "rev": "3722627e86"
+   "rev": "e20c19b312"
   },
   {
    "id": "toy_18_128",
@@ -11598,7 +12584,7 @@
    "width": 104,
    "height": 104,
    "colors": 15,
-   "added": "2027-01-15",
+   "added": "2027-02-17",
    "titles": {
     "en": "Toy 4",
     "es": "Juguete 4",
@@ -11610,7 +12596,7 @@
     "ja": "おもちゃ 4",
     "ko": "장난감 4"
    },
-   "rev": "5ebf6e0f34"
+   "rev": "f28e75b744"
   },
   {
    "id": "toy_1_128",
@@ -11624,7 +12610,7 @@
    "width": 128,
    "height": 128,
    "colors": 16,
-   "added": "2026-11-24",
+   "added": "2026-12-30",
    "titles": {
     "en": "Toy 5",
     "es": "Juguete 5",
@@ -11636,7 +12622,7 @@
     "ja": "おもちゃ 5",
     "ko": "장난감 5"
    },
-   "rev": "8f2d4d37e2"
+   "rev": "2e400f6334"
   },
   {
    "id": "toy_20_96",
@@ -11650,7 +12636,7 @@
    "width": 96,
    "height": 96,
    "colors": 14,
-   "added": "2027-01-01",
+   "added": "2027-03-08",
    "titles": {
     "en": "Toy 6",
     "es": "Juguete 6",
@@ -11662,7 +12648,7 @@
     "ja": "おもちゃ 6",
     "ko": "장난감 6"
    },
-   "rev": "cd70cd8fa9"
+   "rev": "5e5082ef35"
   },
   {
    "id": "toy_21_112",
@@ -11676,7 +12662,7 @@
    "width": 112,
    "height": 112,
    "colors": 14,
-   "added": "2027-01-03",
+   "added": "2027-01-02",
    "titles": {
     "en": "Toy 7",
     "es": "Juguete 7",
@@ -11688,7 +12674,7 @@
     "ja": "おもちゃ 7",
     "ko": "장난감 7"
    },
-   "rev": "a7942e1be0"
+   "rev": "a9d46ff6b9"
   },
   {
    "id": "toy_22_64",
@@ -11705,7 +12691,7 @@
    "width": 64,
    "height": 64,
    "colors": 14,
-   "added": "2027-01-13",
+   "added": "2027-01-25",
    "titles": {
     "en": "Rocking horse 1",
     "es": "Caballito balancín 1",
@@ -11717,7 +12703,7 @@
     "ja": "揺り木馬 1",
     "ko": "흔들 목마 1"
    },
-   "rev": "dd0cddea00"
+   "rev": "5a2839e520"
   },
   {
    "id": "toy_23_56",
@@ -11734,7 +12720,7 @@
    "width": 56,
    "height": 56,
    "colors": 12,
-   "added": "2026-12-04",
+   "added": "2027-03-04",
    "titles": {
     "en": "Rocking horse 2",
     "es": "Caballito balancín 2",
@@ -11746,7 +12732,7 @@
     "ja": "揺り木馬 2",
     "ko": "흔들 목마 2"
    },
-   "rev": "7bef75e260"
+   "rev": "fbc39010c0"
   },
   {
    "id": "toy_24_64",
@@ -11780,14 +12766,36 @@
   {
    "id": "train_12_104",
    "file": "train_12_104.json",
-   "title": "train_12",
-   "theme": "other",
-   "tags": [],
+   "title": "Старая станция",
+   "theme": "landscape",
+   "tags": [
+    "station",
+    "train",
+    "autumn",
+    "forest",
+    "landscape",
+    "станция",
+    "поезд",
+    "осень",
+    "лес",
+    "пейзаж"
+   ],
    "width": 104,
    "height": 104,
    "colors": 28,
-   "added": "2026-11-26",
-   "rev": "c1073e8f3c"
+   "added": "2027-02-16",
+   "titles": {
+    "en": "Old railway station",
+    "es": "Vieja estación de tren",
+    "pt_BR": "Antiga estação ferroviária",
+    "de": "Alter Bahnhof",
+    "fr": "Vieille gare",
+    "tr": "Eski tren istasyonu",
+    "id": "Stasiun kereta tua",
+    "ja": "古い駅",
+    "ko": "오래된 기차역"
+   },
+   "rev": "6a2c70f905"
   },
   {
    "id": "tree_128",
@@ -11804,7 +12812,7 @@
    "width": 96,
    "height": 96,
    "colors": 19,
-   "added": "2026-12-20",
+   "added": "2027-01-07",
    "titles": {
     "en": "Golden tree",
     "es": "Árbol dorado",
@@ -11816,7 +12824,7 @@
     "ja": "黄金の木",
     "ko": "황금빛 나무"
    },
-   "rev": "8b11c92e92"
+   "rev": "44b4cfebac"
   },
   {
    "id": "tree_on_the_lake_image_96",
@@ -11833,7 +12841,7 @@
    "width": 96,
    "height": 96,
    "colors": 17,
-   "added": "2026-12-08",
+   "added": "2027-02-04",
    "titles": {
     "en": "Tree by the lake",
     "es": "Árbol junto al lago",
@@ -11845,19 +12853,39 @@
     "ja": "湖畔の木",
     "ko": "호숫가의 나무"
    },
-   "rev": "e58385752f"
+   "rev": "b489a4936f"
   },
   {
    "id": "tulips_49_128",
    "file": "tulips_49_128.json",
-   "title": "tulips-49",
-   "theme": "other",
-   "tags": [],
+   "title": "Тюльпаны",
+   "theme": "flowers",
+   "tags": [
+    "tulips",
+    "flowers",
+    "spring",
+    "bouquet",
+    "тюльпаны",
+    "цветы",
+    "весна",
+    "букет"
+   ],
    "width": 128,
    "height": 128,
    "colors": 23,
-   "added": "2026-11-24",
-   "rev": "2996484f65"
+   "added": "2027-01-20",
+   "titles": {
+    "en": "Tulips",
+    "es": "Tulipanes",
+    "pt_BR": "Tulipas",
+    "de": "Tulpen",
+    "fr": "Tulipes",
+    "tr": "Laleler",
+    "id": "Tulip",
+    "ja": "チューリップ",
+    "ko": "튤립"
+   },
+   "rev": "48889d0479"
   },
   {
    "id": "turkish_coffee_64",
@@ -11874,7 +12902,7 @@
    "width": 64,
    "height": 64,
    "colors": 15,
-   "added": "2027-01-12",
+   "added": "2027-02-21",
    "titles": {
     "en": "Turkish coffee",
     "es": "Café turco",
@@ -11886,7 +12914,7 @@
     "ja": "トルココーヒー",
     "ko": "터키 커피"
    },
-   "rev": "22118b8245"
+   "rev": "861302bee1"
   },
   {
    "id": "tv_64",
@@ -11923,7 +12951,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2026-12-24",
+   "added": "2027-03-09",
    "titles": {
     "en": "TV",
     "es": "Televisor",
@@ -11935,19 +12963,39 @@
     "ja": "テレビ",
     "ko": "تلفزيون"
    },
-   "rev": "3d318d093f"
+   "rev": "2aa6e50d0b"
   },
   {
    "id": "two_knights_112",
    "file": "two_knights_112.json",
-   "title": "two_knights",
-   "theme": "other",
-   "tags": [],
+   "title": "Два рыцаря",
+   "theme": "fantasy",
+   "tags": [
+    "knights",
+    "armor",
+    "swords",
+    "fantasy",
+    "рыцари",
+    "доспехи",
+    "мечи",
+    "фэнтези"
+   ],
    "width": 112,
    "height": 112,
    "colors": 16,
-   "added": "2026-11-24",
-   "rev": "23f2873247"
+   "added": "2027-02-25",
+   "titles": {
+    "en": "Two knights",
+    "es": "Dos caballeros",
+    "pt_BR": "Dois cavaleiros",
+    "de": "Zwei Ritter",
+    "fr": "Deux chevaliers",
+    "tr": "İki şövalye",
+    "id": "Dua ksatria",
+    "ja": "二人の騎士",
+    "ko": "두 기사"
+   },
+   "rev": "249399c65d"
   },
   {
    "id": "valkyrie_peter_nicolai_arbo_nationalmuseum_18255_t_96",
@@ -11979,7 +13027,7 @@
    "width": 96,
    "height": 96,
    "colors": 13,
-   "added": "2026-11-18",
+   "added": "2027-02-01",
    "titles": {
     "en": "Valkyrie",
     "es": "Valquiria",
@@ -11991,7 +13039,7 @@
     "ja": "ヴァルキュリア",
     "ko": "발키리"
    },
-   "rev": "fa1fb16718"
+   "rev": "eea4205502"
   },
   {
    "id": "vampir_gerl_02_112",
@@ -12052,7 +13100,7 @@
    "width": 96,
    "height": 96,
    "colors": 20,
-   "added": "2026-11-22",
+   "added": "2027-02-02",
    "titles": {
     "en": "Self-Portrait with Bandaged Ear",
     "es": "Autorretrato con la oreja vendada",
@@ -12064,7 +13112,7 @@
     "ja": "耳に包帯をした自画像",
     "ko": "붕대를 감은 자화상"
    },
-   "rev": "835b0d41ee"
+   "rev": "186dcd19d7"
   },
   {
    "id": "water_lilies_monet_128",
@@ -12097,7 +13145,7 @@
    "width": 128,
    "height": 128,
    "colors": 19,
-   "added": "2026-11-30",
+   "added": "2027-02-03",
    "titles": {
     "en": "Water Lilies",
     "es": "Los nenúfares",
@@ -12109,19 +13157,39 @@
     "ja": "睡蓮",
     "ko": "수련"
    },
-   "rev": "8fe83fdf95"
+   "rev": "31e72b048b"
   },
   {
    "id": "wheat_fields_120",
    "file": "wheat_fields_120.json",
-   "title": "wheat_fields",
-   "theme": "other",
-   "tags": [],
+   "title": "Пшеничные поля",
+   "theme": "landscape",
+   "tags": [
+    "wheat",
+    "field",
+    "landscape",
+    "summer",
+    "пшеница",
+    "поле",
+    "пейзаж",
+    "лето"
+   ],
    "width": 120,
    "height": 120,
    "colors": 21,
-   "added": "2026-11-26",
-   "rev": "71cbc41621"
+   "added": "2027-02-10",
+   "titles": {
+    "en": "Wheat fields",
+    "es": "Campos de trigo",
+    "pt_BR": "Campos de trigo",
+    "de": "Weizenfelder",
+    "fr": "Champs de blé",
+    "tr": "Buğday tarlaları",
+    "id": "Ladang gandum",
+    "ja": "麦畑",
+    "ko": "밀밭"
+   },
+   "rev": "bb99a1b23c"
   },
   {
    "id": "winter_woman_96",
@@ -12140,7 +13208,7 @@
    "width": 96,
    "height": 96,
    "colors": 16,
-   "added": "2026-11-25",
+   "added": "2026-12-28",
    "titles": {
     "en": "Winter girl",
     "es": "Chica de invierno",
@@ -12152,7 +13220,7 @@
     "ja": "冬の少女",
     "ko": "겨울 소녀"
    },
-   "rev": "b2d1e90eb9"
+   "rev": "8ca2b25668"
   },
   {
    "id": "woman_12_96",
@@ -12171,7 +13239,7 @@
    "width": 96,
    "height": 96,
    "colors": 12,
-   "added": "2026-11-28",
+   "added": "2027-01-07",
    "titles": {
     "en": "Girl in a crown",
     "es": "Chica con corona",
@@ -12183,7 +13251,7 @@
     "ja": "王冠の少女",
     "ko": "왕관을 쓴 소녀"
    },
-   "rev": "e2b415e101"
+   "rev": "e743f73da8"
   },
   {
    "id": "woman_2_96",
@@ -12202,7 +13270,7 @@
    "width": 96,
    "height": 96,
    "colors": 19,
-   "added": "2026-11-26",
+   "added": "2027-01-13",
    "titles": {
     "en": "Pensive girl",
     "es": "Chica pensativa",
@@ -12214,7 +13282,7 @@
     "ja": "物思いにふける少女",
     "ko": "생각에 잠긴 소녀"
    },
-   "rev": "ef5bf9ced2"
+   "rev": "91e966404d"
   },
   {
    "id": "woman_96",
@@ -12233,7 +13301,7 @@
    "width": 96,
    "height": 96,
    "colors": 16,
-   "added": "2026-12-04",
+   "added": "2027-01-31",
    "titles": {
     "en": "Girl with long hair",
     "es": "Chica de pelo largo",
@@ -12245,7 +13313,7 @@
     "ja": "長い髪の少女",
     "ko": "긴 머리 소녀"
    },
-   "rev": "cb480eb520"
+   "rev": "332ad595a2"
   },
   {
    "id": "work_girl_120",
@@ -12261,7 +13329,7 @@
    "width": 120,
    "height": 120,
    "colors": 12,
-   "added": "2026-11-27",
+   "added": "2027-01-18",
    "titles": {
     "en": "Portrait of a girl 1",
     "es": "Retrato de una chica 1",
@@ -12273,7 +13341,7 @@
     "ja": "少女の肖像 1",
     "ko": "소녀 초상 1"
    },
-   "rev": "32584617a5"
+   "rev": "839187ce97"
   }
  ]
 }

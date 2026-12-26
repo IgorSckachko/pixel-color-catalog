@@ -1,10 +1,30 @@
 {
   "format": 2,
   "id": "fox_and_moon_104",
-  "title": "fox_and_moon",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-20",
+  "title": "Лиса и луна",
+  "titles": {
+    "en": "Fox and the Moon",
+    "es": "Zorro y luna",
+    "pt_BR": "Raposa e lua",
+    "de": "Fuchs und Mond",
+    "fr": "Renard et lune",
+    "tr": "Tilki ve ay",
+    "id": "Rubah dan bulan",
+    "ja": "キツネと月",
+    "ko": "여우와 달"
+  },
+  "theme": "animals",
+  "tags": [
+    "fox",
+    "moon",
+    "night",
+    "animals",
+    "лиса",
+    "луна",
+    "ночь",
+    "животные"
+  ],
+  "added": "2027-02-07",
   "width": 104,
   "height": 104,
   "palette": [

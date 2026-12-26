@@ -1,10 +1,30 @@
 {
   "format": 2,
   "id": "ostrich_portrait_104",
-  "title": "ostrich_portrait",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-30",
+  "title": "Портрет страуса",
+  "titles": {
+    "en": "Ostrich portrait",
+    "es": "Retrato de avestruz",
+    "pt_BR": "Retrato de avestruz",
+    "de": "Straußenporträt",
+    "fr": "Portrait d'autruche",
+    "tr": "Devekuşu portresi",
+    "id": "Potret burung unta",
+    "ja": "ダチョウの肖像",
+    "ko": "타조 초상"
+  },
+  "theme": "animals",
+  "tags": [
+    "ostrich",
+    "bird",
+    "portrait",
+    "animals",
+    "страус",
+    "птица",
+    "портрет",
+    "животные"
+  ],
+  "added": "2027-03-03",
   "width": 104,
   "height": 104,
   "palette": [
@@ -21,8 +41,7 @@
     "#be8447",
     "#0c0a05",
     "#8fb682",
-    "#77b070",
     "#7f592f"
   ],
-  "pixels_gz": "H4sIAAAAAAAC/+3aDdObIAwA4BMhIsX2///bEUKQL9F24t3ulq3va23lMRDBdpum//F0gItHnGVZzKS1Hu04AqYHkgLrID2+79DRwx2A9eWdsRCsGM5ZVxjOhICxzvQGeMDxJQ3POJTQuFLwzU/CM9b9sHaMFRxrvfN6DXVCsb0ohoxS6nAMv35geuRCfWLeGVnTmTN+8fnHHCnlU458wtmcY8wD4yP7GcF9V0+/5+6BfDLkHHD3OQTIoQ5BS2+YbhyhSXbq+06nexmBrhyl1G9AqISek0K/OVhynZRq5/2Qo753YmV3CqFwlLrmuM9nSz3zdApBh9ve0PhPDj7ZuBAgi4ajNnZOjPfCsUWGHG2snbOIpxMcgZC5Njq7MyWOgyTAXAanZHhxuO6I3Nmf1Mou6cRxxLlCjbr3cuv0GwdjPgiUcmcvBnHqkMTM3A3Y+y2WAIFXHBU78ITBlLLFW51X9rYlUKBOmXnWuaMuXEDvFLrINJ1rl2mErjBg5+iYinA7ZGeUyLnEuEfmqIJpOJuLLx1tv3eWIgCupUPQDMYURUBP+o69orATttUeYbk7ZUA3rpMQB0zu8IaUvWkHakXHgAsODXFjdeREmgWQKhnUcNaVr77m2phOOhWji2hCAPIrp+w1WzH4RWU8hf1krMk6rlj/6yrIGfjoRliIWSwxMwsuhcxpzUFtB7TuOm7e0Z6bgxOgxZf0jY627ovYz7I0HNVexAMjv3PcfO3LMTqx645XiM0XyZcOUjpUzBVHcmRN0LfTJ06sTG4Cy9vwlepCNBgJ9Xxzt+NfqScdfXyhHjkJUjvhRSgudrjGJE4ZolS8VDlF3x0wh0ry6TYvEgjHQbPvjhYmdnzRfuUkUHQ6N6fsmARa144jcdW3S8PprLI2MiaBKodrJI4Q5M7HzaefngNNZ1qreqNi81OP+xxiTT43VGv2URUEh+aw4+uU3mbiSV26HUmLjRrAn+LMMWnu5Qe505p2By++FXbaExxBCs8ppH5+iwVc0XjAYkIbi6wdUWRk+M3UeX2Kswmt0/FLcengeoD3vNP7LeJpoePfH/dYDCzfspxdxCZNOE4mNbBtaTL+scV6C2PEDqUEtryVCnWY98Tij4rllvWamPDPtpelIicZXvynlw/AK/8aIZ/UQhGFLaoDgc2LpuMglQ5kdDAg2aojdPkShwg7Smx1PgyZYmZnCGS6tb+aRCghSXeKwRHkOOlNTqw3PkpgM9gSWG4c5oQR/DetBq43ymGjEkiDh9DweaIjckfsjvAPERl/hOEi4BwajqAjFDu4I+wmRyWOf136N0i/Sc7en9SAcPcKe/PKPwlrd8MRIR/Bjm/20BGG9kjfZpoHPs135eEdEme/RScrw+H0IBpfMTL0jvt+KWsnfF9y6gh2qjD1Lr/e3O2Iu53X3zhn8ZPzQ/x3/tqZEYKBjm89LgxjmNg6vGaX0DwoJfBN+9bdf52w/vcABzsNW3cPn4bFxGBMt7kMfBZg8Pkox9qs9UH1BrANbP1fjD+WvXqXQCoAAA=="
+  "pixels_gz": "H4sIAAAAAAAC/+3aDdObIAwA4BMxUor9/z93hCTIl2g78W53y9Z31lYeAxFs303T/3g6wMcjzrqudjLGjHY8AdMDSYHzkBnfd+iY4Q7A6x2csRC8MLzzesFwhgPGOpMCeMAJJQ3POJTQuFIIzXO/Of/DuTEWO84F5/0e6nCxvSmGjFLqSAy/fmB65EJ9Yt4ZWdOZM37x+cccrfVTjn7C2bxj7QPjo/sZwX1XT7/n7oFCMuQccPc5BOihDkFrb5huHKFJd+r7Tqd7GYGpnGVZfgO4EnpOCv3mYMl1Uqod9ZCzfO/Eyu4UQuEsyzXHfz5b65mnUwiGb3u58Z8cfLJJIUAWDWfZxDkx1CqxRYYcY52bs4inw45CyF4bnd2ZEsdDGmAuQ1Kysjj87OxPamWXTOJ44lyhRv17pXX6FwdjPgiUcmcvBnXqkCTM3A3Y+y2WAIFXnCV24AmDKWWL93Je2duWQEydMvNscme5cAGpFLrINJ1rl2mErjDg5ujYivA7dGeUyLnE+EfmLAXTcDYfXzrGfe+sRQBcS4egGawtioCe9B13RRGHt5c9eLk7ZcA0rhOOAyZ3ZEPr3rQDtWJiwAWHhrixOkoizQJIlQxqOK+XXH3NtTGddCrGFNGE4Eun7DVXMfhFZTyF/WSczTquWP/rKsgZ+JhGOIhZrDEzBz6FzGnNQW0HjOk6ft4xgZvZYWiNVXeTY5z/IvazrpcdgfR3jp+vQzlGJ3bd8QqxhSL50kHKcMVccbRE1gR9O33ixMqUJrC8rVypPlSD0VDPN3c74ZV60jHHF+qRkyC1wy9CcbHDNSZxylClEqTKKfrugDlUkk+3eZEAHwfNvjtamMQJRfuVk0DR6dycimMT6PXqOBpXfbc2nM4q6yJjE6hypEbiCEHufPx8+uk50HSmV1VvVGxh6vGfQ5zN54ZqzT6qAnZoDju+TultNp7UpduRtNioAfypzhyb5l5+kDutaX/wGloRpz3BEbTgOXHq57dYIBWNB6yW21h17agiIytvps7rU5INt07Hr8Wlg+sB3vNOSql4WuiE98c9DgPLtyxnH7FJy8fppAa2LU0mPLZYbzxG4lBK4MpbKa7DvCfWcFQst6zX1IR/tqT8yUmGF3/18gF4518j5JMaFxFvUR0obF41HcsZZROV/IoHkq06uMvXOETYUWqr8xHIFjO7QKDTrf3VJLiENN0psqPIUdGJ9SZHKWwGWwInjcOcMEr+ptUg9UY5bFQCacgQWjlPdFTuqN1R4aEiE46wUgSSQ8OR4hYHd/Du2gmv6/AGHTbJ2fuTGlD+XmFvfglPZGGvHcWOEic0e+goS3t0aDPNA5/mu/IIDolz2KKT1Xw4PYjGV6zm3vHfL2Xt8Pclp44Spwpb7wrrzd2Outt5/41zFj85P8R/56+dGSEY6ITW48Iwhomtw3v2Cc2DUoLQdGjd/9cJF/4d4GCnYev+EdJwmBiM6TafQcgCLD4f5TiXtT6o3gC2ga3/i/EHH1aLFEAqAAA="
 }

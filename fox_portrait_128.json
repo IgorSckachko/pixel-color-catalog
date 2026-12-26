@@ -1,10 +1,30 @@
 {
   "format": 2,
   "id": "fox_portrait_128",
-  "title": "fox_portrait",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-12-05",
+  "title": "Портрет лисы",
+  "titles": {
+    "en": "Fox portrait",
+    "es": "Retrato de zorro",
+    "pt_BR": "Retrato de raposa",
+    "de": "Fuchsporträt",
+    "fr": "Portrait de renard",
+    "tr": "Tilki portresi",
+    "id": "Potret rubah",
+    "ja": "キツネの肖像",
+    "ko": "여우 초상"
+  },
+  "theme": "animals",
+  "tags": [
+    "fox",
+    "portrait",
+    "animals",
+    "forest",
+    "лиса",
+    "портрет",
+    "животные",
+    "лес"
+  ],
+  "added": "2027-03-09",
   "width": 128,
   "height": 128,
   "palette": [
@@ -20,10 +40,9 @@
     "#115829",
     "#c6d079",
     "#3f210c",
-    "#0e7c38",
     "#6a2e08",
     "#ffeed2",
     "#a5923f"
   ],
-  "pixels_gz": "H4sIAAAAAAAC/+2ai5LqIAxAp1qkpdD6/197IZAQKGif6nrNzGotaQ4k4dltmp/85Cc/+UxpnbzgmR+/bOjmZLlB0MRnvoTfdRcnC+y1LWh2Xfdd/M5XYRzHB8r3cUT6SfzHJnVs/RfynyUBh5/Ob1P5P/hUg4CKQrdI88c/g2+vL3Xhmt/Hvz2GUxVI/Zv4YPc5/hL0zuFflgh64Jv4y+ksCF/BZ1VYyT9y/f9f8pUQgviXdXIMX0ph3swX7+VLqd7AnxhfvIHvMs8GvhHGVuD1fGi3Db0AvtzM991nK59kM1+9me+7z4bwM7jWOhv8tJM5ML0Lz9g7li9A1jlApI1fwIfbXT4Ct3IjX6T8HDTndykfqmCfFT6Y5/Pvs7vAN5PZwGcRWMWft19iX17dB4IP9vLlRj56YCn/Uvb/Tj6Hx/1nPOHCtW5ym35CF9Db8g9bfwhfoFGxJve0pnGvK4r2Ui7ssApaW35okFid+vv5rhMs5ytRGvd38mlGWcXH+JeA/rjPi1+yFKpD8W/ke/lyOR/nC5YEM88CGmsQv2d6sf+vGQWEsiKMMRU+IEt8rYcy32wYhUwc/3bz188BbAEgBK8CAkPw2Xe4x+nBSGj+quUvssUuvhB+GQvmjFjDF1GU0tQJnj7r+j2k/l2plG8vp5Dd5rGNsPhmQh5YwA+N1/FpCuWkgmuVWtYJj+bjr6W5GD0YztkfVQJz3klWfwc1tlvHsUAJ9azxR/KDNT4WiQX8LBJhLT6UJay5M66KLymEeDoc8ngJ8ff5NsxhWlrCD8mZaOzj234QT7Gi2ffyK+3P3EOHADGQYSdoWU2ToO38Pwy069MBDQXNa/gN47cVPgDy/Crz2QxU4eMpEUraftyMnMlvHvDxdViNb5c3ZppO4rfP+fO9CHUKHHHd764bUj4YrfJp1y/iG8KOygsj8jP+sImv1/OT3EcFP5UOM37iVzyy5Ltel3y0CbxbGXK+xwwn8WevZznfLlIX8ge3nh1O4/MeiDXKJMu/aLDK96+i2/nrijAsKe/U+QgQ847JMLyMr0RB+j5OJNkhaEKfHX3W+UlMRX3N2Tu2/3OfbTsewg/x9zI1D/m9OYPPE5wMXGfSk8DPI/hXF3Nr2ERKnR+rcBzfGvN8MltlJzKG1E+NTmU60riyn5Y8NuEvkzJ/WM3PfLqTP/1F/ib5TH4X1p1DjY+d4HYbd8Bfz3cHYBX+GP7DEn617TRMfLIdyet7+ErlFYj8jGYbz++0n86febZE9z2UK27nhxX5vdayV/JLlnO4rGmBL5fybzcObx+0LGu6OyMiLXUeX6qq6z+C791go0EC8z9Yo0Eo54dSnP/DFe9W1DJRDAJTgKsj+VKR3fBR9IBb8lEOEH9kjGic+MSKqx488iLLUvGWFfkK+EK8hy99mfFjRJqCZX77lK91xg8VML2C5qZ8UOB8p8/4zjjf3I3YSM6EKvrVZsm8t76A75QO5DOXAh8uDF9qS0XFKIHf9yP3eejewIeOgXf6nscirPYwr33TIt/ZTvg4OzARPv7EN2YR3/QzPuBFznfpLf1uxCm61xIq84EvU7r1AODfkQ/pBSdtCd+quX99yfm5b1VsOX6qTO96NYaMhM3D9X4FmLzd2dhspOOSmpP4KOxlwaAMvcz9sS1WymA5KfOyGt+1OePHR90tP/75IM/4ngM4z8CsMLRbiGa5X7OtYtKA/BYzG0qcdRN/XukL6fMyeyHtc5Wt6kM+90bCZ2DmOq7+nI8KSQBLfOdsvEf8wGJVT92VlF3L/PypiiFeFxNPApbz6/Lx/LzE8JOQn7xL/gHedJSgAEAAAA=="
+  "pixels_gz": "H4sIAAAAAAAC/+2aibLqIAxAp9pISxf//28fARICBaWb+rxm5motaQ4kYe1tmp/85Cc/+UxpUV7wzI+fN3RDqTdoNemZL+F33QWlwl7bWs2u676L37kqTNP0QPk+TUQ/if/Y5Bha/4X8Z0kg4afz21j+Bp9r4FFB+BZr/vhn8M31pSxS8/v4t8dwrgKrfxPf2n2Ov3i9c/iXGiEPfBO/ni6C8BV8UYWV/CPX/3+SrwGA+Zd1cgxfKazBX+Yrpd/AnwUf3sDHzMPUA6zB6/m23QrrYK8281332cpn2czXb+a77rMh/AI+jmMy+I0oS2B8l+YfwCTy2bTCARA3voJvb3cLvtrIh5ifgpb8LubbKtj2u058Ov++uOv48xa+iMAq/rL9ivry6j4gO/8OvtrIJw/U8i95/+/kS3jYf4YTLlrrRrf5p+0C47b8o9YfwgcyCmtyT4x7XVZGJ/nCjqowjobvGwSrU38/HztBPV9DbtzfyecZZRWf4p8DuuM+J27JkqkOx79R7+Wrej7NFyIJFp61aKpB+F7ohf6/ZhQAbUT0wHYR9QJ/HIc8HzaMQsfz19GF02QVCOiDL779PUn3RvzXquUvsWEXH0AsY+vbry2WReuWO8HTZ7Hf29S/2yQSfHM5162GaPEdhD1QwfeNH8PTHMpZe9dqXdcJj+avjUXwoD9nf1QJynmUpP4IxX4dxgIN+lnjj+SH7Rx3K6jgJ5Hwa/EhL37NnXB1eEkB8HQ4lPEC+P/5Jsx+Wqrh++SMNPbxTT8Ip1jB7Hv5hfYn7gmHABxIvxM0rKaJ0Gb+Hwax63RoW9C8ht9U8N0wAFDBFzNQgU+nRCQxnzYjZ/KbB3x6HVbio8F5fi8/Sw8jLv7uuiHmW6NFPu+6Ibwh7Lg8MyI/4w+v4ke5TwpuKh0W/MivdGQpd70I503g3ciQ8h1mOJEfieSbRWolf8D17HAaX/ZAqlEiSf4Fg0W+exXdLl9X+GFJO6cuR4CQd0KG4WV8DRnp+zCRJIegEX1x9FnmRzGF8pqzR7b7w8+j+D7+TubmIb8/hS8TnA1cF9Kz2J9H8K8Yc2MYAqXMD1U4jm+MOT6bLbIjmXzqx0bnPJ1oUtlNSw4b8eskzx9W8xOf7uTP/yN/k3wmv/PrzqHEp05wu0074K/n4wFYgT/5/7C0v9p2HmY52U7s9T18rdMKBH5CM42Xd9pP5y88m6O7HioVt/P9ivxeatkr+TnLKVyVtKwva/m3m4S3D1qWNN2e/ZKWPo+vdNH1H8F3bjDRYGnbyVvjQSjl+1Ka//2V7FbcMsgGQSjYqyP5SrNd/5H1AC75OAeYPwlGMM58ZoVVDx15sWWlZcuyfG35AO/hK1cGboyIUzDPb5/yxzHh+wqY8NvmxnyrIPmoL/hoXG7uJmqkZNoqutVmzryzXsFHpQP5wqWWby9ALrWV5mISz+/7Sfrcd2/Ldwtzf6fvZSz8ao/y2jUt8NF2xKfZQQi4+DMfoIoP/YLv9lApH9Nbud0IKuJrCZ34wJX5o6e+t/w78W162ZO2iG/U8L9hUn7qWx1aTp860bteAdiI3zxc71cLU7e7GJtBIZfVUMKjwHmlfC/DP7HFihkiJ1VaVuJjmxN+eBRvufHPBXnBdxyLcwzKCuDdQjAr/ZpsFaMGpLeEWV9i/RJ+XvmL6Msyc6HMc4Wt6kO+9EbEF2DhOqn+nE8KUQBzfHQ23WO+Z4mqx+6Kyq55fvpUwZCsC4STgHp+WT6en5aAPAn5ybvkH2iLoYMAQAAA"
 }

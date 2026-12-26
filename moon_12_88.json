@@ -1,10 +1,32 @@
 {
   "format": 2,
   "id": "moon_12_88",
-  "title": "moon_12",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-25",
+  "title": "Месяц в звёздной ночи",
+  "titles": {
+    "en": "Crescent moon at night",
+    "es": "Luna creciente nocturna",
+    "pt_BR": "Lua crescente à noite",
+    "de": "Mondsichel in der Nacht",
+    "fr": "Croissant de lune la nuit",
+    "tr": "Gece hilal",
+    "id": "Bulan sabit di malam hari",
+    "ja": "夜の三日月",
+    "ko": "밤의 초승달"
+  },
+  "theme": "nature",
+  "tags": [
+    "moon",
+    "crescent",
+    "night",
+    "stars",
+    "sky",
+    "луна",
+    "месяц",
+    "ночь",
+    "звёзды",
+    "небо"
+  ],
+  "added": "2027-01-24",
   "width": 88,
   "height": 88,
   "palette": [

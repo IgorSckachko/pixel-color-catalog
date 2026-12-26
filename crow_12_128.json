@@ -1,10 +1,32 @@
 {
   "format": 2,
   "id": "crow_12_128",
-  "title": "crow_12",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-29",
+  "title": "Ворон с фонарём",
+  "titles": {
+    "en": "Raven with a lantern",
+    "es": "Cuervo con farol",
+    "pt_BR": "Corvo com lanterna",
+    "de": "Rabe mit Laterne",
+    "fr": "Corbeau à la lanterne",
+    "tr": "Fenerli kuzgun",
+    "id": "Gagak dengan lentera",
+    "ja": "ランタンを持つカラス",
+    "ko": "등불을 든 까마귀"
+  },
+  "theme": "animals",
+  "tags": [
+    "raven",
+    "crow",
+    "bird",
+    "lantern",
+    "night",
+    "ворон",
+    "ворона",
+    "птица",
+    "фонарь",
+    "ночь"
+  ],
+  "added": "2027-03-09",
   "width": 128,
   "height": 128,
   "palette": [

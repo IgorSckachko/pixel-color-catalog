@@ -1,10 +1,32 @@
 {
   "format": 2,
   "id": "martian_128",
-  "title": "Martian",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-24",
+  "title": "Путник на закате",
+  "titles": {
+    "en": "Traveler at sunset",
+    "es": "Viajero al atardecer",
+    "pt_BR": "Viajante ao pôr do sol",
+    "de": "Wanderer im Sonnenuntergang",
+    "fr": "Voyageur au coucher du soleil",
+    "tr": "Gün batımında yolcu",
+    "id": "Pengembara saat matahari terbenam",
+    "ja": "夕日の旅人",
+    "ko": "해 질 녘의 나그네"
+  },
+  "theme": "landscape",
+  "tags": [
+    "sunset",
+    "traveler",
+    "cliff",
+    "desert",
+    "landscape",
+    "закат",
+    "путник",
+    "обрыв",
+    "пустыня",
+    "пейзаж"
+  ],
+  "added": "2027-02-07",
   "width": 128,
   "height": 128,
   "palette": [

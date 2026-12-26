@@ -1,10 +1,30 @@
 {
   "format": 2,
   "id": "wheat_fields_120",
-  "title": "wheat_fields",
-  "theme": "other",
-  "tags": [],
-  "added": "2026-11-26",
+  "title": "Пшеничные поля",
+  "titles": {
+    "en": "Wheat fields",
+    "es": "Campos de trigo",
+    "pt_BR": "Campos de trigo",
+    "de": "Weizenfelder",
+    "fr": "Champs de blé",
+    "tr": "Buğday tarlaları",
+    "id": "Ladang gandum",
+    "ja": "麦畑",
+    "ko": "밀밭"
+  },
+  "theme": "landscape",
+  "tags": [
+    "wheat",
+    "field",
+    "landscape",
+    "summer",
+    "пшеница",
+    "поле",
+    "пейзаж",
+    "лето"
+  ],
+  "added": "2027-02-10",
   "width": 120,
   "height": 120,
   "palette": [
