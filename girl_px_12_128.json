@@ -1,0 +1,45 @@
+{
+  "format": 2,
+  "id": "girl_px_12_128",
+  "title": "Мечтательница",
+  "titles": {
+    "en": "Daydreamer",
+    "es": "Soñadora",
+    "pt_BR": "Sonhadora",
+    "de": "Träumerin",
+    "fr": "Rêveuse",
+    "tr": "Hayalperest",
+    "id": "Si pemimpi",
+    "ja": "夢見る少女",
+    "ko": "꿈꾸는 소녀"
+  },
+  "theme": "portraits",
+  "tags": [
+    "girl",
+    "portrait",
+    "face",
+    "девушка",
+    "портрет",
+    "лицо",
+    "пикселарт"
+  ],
+  "added": "2027-02-11",
+  "width": 128,
+  "height": 128,
+  "palette": [
+    "#0d0d0d",
+    "#181818",
+    "#363636",
+    "#dcdcdc",
+    "#545454",
+    "#acacac",
+    "#ededed",
+    "#8b8b8b",
+    "#6a6a6a",
+    "#c8c8c8",
+    "#2c2c2c",
+    "#444444",
+    "#252525"
+  ],
+  "pixels_gz": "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"
+}

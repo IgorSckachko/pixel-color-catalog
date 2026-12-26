@@ -1,0 +1,50 @@
+{
+  "format": 2,
+  "id": "girl_px_09_128",
+  "title": "Кудрявая девушка",
+  "titles": {
+    "en": "Curly-Haired Girl",
+    "es": "Chica de pelo rizado",
+    "pt_BR": "Garota de cabelo cacheado",
+    "de": "Mädchen mit Locken",
+    "fr": "Fille aux cheveux bouclés",
+    "tr": "Kıvırcık saçlı kız",
+    "id": "Gadis berambut keriting",
+    "ja": "巻き髪の少女",
+    "ko": "곱슬머리 소녀"
+  },
+  "theme": "portraits",
+  "tags": [
+    "girl",
+    "portrait",
+    "face",
+    "девушка",
+    "портрет",
+    "лицо",
+    "пикселарт"
+  ],
+  "added": "2027-02-10",
+  "width": 128,
+  "height": 128,
+  "palette": [
+    "#0d0a0a",
+    "#211919",
+    "#101519",
+    "#1b1212",
+    "#040404",
+    "#f7f4f1",
+    "#37221e",
+    "#ece1d8",
+    "#6b4842",
+    "#d4bcab",
+    "#caa590",
+    "#b49385",
+    "#e2ccbd",
+    "#a17363",
+    "#3d2e2b",
+    "#56342e",
+    "#7e625b",
+    "#2b2221"
+  ],
+  "pixels_gz": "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"
+}
