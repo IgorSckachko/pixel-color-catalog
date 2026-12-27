@@ -5418,6 +5418,66 @@
    "rev": "08dc903339"
   },
   {
+   "id": "ginger_cat_sill_128",
+   "file": "ginger_cat_sill_128.json",
+   "title": "Рыжий кот на подоконнике",
+   "theme": "cats",
+   "tags": [
+    "cat",
+    "pet",
+    "window",
+    "кот",
+    "кошка",
+    "окно"
+   ],
+   "width": 128,
+   "height": 128,
+   "colors": 24,
+   "added": "2027-03-13",
+   "titles": {
+    "en": "Ginger Cat on the Windowsill",
+    "es": "Gato naranja en el alféizar",
+    "pt_BR": "Gato laranja no parapeito",
+    "de": "Rote Katze auf der Fensterbank",
+    "fr": "Chat roux sur le rebord de fenêtre",
+    "tr": "Pencere pervazındaki turuncu kedi",
+    "id": "Kucing oranye di ambang jendela",
+    "ja": "窓辺の茶トラ猫",
+    "ko": "창턱의 주황 고양이"
+   },
+   "rev": "53c1ef3429"
+  },
+  {
+   "id": "ginger_dog_window_128",
+   "file": "ginger_dog_window_128.json",
+   "title": "Рыжий пёс у окна",
+   "theme": "dogs",
+   "tags": [
+    "dog",
+    "pet",
+    "window",
+    "собака",
+    "пёс",
+    "окно"
+   ],
+   "width": 128,
+   "height": 128,
+   "colors": 22,
+   "added": "2027-03-13",
+   "titles": {
+    "en": "Ginger Dog by the Window",
+    "es": "Perro canela junto a la ventana",
+    "pt_BR": "Cachorro caramelo na janela",
+    "de": "Roter Hund am Fenster",
+    "fr": "Chien roux à la fenêtre",
+    "tr": "Pencere kenarındaki sarı köpek",
+    "id": "Anjing cokelat di dekat jendela",
+    "ja": "窓辺の茶色い犬",
+    "ko": "창가의 누렁이"
+   },
+   "rev": "065dd86c59"
+  },
+  {
    "id": "girl_09801_80",
    "file": "girl_09801_80.json",
    "title": "Девушка 1",
@@ -9553,7 +9613,7 @@
    "width": 64,
    "height": 64,
    "colors": 9,
-   "added": "2027-02-12",
+   "added": "2027-03-13",
    "titles": {
     "en": "Mandala 35",
     "ru": "Мандала 35",
@@ -9566,7 +9626,7 @@
     "ja": "マンダラ 35",
     "ko": "만다라 35"
    },
-   "rev": "baba4686d3"
+   "rev": "fd515f2a02"
   },
   {
    "id": "mandala_035_96",
@@ -11221,6 +11281,38 @@
    "rev": "4018e67bbd"
   },
   {
+   "id": "old_truck_128",
+   "file": "old_truck_128.json",
+   "title": "Старый грузовик",
+   "theme": "transport",
+   "tags": [
+    "truck",
+    "car",
+    "retro",
+    "road",
+    "грузовик",
+    "машина",
+    "ретро",
+    "дорога"
+   ],
+   "width": 128,
+   "height": 128,
+   "colors": 24,
+   "added": "2027-03-13",
+   "titles": {
+    "en": "Old Truck",
+    "es": "Camión viejo",
+    "pt_BR": "Caminhão antigo",
+    "de": "Alter Lastwagen",
+    "fr": "Vieux camion",
+    "tr": "Eski kamyon",
+    "id": "Truk tua",
+    "ja": "古いトラック",
+    "ko": "낡은 트럭"
+   },
+   "rev": "aa640692da"
+  },
+  {
    "id": "orange_fox_72",
    "file": "orange_fox_72.json",
    "title": "Рыжая лиса",
@@ -12384,6 +12476,37 @@
     "ko": "강가의 노을"
    },
    "rev": "874351bc83"
+  },
+  {
+   "id": "surprised_anime_girl_128",
+   "file": "surprised_anime_girl_128.json",
+   "title": "Удивлённая девочка",
+   "theme": "portraits",
+   "tags": [
+    "girl",
+    "anime",
+    "portrait",
+    "девушка",
+    "девочка",
+    "аниме",
+    "портрет"
+   ],
+   "width": 128,
+   "height": 128,
+   "colors": 20,
+   "added": "2027-02-12",
+   "titles": {
+    "en": "Surprised Girl",
+    "es": "Niña sorprendida",
+    "pt_BR": "Menina surpresa",
+    "de": "Überraschtes Mädchen",
+    "fr": "Fille surprise",
+    "tr": "Şaşkın kız",
+    "id": "Gadis terkejut",
+    "ja": "びっくりした女の子",
+    "ko": "놀란 소녀"
+   },
+   "rev": "55680665d3"
   },
   {
    "id": "t_rex_56",
