@@ -1,0 +1,53 @@
+{
+  "format": 2,
+  "id": "ginger_dog_window_128",
+  "title": "Рыжий пёс у окна",
+  "titles": {
+    "en": "Ginger Dog by the Window",
+    "es": "Perro canela junto a la ventana",
+    "pt_BR": "Cachorro caramelo na janela",
+    "de": "Roter Hund am Fenster",
+    "fr": "Chien roux à la fenêtre",
+    "tr": "Pencere kenarındaki sarı köpek",
+    "id": "Anjing cokelat di dekat jendela",
+    "ja": "窓辺の茶色い犬",
+    "ko": "창가의 누렁이"
+  },
+  "theme": "dogs",
+  "tags": [
+    "dog",
+    "pet",
+    "window",
+    "собака",
+    "пёс",
+    "окно"
+  ],
+  "added": "2027-03-13",
+  "width": 128,
+  "height": 128,
+  "palette": [
+    "#ebe1cd",
+    "#fcf9ed",
+    "#ad9e86",
+    "#c4b69b",
+    "#d7c599",
+    "#efddb8",
+    "#f1bf77",
+    "#c0a278",
+    "#e7ad61",
+    "#b0af85",
+    "#a4702f",
+    "#b78b57",
+    "#f3d094",
+    "#d79546",
+    "#bf8239",
+    "#dacfb6",
+    "#aa7254",
+    "#534130",
+    "#3b2a1d",
+    "#796754",
+    "#764e34",
+    "#251a11"
+  ],
+  "pixels_gz": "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"
+}
